@@ -23,6 +23,10 @@
 
 **剧本没人写过，但可以重跑。** 我们让同样的国家、公司和科学家从 2018 年重新出发，先跑回今天，再跑向 2055。每一次都可能不一样，而你，就是其中最大的变数。
 
+https://github.com/user-attachments/assets/9017710b-5737-4d75-9ffa-ba29480d5218
+
+<p align="center"><sub>▶ 90 秒宣传片 · 世界线画面为推演生成的合成影像</sub></p>
+
 <table>
 <tr>
 <td width="33%" valign="top">
