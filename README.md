@@ -11,7 +11,7 @@
 [![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E8%AE%BE%E8%AE%A1%E7%A8%BF%20%2B%20%E6%95%B0%E6%8D%AE%E7%AC%AC%E4%B8%80%E7%89%88-f59e0b)](#-现在做到哪了)
 [![欢迎参与](https://img.shields.io/badge/%E6%AC%A2%E8%BF%8E-%E6%9D%A5%E6%94%B9-10b981)](CONTRIBUTING.md)
 
-[宣传片](https://share.mcode.cn/share/asset/XxcND7E7bKfCXsiOl0y-1Q) · [故事线](STORYLINE.md) · [规则与公式](docs/systems.md) · [2018–2026 年表](data/timeline/) · [怎么参与](CONTRIBUTING.md)
+[故事线](STORYLINE.md) · [规则与公式](docs/systems.md) · [2018–2026 年表](data/timeline/) · [怎么参与](CONTRIBUTING.md)
 
 </div>
 
@@ -22,11 +22,6 @@
 没有人事先写好这个剧本。它是几百家公司、几个大国和几百位科学家各自做决定，一步一步堆出来的。
 
 **剧本没人写过，但可以重跑。** 我们让同样的国家、公司和科学家从 2018 年重新出发，先跑回今天，再跑向 2055。每一次都可能不一样，而你，就是其中最大的变数。
-
-<div align="center">
-  <a href="https://share.mcode.cn/share/asset/XxcND7E7bKfCXsiOl0y-1Q"><img src="https://raw.githubusercontent.com/ShuKK777/cyberpunk2048/main/docs/assets/promo_poster.jpg" alt="90 秒宣传片：2030 年的岔路口，以及三条推演出的世界线：共同繁荣、数字极权、火星前哨" width="100%"></a>
-  <sub>▶ 点击观看 90 秒宣传片 · 世界线画面为推演生成的合成影像</sub>
-</div>
 
 <table>
 <tr>
