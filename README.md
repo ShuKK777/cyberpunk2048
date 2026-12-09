@@ -65,8 +65,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/loop_dark.png">
-    <img src="docs/assets/loop_light.png" alt="年度机制：国家、公司和科学家的决策，通过预算、要素市场、科研、科技树与产品形成闭环。资金回流与 AI 科研效率反馈分别标示，治理、对抗和冲击与世界状态联动。" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShuKK777/cyberpunk2048/main/docs/assets/loop_dark.png">
+    <img src="https://raw.githubusercontent.com/ShuKK777/cyberpunk2048/main/docs/assets/loop_light.png" alt="年度机制：国家、公司和科学家的决策，通过预算、要素市场、科研、科技树与产品形成闭环。资金回流与 AI 科研效率反馈分别标示，治理、对抗和冲击与世界状态联动。" width="100%">
   </picture>
 </p>
 
@@ -116,8 +116,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/curves_dark.png">
-    <img src="docs/assets/curves_light.png" alt="机制示意：三种情景的科研值存量从同一初值出发。全要素翻倍提高新增科研值的斜率；AI 效率反馈在本例中产生加速与反超。参数和反超时点仅为示例，并非预测。" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShuKK777/cyberpunk2048/main/docs/assets/curves_dark.png">
+    <img src="https://raw.githubusercontent.com/ShuKK777/cyberpunk2048/main/docs/assets/curves_light.png" alt="机制示意：三种情景的科研值存量从同一初值出发。全要素翻倍提高新增科研值的斜率；AI 效率反馈在本例中产生加速与反超。参数和反超时点仅为示例，并非预测。" width="100%">
   </picture>
 </p>
 

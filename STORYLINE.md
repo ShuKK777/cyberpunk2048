@@ -41,8 +41,8 @@ BERT 先公开论文和权重，后来才进入 Google 搜索的排序。年表�
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/loop_dark.png">
-    <img src="docs/assets/loop_light.png" alt="年度机制：国家、公司和科学家的决策，通过预算、要素市场、科研、科技树与产品形成闭环。" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShuKK777/cyberpunk2048/main/docs/assets/loop_dark.png">
+    <img src="https://raw.githubusercontent.com/ShuKK777/cyberpunk2048/main/docs/assets/loop_light.png" alt="年度机制：国家、公司和科学家的决策，通过预算、要素市场、科研、科技树与产品形成闭环。" width="100%">
   </picture>
 </p>
 
