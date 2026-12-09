@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Cyberpunk 2048 的推演引擎：按年推进的多智能体世界，规则和大模型共用一套动作"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = { text = "CC-BY-NC-4.0" }
 dependencies = []
 
 [tool.setuptools.packages.find]

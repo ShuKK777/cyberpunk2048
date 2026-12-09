@@ -6,7 +6,7 @@
 
 *A backtestable multi-agent simulation of the AI era:<br>technology, economy and governance, from the real 2018 to 2055.*
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-3b82f6)](LICENSE)
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC%20BY--NC%204.0-3b82f6)](LICENSE)
 [![事件](https://img.shields.io/badge/%E5%B9%B4%E8%A1%A8%E4%BA%8B%E4%BB%B6-1182-8b5cf6)](data/timeline/)
 [![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E8%AE%BE%E8%AE%A1%E7%A8%BF%20%2B%20%E6%95%B0%E6%8D%AE%E7%AC%AC%E4%B8%80%E7%89%88-f59e0b)](#-现在做到哪了)
 [![欢迎参与](https://img.shields.io/badge/%E6%AC%A2%E8%BF%8E-%E6%9D%A5%E6%94%B9-10b981)](CONTRIBUTING.md)
@@ -237,4 +237,6 @@ cyberpunk2048/
 
 ## 📄 许可
 
-[MIT](LICENSE)
+本仓库的代码、数据和文档都采用 [CC BY-NC 4.0](LICENSE)：可以自由使用、修改和转载，用于研究、教学和个人项目，但要注明出处，且不能用于商业目的。
+
+需要商业授权，请开 issue 或联系维护者。
