@@ -1,0 +1,14 @@
+{
+  "S0": 100.0,
+  "q0": 10.0,
+  "eta": 0.7,
+  "g_per_year": 0.09,
+  "two_to_eta": 1.624504792712471,
+  "crossover_year": 2036.0324737190015,
+  "formulas": {
+    "fixed": "S0 + q0*t",
+    "double": "S0 + 2**eta*q0*t",
+    "feedback": "S0 + q0/g * (exp(g*t)-1)"
+  },
+  "status": "Illustrative simplification, not a calibrated forecast"
+}
