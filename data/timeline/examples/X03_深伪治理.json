@@ -1,0 +1,4695 @@
+{
+ "as_of": "2026-12-04",
+ "descriptors": [
+  {
+   "id": "DISC14",
+   "title": "治理与组织科学",
+   "kind": "一级学科",
+   "group_id": "",
+   "group_title": "",
+   "scope": "图鉴下属二级技能：AI治理伦理与合规、组织运营与行业交付。",
+   "coverage_note": ""
+  },
+  {
+   "id": "SECTORD",
+   "title": "数据与知识工程",
+   "kind": "产业主线",
+   "group_id": "",
+   "group_title": "",
+   "scope": "",
+   "coverage_note": ""
+  },
+  {
+   "id": "SECTORM",
+   "title": "模型与学习系统",
+   "kind": "产业主线",
+   "group_id": "",
+   "group_title": "",
+   "scope": "",
+   "coverage_note": ""
+  },
+  {
+   "id": "SECTORG",
+   "title": "智能社会与治理",
+   "kind": "产业主线",
+   "group_id": "",
+   "group_title": "",
+   "scope": "",
+   "coverage_note": ""
+  },
+  {
+   "id": "CG1",
+   "title": "安全伦理",
+   "kind": "治理路线",
+   "group_id": "",
+   "group_title": "",
+   "scope": "",
+   "coverage_note": ""
+  },
+  {
+   "id": "CG2",
+   "title": "福利责任",
+   "kind": "治理路线",
+   "group_id": "",
+   "group_title": "",
+   "scope": "",
+   "coverage_note": ""
+  },
+  {
+   "id": "CG4",
+   "title": "科研业务AI化",
+   "kind": "治理路线",
+   "group_id": "",
+   "group_title": "",
+   "scope": "",
+   "coverage_note": ""
+  },
+  {
+   "id": "POL",
+   "title": "政府政策",
+   "kind": "治理层级",
+   "group_id": "",
+   "group_title": "",
+   "scope": "",
+   "coverage_note": ""
+  },
+  {
+   "id": "CIV",
+   "title": "社会制度",
+   "kind": "治理层级",
+   "group_id": "",
+   "group_title": "",
+   "scope": "",
+   "coverage_note": ""
+  },
+  {
+   "id": "D01",
+   "title": "数据权利与获取",
+   "kind": "技术方向",
+   "group_id": "SECTORD",
+   "group_title": "数据与知识工程",
+   "scope": "原案工作对象：供采购、训练及检索服务查询的逐来源许可台账",
+   "coverage_note": ""
+  },
+  {
+   "id": "G05",
+   "title": "AI安全与对齐保障",
+   "kind": "技术方向",
+   "group_id": "SECTORG",
+   "group_title": "智能社会与治理",
+   "scope": "原案工作对象：范围清楚的保障报告、能力阈值、需追加的保护措施和复测日期。",
+   "coverage_note": ""
+  },
+  {
+   "id": "G06",
+   "title": "AI治理伦理与组织制度",
+   "kind": "技术方向",
+   "group_id": "SECTORG",
+   "group_title": "智能社会与治理",
+   "scope": "原案工作对象：可交付的风险台账、责任分工、审批模板和带变更记录的审查报告。",
+   "coverage_note": ""
+  },
+  {
+   "id": "G07",
+   "title": "人类监督与交互反馈",
+   "kind": "技术方向",
+   "group_id": "SECTORG",
+   "group_title": "智能社会与治理",
+   "scope": "原案工作对象：具名决策记录、改判理由、接管时延与对受影响者的反馈说明。",
+   "coverage_note": ""
+  },
+  {
+   "id": "G08",
+   "title": "内容溯源与社会信任",
+   "kind": "技术方向",
+   "group_id": "SECTORG",
+   "group_title": "智能社会与治理",
+   "scope": "原案工作对象：可交付的内容标识、来源凭据、原始发布与再传播链记录。",
+   "coverage_note": ""
+  },
+  {
+   "id": "I12",
+   "title": "安全评测",
+   "kind": "企业治理能力",
+   "group_id": "CG1",
+   "group_title": "安全伦理",
+   "scope": "原案工作对象：在隔离环境比较旧版与候选版，分开报告平均表现和关键失败。",
+   "coverage_note": "准备度框架、具体模型的审阅以及独立评估的约定均有公开依据；签约与独立评估的完成是两个节点。"
+  },
+  {
+   "id": "I25",
+   "title": "公共可及性",
+   "kind": "企业治理能力",
+   "group_id": "CG2",
+   "group_title": "福利责任",
+   "scope": "原案工作对象：比较不同访问条件下的任务完成率，保留可用的人工服务。",
+   "coverage_note": "适应性控制器、手语服务和语音辅助的用户群体与服务边界明确；用户实际可及性仍受地区、设备和试点资格限制。"
+  },
+  {
+   "id": "I26",
+   "title": "社会契约",
+   "kind": "企业治理能力",
+   "group_id": "CG2",
+   "group_title": "福利责任",
+   "scope": "原案工作对象：协商自动化收益归属、职责移交和下一轮复议条件。",
+   "coverage_note": "记录正式条款、成员批准和较弱的协商安排，按签约主体、职业与项目限定协议范围。"
+  },
+  {
+   "id": "I44",
+   "title": "AI产品设计",
+   "kind": "企业治理能力",
+   "group_id": "CG4",
+   "group_title": "科研业务AI化",
+   "scope": "原案工作对象：生成备选设计，比较可制造性、可用性和维护成本。",
+   "coverage_note": "有公司实际使用生成式设计、制造原型和更换工艺的案例；原型通过不直接说明量产可靠性或下游收益。"
+  },
+  {
+   "id": "I45",
+   "title": "智能营销",
+   "kind": "企业治理能力",
+   "group_id": "CG4",
+   "group_title": "科研业务AI化",
+   "scope": "原案工作对象：检验内容承诺与产品证据一致，跟踪退订和更正请求。",
+   "coverage_note": "企业公开活动目标、使用资产和经营口径；应把公司估计的节约、互动率和真实增量销售区分。"
+  },
+  {
+   "id": "K50",
+   "title": "AI治理伦理与合规",
+   "kind": "二级技能",
+   "group_id": "DISC14",
+   "group_title": "治理与组织科学",
+   "scope": "理论：价值冲突 公平 责任 权利与风险治理原理。应用：影响评估 审核 数据授权 组织问责与事件处置。",
+   "coverage_note": ""
+  },
+  {
+   "id": "M01",
+   "title": "大语言与代码基础模型",
+   "kind": "技术方向",
+   "group_id": "SECTORM",
+   "group_title": "模型与学习系统",
+   "scope": "原案工作对象：可供应用调用或再训练的语言／代码模型、模型卡及评估报告",
+   "coverage_note": ""
+  },
+  {
+   "id": "M02",
+   "title": "视觉理解与图像生成",
+   "kind": "技术方向",
+   "group_id": "SECTORM",
+   "group_title": "模型与学习系统",
+   "scope": "原案工作对象：视觉分类或描述、生成图像及来源标记",
+   "coverage_note": ""
+  },
+  {
+   "id": "M04",
+   "title": "语音合成TTS",
+   "kind": "技术方向",
+   "group_id": "SECTORM",
+   "group_title": "模型与学习系统",
+   "scope": "原案工作对象：带可追溯授权记录的音频成品或可调用语音接口",
+   "coverage_note": ""
+  },
+  {
+   "id": "M06",
+   "title": "视频与多模态基础模型",
+   "kind": "技术方向",
+   "group_id": "SECTORM",
+   "group_title": "模型与学习系统",
+   "scope": "原案工作对象：带片段时间码的理解结果或可追溯生成视频",
+   "coverage_note": ""
+  }
+ ],
+ "events": [
+  {
+   "id": "EV55E998DAA0",
+   "date": "2019-11-05",
+   "date_precision": "日",
+   "title": "GPT-2 开放最大权重，并附检测工具和模型卡",
+   "actor": "美国｜OpenAI 发布决策团队、外部研究伙伴",
+   "action": "在分阶段发布后，OpenAI 公开 15 亿参数版本和输出检测器，报告阶段性合作、偏差观察和误用监测结果。发布方将内部定性偏差检查写进模型卡。",
+   "evidence": "记录本次解锁的版本及配套文档，核查文档明确列出的评估缺口。缺少大规模误用报告不足以证明不存在误用。",
+   "stage": "企业自主发布策略",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "",
+   "track": "企业治理",
+   "batch": "现有",
+   "legacy_ids": [
+    "B206"
+   ],
+   "governance": {
+    "line": "企业自律",
+    "jurisdiction": "CO",
+    "jurisdiction_name": "企业",
+    "jurisdiction_group": "企业",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "双向",
+    "families": [
+     "X02",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "分阶段开放权重＋检测工具，原标X12有误",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "I12",
+     "why": "对照“安全评测”：在分阶段发布后，OpenAI 公开 15 亿参数版本和输出检测器，报告阶段性合作、偏差观察和误用监测结果。发布方将内部定性偏差检查写进模型卡。",
+     "level": "直接记录"
+    },
+    {
+     "id": "M01",
+     "why": "对照“大语言与代码基础模型”：在分阶段发布后，OpenAI 公开 15 亿参数版本和输出检测器，报告阶段性合作、偏差观察和误用监测结果。发布方将内部定性偏差检查写进模型卡。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFC3A668CE80",
+     "title": "OpenAI｜GPT-2: 1.5B release（模型权重、检测器和模型卡）",
+     "url": "https://openai.com/index/gpt-2-1-5b-release/"
+    }
+   ]
+  },
+  {
+   "id": "EVD2BCC83867",
+   "date": "2021-04-21",
+   "date_precision": "日",
+   "title": "欧委会提出《人工智能法》草案",
+   "actor": "欧盟委员会",
+   "action": "按不可接受、高、有限、最小四级风险设定义务；原草案未覆盖通用模型。",
+   "evidence": "公开报道可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "EU",
+    "jurisdiction_name": "欧盟",
+    "jurisdiction_group": "欧盟",
+    "actor_type": "政府",
+    "instrument": "立法",
+    "direction": "约束",
+    "families": [
+     "X08",
+     "X09",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X08",
+      "target": "K50",
+      "effect": "约束"
+     },
+     {
+      "family": "X08",
+      "target": "G06",
+      "effect": "约束"
+     },
+     {
+      "family": "X09",
+      "target": "K12",
+      "effect": "约束"
+     },
+     {
+      "family": "X09",
+      "target": "P09",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "欧盟立法（文本），治理对象：算法决策与歧视、生物识别与监控、生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G06",
+     "why": "该立法直接改变算法决策与歧视领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该立法直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "立法类治理工具在算法决策与歧视、生物识别与监控、生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFD1BE144F7E",
+     "title": "欧委会提出《人工智能法》草案（artificialintelligenceact.eu）",
+     "url": "https://artificialintelligenceact.eu/developments/"
+    }
+   ]
+  },
+  {
+   "id": "EV0F84955A66",
+   "date": "2022-12-11",
+   "date_precision": "日",
+   "title": "中国公开深度合成服务规定",
+   "actor": "中国内地｜网信办等三部门",
+   "action": "适用于境内深度合成互联网信息服务，要求服务提供者履行管理责任，对可能导致公众混淆的特定内容作显著标识。规章在 11 月 25 日签署。",
+   "evidence": "第十六、十七条区分技术标识与显著标识。",
+   "stage": "部门规章公布；2023-01-10 施行",
+   "stage_std": "制度生效/施行",
+   "claim_tier": "生效/设立",
+   "access_state": "",
+   "track": "政府与社会治理",
+   "batch": "现有",
+   "legacy_ids": [
+    "J01"
+   ],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "CN",
+    "jurisdiction_name": "中国",
+    "jurisdiction_group": "中国",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "约束",
+    "families": [
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "适用于境内深度合成互联网信息服务，要求服务提供者履行管理责任，对可能导致公众混淆的特定内容作显著标识。规章在 11 月 25 日签署。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "对照“内容溯源与社会信任”：适用于境内深度合成互联网信息服务，要求服务提供者履行管理责任，对可能导致公众混淆的特定内容作显著标识。规章在 11 月 25 日签署。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "对照“AI治理伦理与合规”：适用于境内深度合成互联网信息服务，要求服务提供者履行管理责任，对可能导致公众混淆的特定内容作显著标识。规章在 11 月 25 日签署。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF7AC3C818C6",
+     "title": "国家网信办等三部门｜互联网信息服务深度合成管理规定（网站发布）",
+     "url": "https://www.cac.gov.cn/2022-12/11/c_1672221949354811.htm"
+    }
+   ]
+  },
+  {
+   "id": "EVB867158DFB",
+   "date": "2023-01-10",
+   "date_precision": "日",
+   "title": "《互联网信息服务深度合成管理规定》施行",
+   "actor": "国家网信办等三部门",
+   "action": "深度合成服务须对生成内容显著标识、核验用户真实身份并建立辟谣机制。",
+   "evidence": "原文可核对生效、设立或签署日期与适用范围。",
+   "stage": "制度生效/施行",
+   "stage_std": "制度生效/施行",
+   "claim_tier": "生效/设立",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "原文",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "CN",
+    "jurisdiction_name": "中国",
+    "jurisdiction_group": "中国",
+    "actor_type": "监管",
+    "instrument": "行政令/规章",
+    "direction": "约束",
+    "families": [
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "中国行政令/规章（生效/设立），治理对象：生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该行政令/规章直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "行政令/规章类治理工具在生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF4FC5F8489C",
+     "title": "《互联网信息服务深度合成管理规定》施行（gov.cn）",
+     "url": "https://www.gov.cn/zhengce/zhengceku/2022-12/12/content_5731431.htm"
+    }
+   ]
+  },
+  {
+   "id": "EV713C5CC391",
+   "date": "2023-03-20",
+   "date_precision": "日",
+   "title": "可口可乐启动 Create Real Magic 数字创作活动",
+   "actor": "The Coca-Cola Company、OpenAI、Bain",
+   "action": "公司向参与创作者开放部分品牌资产和生成工具，征集可用于展示的作品。",
+   "evidence": "查活动规则、资产使用范围与投稿展示安排；公开的是品牌活动而非销量增益。",
+   "stage": "营销活动上线",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "",
+   "track": "企业治理",
+   "batch": "补录",
+   "legacy_ids": [],
+   "governance": {
+    "line": "企业推进",
+    "jurisdiction": "CO",
+    "jurisdiction_name": "企业",
+    "jurisdiction_group": "企业",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "促进",
+    "families": [
+     "X03"
+    ],
+    "relevance": "边缘",
+    "note": "",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "I45",
+     "why": "品牌授予有限创作权限并保留展示筛选权。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF76EC31C919",
+     "title": "Coca-Cola Invites Digital Artists to ‘Create Real Magic’ Using New AI Platform",
+     "url": "https://www.coca-colacompany.com/media-center/coca-cola-invites-digital-artists-to-create-real-magic-using-new-ai-platform"
+    }
+   ]
+  },
+  {
+   "id": "EVBC4D9D83D9",
+   "date": "2023-04-11",
+   "date_precision": "日",
+   "title": "网信办发布《生成式人工智能服务管理办法（征求意见稿）》",
+   "actor": "国家网信办",
+   "action": "要求生成内容“真实准确”、训练数据合法，并对提供者设安全评估与备案义务。",
+   "evidence": "公开报道可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "CN",
+    "jurisdiction_name": "中国",
+    "jurisdiction_group": "中国",
+    "actor_type": "监管",
+    "instrument": "行政令/规章",
+    "direction": "约束",
+    "families": [
+     "X01",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X01",
+      "target": "M01",
+      "effect": "约束"
+     },
+     {
+      "family": "X01",
+      "target": "G05",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "中国行政令/规章（文本），治理对象：前沿通用模型、生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G05",
+     "why": "该行政令/规章直接改变前沿通用模型领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该行政令/规章直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "行政令/规章类治理工具在前沿通用模型、生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF78E5F5D761",
+     "title": "网信办发布《生成式人工智能服务管理办法（征求意见稿）》（thepaper.cn）",
+     "url": "https://www.thepaper.cn/newsDetail_forward_22652887"
+    }
+   ]
+  },
+  {
+   "id": "EVBCBD26D811",
+   "date": "2023-05-16",
+   "date_precision": "日",
+   "title": "Apple 预告 Live Speech 与 Personal Voice 等辅助功能",
+   "actor": "Apple",
+   "action": "公司公布为部分言语障碍用户设计的文本转语音及个人声音等功能，并说明后续推出安排。",
+   "evidence": "查原公告的用户群体及设备端隐私说明；本日属于功能预告。",
+   "stage": "设计披露",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "",
+   "track": "企业治理",
+   "batch": "补录",
+   "legacy_ids": [],
+   "governance": {
+    "line": "企业自律",
+    "jurisdiction": "CO",
+    "jurisdiction_name": "企业",
+    "jurisdiction_group": "企业",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "双向",
+    "families": [
+     "X03",
+     "X12"
+    ],
+    "relevance": "相关",
+    "note": "个人声音克隆功能，原标仅X12",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "I25",
+     "why": "支持不同表达方式，给出适用场景和交互替代路径。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF033CA3DE97",
+     "title": "Apple previews Live Speech, Personal Voice, and more new accessibility features - Apple",
+     "url": "https://www.apple.com/newsroom/2023/05/apple-previews-live-speech-personal-voice-and-more-new-accessibility-features/"
+    }
+   ]
+  },
+  {
+   "id": "EV2408BBBC53",
+   "date": "2023-05-20",
+   "date_precision": "日",
+   "title": "G7 广岛峰会启动“广岛 AI 进程”",
+   "actor": "G7 领导人",
+   "action": "领导人公报要求在年内就生成式 AI 的治理、知识产权和虚假信息形成部长级讨论成果。",
+   "evidence": "原文可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "原文",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "INT-G7",
+    "jurisdiction_name": "G7",
+    "jurisdiction_group": "国际/多边",
+    "actor_type": "国际组织",
+    "instrument": "倡议/原则",
+    "direction": "约束",
+    "families": [
+     "X01",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X01",
+      "target": "M01",
+      "effect": "约束"
+     },
+     {
+      "family": "X01",
+      "target": "G05",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "G7倡议/原则（文本），治理对象：前沿通用模型、生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G05",
+     "why": "该倡议/原则直接改变前沿通用模型领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该倡议/原则直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "倡议/原则类治理工具在前沿通用模型、生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF14F269C1DF",
+     "title": "G7 广岛峰会启动“广岛 AI 进程”（japan.go.jp）",
+     "url": "https://www.japan.go.jp/kizuna/2024/02/hiroshima_ai_process.html"
+    }
+   ]
+  },
+  {
+   "id": "EVFAF5EBE998",
+   "date": "2023-06-14",
+   "date_precision": "日",
+   "title": "欧洲议会通过 AI 法谈判立场，加入基础模型义务",
+   "actor": "欧洲议会",
+   "action": "议会版本扩大实时远程生物识别禁令，并为基础模型和生成式 AI 增设透明与版权摘要义务。",
+   "evidence": "公开报道可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "EU",
+    "jurisdiction_name": "欧盟",
+    "jurisdiction_group": "欧盟",
+    "actor_type": "议会",
+    "instrument": "立法",
+    "direction": "约束",
+    "families": [
+     "X01",
+     "X03",
+     "X09"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X01",
+      "target": "M01",
+      "effect": "约束"
+     },
+     {
+      "family": "X01",
+      "target": "G05",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     },
+     {
+      "family": "X09",
+      "target": "K12",
+      "effect": "约束"
+     },
+     {
+      "family": "X09",
+      "target": "P09",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "欧盟立法（文本），治理对象：前沿通用模型、生成内容与深度伪造、生物识别与监控。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G05",
+     "why": "该立法直接改变前沿通用模型领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该立法直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G06",
+     "why": "该立法直接改变生物识别与监控领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "立法类治理工具在前沿通用模型、生成内容与深度伪造、生物识别与监控上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFD1BE144F7E",
+     "title": "欧洲议会通过 AI 法谈判立场，加入基础模型义务（artificialintelligenceact.eu）",
+     "url": "https://artificialintelligenceact.eu/developments/"
+    }
+   ]
+  },
+  {
+   "id": "EV048BB0C730",
+   "date": "2023-06-20",
+   "date_precision": "日",
+   "title": "网信办公布深度合成服务算法备案清单",
+   "actor": "国家互联网信息办公室",
+   "action": "深度合成服务的公开备案名单出现，公众可以按具体服务和算法查找备案信息。",
+   "evidence": "查6月公告及所附的《境内深度合成服务算法备案清单（2023年6月）》。",
+   "stage": "备案公告",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "",
+   "track": "政府与社会治理",
+   "batch": "补录",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "CN",
+    "jurisdiction_name": "中国",
+    "jurisdiction_group": "中国",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "约束",
+    "families": [
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "G06",
+     "why": "监管记录细化到深度合成业务",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "实际名单记录了生成内容服务的提供者",
+     "level": "直接记录"
+    },
+    {
+     "id": "POL",
+     "why": "深度合成服务的公开备案名单出现，公众可以按具体服务和算法查找备案信息。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF4B3D1AE27D",
+     "title": "国家互联网信息办公室关于发布深度合成服务算法备案信息的公告_中央网络安全和信息化委员会办公室",
+     "url": "https://www.cac.gov.cn/2023-06/20/c_1688910683316256.htm"
+    }
+   ]
+  },
+  {
+   "id": "EV099C9D2933",
+   "date": "2023-07-13",
+   "date_precision": "日",
+   "title": "《生成式人工智能服务管理暂行办法》公布",
+   "actor": "国家网信办等七部门",
+   "action": "相比征求意见稿放宽“真实准确”要求，排除研发阶段适用，8 月 15 日施行（库内已有）。",
+   "evidence": "原文可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "原文",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "CN",
+    "jurisdiction_name": "中国",
+    "jurisdiction_group": "中国",
+    "actor_type": "监管",
+    "instrument": "行政令/规章",
+    "direction": "约束",
+    "families": [
+     "X01",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X01",
+      "target": "M01",
+      "effect": "约束"
+     },
+     {
+      "family": "X01",
+      "target": "G05",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "中国行政令/规章（文本），治理对象：前沿通用模型、生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G05",
+     "why": "该行政令/规章直接改变前沿通用模型领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该行政令/规章直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "行政令/规章类治理工具在前沿通用模型、生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF970809F15E",
+     "title": "《生成式人工智能服务管理暂行办法》公布（cac.gov.cn）",
+     "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm"
+    }
+   ]
+  },
+  {
+   "id": "EV9F0F3E5F56",
+   "date": "2023-07-14",
+   "date_precision": "日",
+   "title": "演员工会罢工开始，数字替身成为谈判焦点",
+   "actor": "SAG-AFTRA",
+   "action": "罢工持续至 11 月，后续协议加入数字替身同意与报酬条款（库内已有）。",
+   "evidence": "公开报道可核对生效、设立或签署日期与适用范围。",
+   "stage": "其他",
+   "stage_std": "其他",
+   "claim_tier": "生效/设立",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "社会动员",
+    "jurisdiction": "US",
+    "jurisdiction_name": "美国联邦",
+    "jurisdiction_group": "美国联邦",
+    "actor_type": "社会",
+    "instrument": "",
+    "direction": "约束",
+    "families": [
+     "X12",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X12",
+      "target": "K51",
+      "effect": "约束"
+     },
+     {
+      "family": "X12",
+      "target": "I22",
+      "effect": "约束"
+     },
+     {
+      "family": "X12",
+      "target": "I23",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "CIV",
+     "why": "社会主体以公开行动推动劳动与就业的治理。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF0F16B93810",
+     "title": "演员工会罢工开始，数字替身成为谈判焦点（Www.Wikipedia.org）",
+     "url": "https://Www.Wikipedia.org/wiki/2023_SAG-AFTRA_strike"
+    }
+   ]
+  },
+  {
+   "id": "EV30FD64F454",
+   "date": "2023-08-15",
+   "date_precision": "日",
+   "title": "向境内公众提供生成式服务纳入专门规则",
+   "actor": "中国内地｜网信办等七部门",
+   "action": "七部门 7 月公布的暂行办法开始施行，覆盖向境内公众提供生成式内容的服务。内部研发、应用且未向境内公众提供此类服务的情形有明确范围界定。",
+   "evidence": "第二条规定适用范围，第十七条规定具有舆论属性或社会动员能力时的安全评估及算法备案事项。",
+   "stage": "部门规章施行",
+   "stage_std": "制度生效/施行",
+   "claim_tier": "生效/设立",
+   "access_state": "",
+   "track": "政府与社会治理",
+   "batch": "现有",
+   "legacy_ids": [
+    "J03"
+   ],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "CN",
+    "jurisdiction_name": "中国",
+    "jurisdiction_group": "中国",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "约束",
+    "families": [
+     "X01",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "七部门 7 月公布的暂行办法开始施行，覆盖向境内公众提供生成式内容的服务。内部研发、应用且未向境内公众提供此类服务的情形有明确范围界定。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G06",
+     "why": "对照“AI治理伦理与组织制度”：七部门 7 月公布的暂行办法开始施行，覆盖向境内公众提供生成式内容的服务。内部研发、应用且未向境内公众提供此类服务的情形有明确范围界定。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "对照“AI治理伦理与合规”：七部门 7 月公布的暂行办法开始施行，覆盖向境内公众提供生成式内容的服务。内部研发、应用且未向境内公众提供此类服务的情形有明确范围界定。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFAB4709174D",
+     "title": "国家网信办等七部门｜生成式人工智能服务管理暂行办法（网站发布）",
+     "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm"
+    }
+   ]
+  },
+  {
+   "id": "EV30DDA0EAF7",
+   "date": "2023-09-27",
+   "date_precision": "日",
+   "title": "加拿大《生成式 AI 自愿行为准则》",
+   "actor": "创新、科学与经济发展部",
+   "action": "首批签署者包括 Cohere、OpenText 等，承诺问责、安全、公平、透明、人工监督与鲁棒性。",
+   "evidence": "公开报道可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "CA",
+    "jurisdiction_name": "加拿大",
+    "jurisdiction_group": "加拿大",
+    "actor_type": "政府",
+    "instrument": "自律承诺",
+    "direction": "约束",
+    "families": [
+     "X01",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X01",
+      "target": "M01",
+      "effect": "约束"
+     },
+     {
+      "family": "X01",
+      "target": "G05",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "加拿大自律承诺（文本），治理对象：前沿通用模型、生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G05",
+     "why": "该自律承诺直接改变前沿通用模型领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该自律承诺直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "自律承诺类治理工具在前沿通用模型、生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFAC2430B886",
+     "title": "加拿大《生成式 AI 自愿行为准则》（nortonrosefulbright.com）",
+     "url": "https://nortonrosefulbright.com/en/inside-fintech/blog/2023/11/advances-in-artificial-intelligence-legislation-in-canada-part-i"
+    }
+   ]
+  },
+  {
+   "id": "EV66EB206A6D",
+   "date": "2023-09-28",
+   "date_precision": "日",
+   "title": "斯洛伐克大选前夕出现伪造的候选人音频",
+   "actor": "斯洛伐克选举",
+   "action": "选前静默期（投票前两天）流传伪造的 Šimečka 与记者通话录音；被视为首例可能影响全国选举的音频深度伪造。",
+   "evidence": "公开报道可核对执法、裁决或实施的日期、对象与措施。",
+   "stage": "部署或运行证据",
+   "stage_std": "部署或运行证据",
+   "claim_tier": "执行",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "事故症状",
+    "jurisdiction": "SK",
+    "jurisdiction_name": "斯洛伐克",
+    "jurisdiction_group": "其他",
+    "actor_type": "社会",
+    "instrument": "",
+    "direction": "",
+    "families": [
+     "X03",
+     "X15"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "G08",
+     "why": "真实事故暴露生成内容与深度伪造的风险，是后续治理措施的事实依据。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFC7E6401937",
+     "title": "斯洛伐克大选前夕出现伪造的候选人音频（incidentdatabase.ai）",
+     "url": "https://incidentdatabase.ai/cite/573/"
+    }
+   ]
+  },
+  {
+   "id": "EV64FA9002A2",
+   "date": "2023-10-26",
+   "date_precision": "日",
+   "title": "《在线安全法》获御准",
+   "actor": "英国议会",
+   "action": "对平台设定非法内容与儿童保护义务，Ofcom 为监管者；随后修订将分享私密深度伪造入罪。",
+   "evidence": "原文可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "原文",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "UK",
+    "jurisdiction_name": "英国",
+    "jurisdiction_group": "英国",
+    "actor_type": "议会",
+    "instrument": "立法",
+    "direction": "约束",
+    "families": [
+     "X16",
+     "X13",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X16",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X16",
+      "target": "K41",
+      "effect": "约束"
+     },
+     {
+      "family": "X13",
+      "target": "G07",
+      "effect": "约束"
+     },
+     {
+      "family": "X13",
+      "target": "K14",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "英国立法（文本），治理对象：平台推荐与内容治理、未成年人与陪伴聊天、生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该立法直接改变平台推荐与内容治理领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G07",
+     "why": "该立法直接改变未成年人与陪伴聊天领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "立法类治理工具在平台推荐与内容治理、未成年人与陪伴聊天、生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF07BFD1F8E9",
+     "title": "《在线安全法》获御准（gov.uk）",
+     "url": "https://www.gov.uk/government/collections/online-safety-act"
+    }
+   ]
+  },
+  {
+   "id": "EVF39E2CE2D8",
+   "date": "2023-10-30",
+   "date_precision": "日",
+   "title": "G7 发布先进 AI 系统国际指导原则与行为准则",
+   "actor": "G7 领导人",
+   "action": "11 条指导原则与配套自愿行为准则面向开发先进基础模型的组织，要求部署前风险评估、事故报告与内容溯源。",
+   "evidence": "原文可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "原文",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "INT-G7",
+    "jurisdiction_name": "G7",
+    "jurisdiction_group": "国际/多边",
+    "actor_type": "国际组织",
+    "instrument": "标准框架",
+    "direction": "约束",
+    "families": [
+     "X01",
+     "X03",
+     "X06"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X01",
+      "target": "M01",
+      "effect": "约束"
+     },
+     {
+      "family": "X01",
+      "target": "G05",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     },
+     {
+      "family": "X06",
+      "target": "T05",
+      "effect": "约束"
+     },
+     {
+      "family": "X06",
+      "target": "T07",
+      "effect": "约束"
+     },
+     {
+      "family": "X06",
+      "target": "K12",
+      "effect": "约束"
+     },
+     {
+      "family": "X06",
+      "target": "P09",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "G7标准框架（文本），治理对象：前沿通用模型、生成内容与深度伪造、自主智能体与网络安全。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G05",
+     "why": "该标准框架直接改变前沿通用模型领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该标准框架直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "标准框架类治理工具在前沿通用模型、生成内容与深度伪造、自主智能体与网络安全上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF10E094B074",
+     "title": "G7 发布先进 AI 系统国际指导原则与行为准则（digital-strategy.ec.europa.eu）",
+     "url": "https://digital-strategy.ec.europa.eu/en/library/g7-leaders-statement-hiroshima-ai-process"
+    }
+   ]
+  },
+  {
+   "id": "EV078002AB0D",
+   "date": "2023-12-05",
+   "date_precision": "日",
+   "title": "表演者批准影视集体协议中的数字替身保护",
+   "actor": "SAG-AFTRA、签约影视制片方",
+   "action": "工会成员投票批准新协议，约定特定数字替身的创建、使用、同意与补偿规则。",
+   "evidence": "核对工会批准公告及合同的定义和例外；不能直接外推至其他行业。",
+   "stage": "成员批准协议",
+   "stage_std": "组织设立/协议签署",
+   "claim_tier": "生效/设立",
+   "access_state": "",
+   "track": "企业治理",
+   "batch": "补录",
+   "legacy_ids": [],
+   "governance": {
+    "line": "企业自律",
+    "jurisdiction": "CO",
+    "jurisdiction_name": "企业",
+    "jurisdiction_group": "企业",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "约束",
+    "families": [
+     "X12",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "数字替身保护",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "I26",
+     "why": "个人形象与劳动报酬如何被 AI 使用进入集体谈判。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF4330D3C2E2",
+     "title": "SAG-AFTRA Members Approve 2023 TV/Theatrical Contracts Tentative Agreement | SAG-AFTRA",
+     "url": "https://www.sagaftra.org/sag-aftra-members-approve-2023-tvtheatrical-contracts-tentative-agreement"
+    }
+   ]
+  },
+  {
+   "id": "EV3E3E2F7766",
+   "date": "2024",
+   "date_precision": "年",
+   "title": "IBM 披露用 Firefly 制作数字营销视觉素材的实际活动",
+   "actor": "IBM、Adobe",
+   "action": "IBM 的创意团队在品牌创作流程中使用生成工具并挑选素材，Adobe 公布该活动结果。",
+   "evidence": "合作方案例列明特定活动及其统计口径；活动反馈不足以证明全公司广告的平均因果收益。",
+   "stage": "营销案例披露",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "",
+   "track": "企业治理",
+   "batch": "补录",
+   "legacy_ids": [],
+   "governance": {
+    "line": "企业推进",
+    "jurisdiction": "CO",
+    "jurisdiction_name": "企业",
+    "jurisdiction_group": "企业",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "促进",
+    "families": [
+     "X03"
+    ],
+    "relevance": "边缘",
+    "note": "",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "I45",
+     "why": "人工选择的生成素材被用于实际营销活动。",
+     "level": "直接记录"
+    },
+    {
+     "id": "I44",
+     "why": "可观察设计候选的生成与选择，证据限于视觉创意。",
+     "level": "局部先例"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF935354228B",
+     "title": "IBM Reimagines Content Creation and Digital Marketing with Adobe Firefly Generative AI",
+     "url": "https://business.adobe.com/uk/blog/the-latest/ibm-reimagines-content-creation-digital-marketing-adobe-firefly-generative-ai"
+    }
+   ]
+  },
+  {
+   "id": "EVD807BE494A",
+   "date": "2024-01-21",
+   "date_precision": "日",
+   "title": "新罕布什尔初选前出现冒充拜登的 AI 自动电话",
+   "actor": "未具名政治顾问",
+   "action": "电话劝阻选民参加初选，直接促成 FCC 2 月裁定与后续罚款。",
+   "evidence": "公开报道可核对执法、裁决或实施的日期、对象与措施。",
+   "stage": "部署或运行证据",
+   "stage_std": "部署或运行证据",
+   "claim_tier": "执行",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "事故症状",
+    "jurisdiction": "US-NH",
+    "jurisdiction_name": "新罕布什尔州",
+    "jurisdiction_group": "美国各州",
+    "actor_type": "社会",
+    "instrument": "",
+    "direction": "",
+    "families": [
+     "X03",
+     "X15"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "G08",
+     "why": "真实事故暴露生成内容与深度伪造的风险，是后续治理措施的事实依据。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF189CA05AD6",
+     "title": "新罕布什尔初选前出现冒充拜登的 AI 自动电话（theconversation.com）",
+     "url": "https://theconversation.com/fake-biden-robocall-to-new-hampshire-voters-highlights-how-easy-it-is-to-make-deepfakes-and-how-hard-it-is-to-defend-against-ai-generated-disinformation-221744"
+    }
+   ]
+  },
+  {
+   "id": "EVFD3E2C1AEA",
+   "date": "2024-02-02",
+   "date_precision": "日",
+   "title": "跨国公司香港员工在深度伪造视频会议中被骗约 2 亿港元",
+   "actor": "香港警方披露",
+   "action": "香港警方 2 月 2 日披露：员工在多人视频会议中见到伪造的 CFO 与同事后转账约 2 亿港元（约 2560 万美元）；后确认受害公司为 Arup。",
+   "evidence": "公开报道可核对执法、裁决或实施的日期、对象与措施。",
+   "stage": "部署或运行证据",
+   "stage_std": "部署或运行证据",
+   "claim_tier": "执行",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "事故症状",
+    "jurisdiction": "HK",
+    "jurisdiction_name": "中国香港",
+    "jurisdiction_group": "中国香港",
+    "actor_type": "社会",
+    "instrument": "",
+    "direction": "",
+    "families": [
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "G08",
+     "why": "真实事故暴露生成内容与深度伪造的风险，是后续治理措施的事实依据。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF11A43B53C7",
+     "title": "跨国公司香港员工在深度伪造视频会议中被骗约 2 亿港元（oecd.ai）",
+     "url": "https://oecd.ai/en/incidents/2024-02-02-e719"
+    }
+   ]
+  },
+  {
+   "id": "EVB7A6A2C5A1",
+   "date": "2024-02-08",
+   "date_precision": "日",
+   "title": "FCC 裁定 AI 生成语音的自动电话受 TCPA 约束",
+   "actor": "联邦通信委员会（FCC）",
+   "action": "在新罕布什尔州冒充拜登的自动电话事件后，FCC 一致裁定 AI 克隆语音属于“人工或预录语音”，未经同意拨打即违法。",
+   "evidence": "公开报道可核对生效、设立或签署日期与适用范围。",
+   "stage": "制度生效/施行",
+   "stage_std": "制度生效/施行",
+   "claim_tier": "生效/设立",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "US",
+    "jurisdiction_name": "美国联邦",
+    "jurisdiction_group": "美国联邦",
+    "actor_type": "监管",
+    "instrument": "行政令/规章",
+    "direction": "约束",
+    "families": [
+     "X03",
+     "X15"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     },
+     {
+      "family": "X15",
+      "target": "G08",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "美国联邦行政令/规章（生效/设立），治理对象：生成内容与深度伪造、选举与信息生态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该行政令/规章直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "行政令/规章类治理工具在生成内容与深度伪造、选举与信息生态上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF9E7E714C4B",
+     "title": "FCC 裁定 AI 生成语音的自动电话受 TCPA 约束（mayerbrown.com）",
+     "url": "https://www.mayerbrown.com/en/insights/publications/2024/02/fcc-declares-authority-and-intent-to-regulate-ai-generated-calls-under-the-tcpa"
+    }
+   ]
+  },
+  {
+   "id": "EVF7ADE81396",
+   "date": "2024-02-15",
+   "date_precision": "日",
+   "title": "Sora 文生视频模型公布，仅向红队与少数创作者开放",
+   "actor": "OpenAI",
+   "action": "最长 60 秒的生成视频引发深度伪造担忧；公众版本到 12 月才推出（库内已有）。",
+   "evidence": "公开报道可核对发布日期、系统名称与公开的能力说明。",
+   "stage": "已公布未交付",
+   "stage_std": "已公布未交付",
+   "claim_tier": "系统",
+   "access_state": "已公布未可得",
+   "track": "研究与技术",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "能力跃迁",
+    "jurisdiction": "US",
+    "jurisdiction_name": "美国联邦",
+    "jurisdiction_group": "美国联邦",
+    "actor_type": "企业",
+    "instrument": "",
+    "direction": "",
+    "families": [
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "M02",
+     "why": "OpenAI的发布改变了生成内容与深度伪造的可得范围（已公布未可得）。",
+     "level": "直接记录"
+    },
+    {
+     "id": "M06",
+     "why": "OpenAI的发布改变了生成内容与深度伪造的可得范围（已公布未可得）。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFBFA4F4246F",
+     "title": "Sora 文生视频模型公布，仅向红队与少数创作者开放（huggingface.co）",
+     "url": "https://huggingface.co/spaces/hugging2021/GenAI-Models-2024/blob/main/index.html"
+    }
+   ]
+  },
+  {
+   "id": "EV5BFC28AF35",
+   "date": "2024-02-22",
+   "date_precision": "日",
+   "title": "Google 暂停 Gemini 生成人物图像",
+   "actor": "Google",
+   "action": "因生成历史人物图像时的多样性矫枉过正引发批评，暂停人物图像生成。",
+   "evidence": "公开报道可核对生效、设立或签署日期与适用范围。",
+   "stage": "部署或运行证据",
+   "stage_std": "部署或运行证据",
+   "claim_tier": "生效/设立",
+   "access_state": "不适用",
+   "track": "企业治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "事故症状",
+    "jurisdiction": "US",
+    "jurisdiction_name": "美国联邦",
+    "jurisdiction_group": "美国联邦",
+    "actor_type": "企业",
+    "instrument": "",
+    "direction": "",
+    "families": [
+     "X03",
+     "X08"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "G08",
+     "why": "真实事故暴露生成内容与深度伪造的风险，是后续治理措施的事实依据。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF980E568772",
+     "title": "Google 暂停 Gemini 生成人物图像（techcrunch.com）",
+     "url": "https://techcrunch.com/2024/02/22/google-gemini-image-pause-people/amp"
+    }
+   ]
+  },
+  {
+   "id": "EV4D55211CB6",
+   "date": "2024-03-13",
+   "date_precision": "日",
+   "title": "《犹他 AI 政策法》签署，设立 AI 政策办公室与监管沙盒",
+   "actor": "犹他州州长",
+   "action": "要求受监管职业在使用生成式 AI 时主动披露，并设立“学习实验室”提供监管缓释；5 月 1 日施行。",
+   "evidence": "原文可核对生效、设立或签署日期与适用范围。",
+   "stage": "制度生效/施行",
+   "stage_std": "制度生效/施行",
+   "claim_tier": "生效/设立",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "原文",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "US-UT",
+    "jurisdiction_name": "犹他州",
+    "jurisdiction_group": "美国各州",
+    "actor_type": "议会",
+    "instrument": "立法",
+    "direction": "双向",
+    "families": [
+     "X17",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X17",
+      "target": "K50",
+      "effect": "双向"
+     },
+     {
+      "family": "X17",
+      "target": "A03",
+      "effect": "双向"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "双向"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "双向"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "双向"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "犹他州立法（生效/设立），治理对象：AI 夸大宣传与消费者保护、生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G06",
+     "why": "该立法直接改变AI 夸大宣传与消费者保护领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该立法直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "立法类治理工具在AI 夸大宣传与消费者保护、生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF3E1F166B84",
+     "title": "《犹他 AI 政策法》签署，设立 AI 政策办公室与监管沙盒（le.utah.gov）",
+     "url": "https://le.utah.gov/%7E2024/bills/static/SB0149.html"
+    }
+   ]
+  },
+  {
+   "id": "EV36434907FB",
+   "date": "2024-03-21",
+   "date_precision": "日",
+   "title": "田纳西《ELVIS 法》保护声音权免受 AI 克隆",
+   "actor": "田纳西州州长",
+   "action": "将个人声音纳入形象权保护范围，未经授权以 AI 模仿歌手声音可被追责。",
+   "evidence": "公开报道可核对生效、设立或签署日期与适用范围。",
+   "stage": "制度生效/施行",
+   "stage_std": "制度生效/施行",
+   "claim_tier": "生效/设立",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "US-TN",
+    "jurisdiction_name": "田纳西州",
+    "jurisdiction_group": "美国各州",
+    "actor_type": "议会",
+    "instrument": "立法",
+    "direction": "约束",
+    "families": [
+     "X03",
+     "X04"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     },
+     {
+      "family": "X04",
+      "target": "D01",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "田纳西州立法（生效/设立），治理对象：生成内容与深度伪造、训练数据与版权。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该立法直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "D01",
+     "why": "该立法直接改变训练数据与版权领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "立法类治理工具在生成内容与深度伪造、训练数据与版权上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFCC182B8DB3",
+     "title": "田纳西《ELVIS 法》保护声音权免受 AI 克隆（hsfkramer.com）",
+     "url": "https://www.hsfkramer.com/es/insights/2024-05/states-take-varying-approaches-to-ai-regulation"
+    }
+   ]
+  },
+  {
+   "id": "EV376BDC44B6",
+   "date": "2024-04-16",
+   "date_precision": "日",
+   "title": "京东在两个直播间实际启用创始人 AI 数字人",
+   "actor": "京东",
+   "action": "京东家电与京东超市直播间在同一次直播使用刘强东的 AI 数字形象“采销东哥”作商品展示。",
+   "evidence": "公司事后复盘指明直播日、两个渠道和首小时超过 2,000 万次观看。单位是观看次数；公司没有披露相对于真人直播的净增量。",
+   "stage": "营销活动运行",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "",
+   "track": "企业治理",
+   "batch": "补录",
+   "legacy_ids": [],
+   "governance": {
+    "line": "企业推进",
+    "jurisdiction": "CO",
+    "jurisdiction_name": "企业",
+    "jurisdiction_group": "企业",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "促进",
+    "families": [
+     "X03"
+    ],
+    "relevance": "相关",
+    "note": "",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "I45",
+     "why": "智能生成的角色进入真实交易渠道，可把合成素材、投放渠道和活动结果分开记录。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFE8B75A35B4",
+     "title": "JD.com Debuts AI Digital Representative of Founder Richard Liu During Livestream, Drawing 20 Million Views in Under One Hour - JD Corporate Blog",
+     "url": "https://jdcorporateblog.com/jd-com-debuts-ai-digital-representative-of-founder-richard-liu-during-livestream-drawing-20-million-views-in-under-one-hour/"
+    }
+   ]
+  },
+  {
+   "id": "EV80BFF9DF36",
+   "date": "2024-05-03",
+   "date_precision": "日",
+   "title": "OECD 更新 AI 原则以覆盖生成式 AI",
+   "actor": "OECD 部长理事会",
+   "action": "修订 2019 年原则，加入虚假信息、知识产权、环境可持续与“安全可退出”机制等表述。",
+   "evidence": "原文可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "原文",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "INT-OECD",
+    "jurisdiction_name": "OECD",
+    "jurisdiction_group": "国际/多边",
+    "actor_type": "国际组织",
+    "instrument": "倡议/原则",
+    "direction": "约束",
+    "families": [
+     "X01",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X01",
+      "target": "M01",
+      "effect": "约束"
+     },
+     {
+      "family": "X01",
+      "target": "G05",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "OECD倡议/原则（文本），治理对象：前沿通用模型、生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G05",
+     "why": "该倡议/原则直接改变前沿通用模型领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该倡议/原则直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "倡议/原则类治理工具在前沿通用模型、生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFE478CB3D0A",
+     "title": "OECD 更新 AI 原则以覆盖生成式 AI（oecd.org）",
+     "url": "https://www.oecd.org/en/about/news/press-releases/2024/05/oecd-updates-ai-principles-to-stay-abreast-of-rapid-technological-developments.html"
+    }
+   ]
+  },
+  {
+   "id": "EV88D339F226",
+   "date": "2024-05-30",
+   "date_precision": "日",
+   "title": "《生成式 AI 治理模范框架》发布",
+   "actor": "IMDA；AI Verify 基金会",
+   "action": "九个维度覆盖问责、数据、可信开发、事故报告、内容溯源等。",
+   "evidence": "公开报道可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "SG",
+    "jurisdiction_name": "新加坡",
+    "jurisdiction_group": "新加坡",
+    "actor_type": "监管",
+    "instrument": "标准框架",
+    "direction": "约束",
+    "families": [
+     "X01",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X01",
+      "target": "M01",
+      "effect": "约束"
+     },
+     {
+      "family": "X01",
+      "target": "G05",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "新加坡标准框架（文本），治理对象：前沿通用模型、生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G05",
+     "why": "该标准框架直接改变前沿通用模型领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该标准框架直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "标准框架类治理工具在前沿通用模型、生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF2D5B117513",
+     "title": "《生成式 AI 治理模范框架》发布（morganlewis.com）",
+     "url": "https://www.morganlewis.com/ja/pubs/2024/07/singapore-expands-its-ai-governance-approach-to-include-generative-ai"
+    }
+   ]
+  },
+  {
+   "id": "EVF2DFB03AA4",
+   "date": "2024-09-17",
+   "date_precision": "日",
+   "title": "加州签署选举深度伪造法 AB 2655 与 AB 2839",
+   "actor": "加州州长 Newsom",
+   "action": "要求大型平台删除或标注选举期间的欺骗性深度伪造，并允许起诉发布者。",
+   "evidence": "公开报道可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "US-CA",
+    "jurisdiction_name": "加州",
+    "jurisdiction_group": "美国各州",
+    "actor_type": "议会",
+    "instrument": "立法",
+    "direction": "约束",
+    "families": [
+     "X03",
+     "X15"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     },
+     {
+      "family": "X15",
+      "target": "G08",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "加州立法（文本），治理对象：生成内容与深度伪造、选举与信息生态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该立法直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "立法类治理工具在生成内容与深度伪造、选举与信息生态上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF4DC674833E",
+     "title": "加州签署选举深度伪造法 AB 2655 与 AB 2839（ccianet.org）",
+     "url": "https://ccianet.org/?p=925518"
+    }
+   ]
+  },
+  {
+   "id": "EV8E01F9E13D",
+   "date": "2024-09-19",
+   "date_precision": "日",
+   "title": "加州签署《AI 透明法》SB 942，要求生成内容提供检测工具与水印",
+   "actor": "加州州长",
+   "action": "月活超百万的生成式 AI 提供者须免费提供检测工具并在输出中嵌入潜在披露信息。",
+   "evidence": "公开报道可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "US-CA",
+    "jurisdiction_name": "加州",
+    "jurisdiction_group": "美国各州",
+    "actor_type": "议会",
+    "instrument": "立法",
+    "direction": "约束",
+    "families": [
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "加州立法（文本），治理对象：生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该立法直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "立法类治理工具在生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF4DC674833E",
+     "title": "加州签署《AI 透明法》SB 942，要求生成内容提供检测工具与水印（ccianet.org）",
+     "url": "https://ccianet.org/?p=925518"
+    }
+   ]
+  },
+  {
+   "id": "EV28F0A2EFA6",
+   "date": "2024-09-25",
+   "date_precision": "日",
+   "title": "FTC “AI Comply 行动”处罚五家利用 AI 欺骗消费者的公司",
+   "actor": "FTC",
+   "action": "包括宣称“机器人律师”的 DoNotPay 与生成虚假评论的 Rytr；Rytr 同意令后于 2025 年被撤销（库内已有）。",
+   "evidence": "公开报道可核对执法、裁决或实施的日期、对象与措施。",
+   "stage": "执行/裁决/实施披露",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "US",
+    "jurisdiction_name": "美国联邦",
+    "jurisdiction_group": "美国联邦",
+    "actor_type": "监管",
+    "instrument": "执法/处罚",
+    "direction": "约束",
+    "families": [
+     "X17",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X17",
+      "target": "K50",
+      "effect": "约束"
+     },
+     {
+      "family": "X17",
+      "target": "A03",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "美国联邦执法/处罚（执行），治理对象：AI 夸大宣传与消费者保护、生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G06",
+     "why": "该执法/处罚直接改变AI 夸大宣传与消费者保护领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该执法/处罚直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "执法/处罚类治理工具在AI 夸大宣传与消费者保护、生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFE0DA8C6678",
+     "title": "FTC “AI Comply 行动”处罚五家利用 AI 欺骗消费者的公司（davispolk.com）",
+     "url": "https://www.davispolk.com/insights/client-update/ftc-announces-new-enforcement-initiative-targeting-deceptive-ai-practices"
+    }
+   ]
+  },
+  {
+   "id": "EV6EDDE3A2DE",
+   "date": "2024-09-26",
+   "date_precision": "日",
+   "title": "FCC 对冒充拜登的 AI 自动电话策划者处以 600 万美元罚款",
+   "actor": "FCC",
+   "action": "对政治顾问 Steve Kramer 的罚款决定生效，此前于 5 月提出；涉事电信商另行和解。",
+   "evidence": "原文可核对执法、裁决或实施的日期、对象与措施。",
+   "stage": "执行/裁决/实施披露",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "原文",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "US",
+    "jurisdiction_name": "美国联邦",
+    "jurisdiction_group": "美国联邦",
+    "actor_type": "监管",
+    "instrument": "执法/处罚",
+    "direction": "约束",
+    "families": [
+     "X03",
+     "X15"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     },
+     {
+      "family": "X15",
+      "target": "G08",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "美国联邦执法/处罚（执行），治理对象：生成内容与深度伪造、选举与信息生态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该执法/处罚直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "执法/处罚类治理工具在生成内容与深度伪造、选举与信息生态上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF952A15EA35",
+     "title": "FCC 对冒充拜登的 AI 自动电话策划者处以 600 万美元罚款（docs.fcc.gov）",
+     "url": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf"
+    }
+   ]
+  },
+  {
+   "id": "EV339BDBD433",
+   "date": "2024-10-02",
+   "date_precision": "日",
+   "title": "法院初步禁止执行加州 AB 2839 选举深度伪造法",
+   "actor": "美国联邦地区法院",
+   "action": "在 Kohls 诉 Bonta 案中，法官认为该法可能过度限制受第一修正案保护的讽刺与政治言论。",
+   "evidence": "公开报道可核对执法、裁决或实施的日期、对象与措施。",
+   "stage": "执行/裁决/实施披露",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理回退",
+    "jurisdiction": "US-CA",
+    "jurisdiction_name": "加州",
+    "jurisdiction_group": "美国各州",
+    "actor_type": "法院",
+    "instrument": "诉讼/判决",
+    "direction": "回退",
+    "families": [
+     "X03",
+     "X15"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "回退"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "回退"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "回退"
+     },
+     {
+      "family": "X15",
+      "target": "G08",
+      "effect": "回退"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "CIV",
+     "why": "加州诉讼/判决（执行），治理对象：生成内容与深度伪造、选举与信息生态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该诉讼/判决直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "诉讼/判决类治理工具在生成内容与深度伪造、选举与信息生态上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFFE4AE8B36A",
+     "title": "法院初步禁止执行加州 AB 2839 选举深度伪造法（winston.com）",
+     "url": "https://winston.com/en/insights-news/18-ai-related-laws-governor-newsom-did-not-veto"
+    }
+   ]
+  },
+  {
+   "id": "EV4B9C309A9A",
+   "date": "2024-11-20",
+   "date_precision": "日",
+   "title": "AI 安全研究所国际网络在旧金山首次会议",
+   "actor": "美国、英国、日本、韩国、新加坡、加拿大、欧盟等",
+   "action": "11 月 20—21 日在旧金山召开首次会议，10 个成员发布使命声明与先进 AI 风险评估联合声明，并公布首次多国联合测试结果。",
+   "evidence": "原文可核对生效、设立或签署日期与适用范围。",
+   "stage": "组织设立/协议签署",
+   "stage_std": "组织设立/协议签署",
+   "claim_tier": "生效/设立",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "原文",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "INT-AISI",
+    "jurisdiction_name": "AISI 国际网络",
+    "jurisdiction_group": "国际/多边",
+    "actor_type": "国际组织",
+    "instrument": "机构设立",
+    "direction": "约束",
+    "families": [
+     "X01",
+     "X03",
+     "X07"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X01",
+      "target": "M01",
+      "effect": "约束"
+     },
+     {
+      "family": "X01",
+      "target": "G05",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     },
+     {
+      "family": "X07",
+      "target": "F03",
+      "effect": "约束"
+     },
+     {
+      "family": "X07",
+      "target": "F04",
+      "effect": "约束"
+     },
+     {
+      "family": "X07",
+      "target": "G05",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "AISI 国际网络机构设立（生效/设立），治理对象：前沿通用模型、生成内容与深度伪造、生化双用途。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G05",
+     "why": "该机构设立直接改变前沿通用模型领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该机构设立直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "机构设立类治理工具在前沿通用模型、生成内容与深度伪造、生化双用途上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFEA19161E96",
+     "title": "AI 安全研究所国际网络在旧金山首次会议（digital-strategy.ec.europa.eu）",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/first-meeting-international-network-ai-safety-institutes"
+    }
+   ]
+  },
+  {
+   "id": "EVA760514485",
+   "date": "2024-12",
+   "date_precision": "月",
+   "title": "韩国国会通过《人工智能发展与信任基础法》",
+   "actor": "韩国国会",
+   "action": "全球第二部综合性 AI 法，兼顾产业促进与高影响 AI、生成式 AI 的透明与安全义务。",
+   "evidence": "公开报道可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "KR",
+    "jurisdiction_name": "韩国",
+    "jurisdiction_group": "韩国",
+    "actor_type": "议会",
+    "instrument": "立法",
+    "direction": "双向",
+    "families": [
+     "X01",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X01",
+      "target": "M01",
+      "effect": "双向"
+     },
+     {
+      "family": "X01",
+      "target": "G05",
+      "effect": "双向"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "双向"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "双向"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "双向"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "韩国立法（文本），治理对象：前沿通用模型、生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G05",
+     "why": "该立法直接改变前沿通用模型领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该立法直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "立法类治理工具在前沿通用模型、生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFD9AE5EFD87",
+     "title": "韩国国会通过《人工智能发展与信任基础法》（jdsupra.com）",
+     "url": "https://www.jdsupra.com/legalnews/ai-watch-global-regulatory-tracker-4596683/"
+    }
+   ]
+  },
+  {
+   "id": "EV2740326395",
+   "date": "2024-12-16",
+   "date_precision": "日",
+   "title": "FTC 以同意令限制 Rytr 的消费者评论生成功能",
+   "actor": "Rytr LLC、美国联邦贸易委员会",
+   "action": "FTC 通过和解后的最终命令，禁止 Rytr 提供可生成消费者评论或见证的 AI 服务，回应有关工具会补写未经用户提供的体验细节的指控。",
+   "evidence": "2025 年重开决定回溯原裁决为 2024 年 12 月 16 日，并区分当时的投诉指控与和解命令。本命令于 2025 年被撤销。",
+   "stage": "产品限制同意令",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "",
+   "track": "企业治理",
+   "batch": "补录",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "US",
+    "jurisdiction_name": "美国联邦",
+    "jurisdiction_group": "美国联邦",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "约束",
+    "families": [
+     "X17",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "FTC执法，政府",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "I45",
+     "why": "把用于营销的消费者见证与底层文本生产服务联系起来，给出特定经营者当时的功能限制。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF2F768E3C14",
+     "title": "FTC Approves Final Order against Rytr, Seller of an AI “Testimonial & Review” Service, for Providing Subscribers with Means to Generate False and Deceptive Reviews | Federal Trade Commission",
+     "url": "https://search.ftc.gov/news-events/news/press-releases/2024/12/ftc-approves-final-order-against-rytr-seller-ai-testimonial-review-service-providing-subscribers"
+    },
+    {
+     "id": "REF007A2B2A97",
+     "title": "FTC • Rytr LLC, In the Matter of, order reopening and setting aside",
+     "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/rytr-llc-matter-timeline-item-2025-12-22"
+    }
+   ]
+  },
+  {
+   "id": "EVE00044BCC4",
+   "date": "2025-03-14",
+   "date_precision": "日",
+   "title": "《人工智能生成合成内容标识办法》公布",
+   "actor": "国家网信办等四部门",
+   "action": "要求显式标识与元数据隐式标识，平台须核验与提示，9 月 1 日施行（库内已有）。",
+   "evidence": "原文可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "原文",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "CN",
+    "jurisdiction_name": "中国",
+    "jurisdiction_group": "中国",
+    "actor_type": "监管",
+    "instrument": "行政令/规章",
+    "direction": "约束",
+    "families": [
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "中国行政令/规章（文本），治理对象：生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该行政令/规章直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "行政令/规章类治理工具在生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF99336661A3",
+     "title": "《人工智能生成合成内容标识办法》公布（cac.gov.cn）",
+     "url": "https://www.cac.gov.cn/2025-03/14/c_1743654685899683.htm"
+    }
+   ]
+  },
+  {
+   "id": "EV78B95B91E4",
+   "date": "2025-05-19",
+   "date_precision": "日",
+   "title": "《TAKE IT DOWN 法》签署，打击未经同意的私密深度伪造",
+   "actor": "美国总统；国会",
+   "action": "联邦层面将发布未经同意的私密影像（含 AI 生成）入罪，平台须在接到通知后 48 小时内删除。",
+   "evidence": "原文可核对生效、设立或签署日期与适用范围。",
+   "stage": "制度生效/施行",
+   "stage_std": "制度生效/施行",
+   "claim_tier": "生效/设立",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "原文",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "US",
+    "jurisdiction_name": "美国联邦",
+    "jurisdiction_group": "美国联邦",
+    "actor_type": "议会",
+    "instrument": "立法",
+    "direction": "约束",
+    "families": [
+     "X03",
+     "X13"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     },
+     {
+      "family": "X13",
+      "target": "G07",
+      "effect": "约束"
+     },
+     {
+      "family": "X13",
+      "target": "K14",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "美国联邦立法（生效/设立），治理对象：生成内容与深度伪造、未成年人与陪伴聊天。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该立法直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G07",
+     "why": "该立法直接改变未成年人与陪伴聊天领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "立法类治理工具在生成内容与深度伪造、未成年人与陪伴聊天上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF549EDFAEBF",
+     "title": "《TAKE IT DOWN 法》签署，打击未经同意的私密深度伪造（whitehouse.gov）",
+     "url": "https://www.whitehouse.gov/presidential-actions/2025/05/president-donald-j-trump-signed-s-146-into-law"
+    }
+   ]
+  },
+  {
+   "id": "EV6E1040E243",
+   "date": "2025-06-22",
+   "date_precision": "日",
+   "title": "得州签署《负责任 AI 治理法》（TRAIGA）",
+   "actor": "得州州长 Abbott",
+   "action": "禁止以操纵自残、非法歧视或生成儿童性虐待内容为目的开发部署 AI，设立监管沙盒；2026-01-01 施行。",
+   "evidence": "公开报道可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "US-TX",
+    "jurisdiction_name": "得州",
+    "jurisdiction_group": "美国各州",
+    "actor_type": "议会",
+    "instrument": "立法",
+    "direction": "约束",
+    "families": [
+     "X08",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X08",
+      "target": "K50",
+      "effect": "约束"
+     },
+     {
+      "family": "X08",
+      "target": "G06",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "得州立法（文本），治理对象：算法决策与歧视、生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G06",
+     "why": "该立法直接改变算法决策与歧视领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该立法直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "立法类治理工具在算法决策与歧视、生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF6D7C6EAD57",
+     "title": "得州签署《负责任 AI 治理法》（TRAIGA）（iapp.org）",
+     "url": "https://iapp.org/news/a/governor-signs-texas-responsible-artificial-intelligence-governance-act"
+    }
+   ]
+  },
+  {
+   "id": "EV74F131C57F",
+   "date": "2025-07-09",
+   "date_precision": "日",
+   "title": "工会成员批准电子游戏互动媒体协议",
+   "actor": "SAG-AFTRA、签约游戏公司",
+   "action": "协议为受覆盖表演者提供数字替身的知情同意、披露和相关保护。",
+   "evidence": "成员表决公告及互动媒体协议指明覆盖的游戏表演工作。",
+   "stage": "成员批准协议",
+   "stage_std": "组织设立/协议签署",
+   "claim_tier": "生效/设立",
+   "access_state": "",
+   "track": "企业治理",
+   "batch": "合并",
+   "legacy_ids": [
+    "J15"
+   ],
+   "governance": {
+    "line": "企业自律",
+    "jurisdiction": "CO",
+    "jurisdiction_name": "企业",
+    "jurisdiction_group": "企业",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "约束",
+    "families": [
+     "X12",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "游戏表演者AI条款",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "I26",
+     "why": "可把游戏项目中的真实合同义务与一般行业惯例分开。",
+     "level": "直接记录"
+    },
+    {
+     "id": "CIV",
+     "why": "互动媒体协议规定 AI 数字替身的同意和披露要求，并约定罢工期间暂停生成新内容授权的条件。",
+     "level": "直接记录"
+    },
+    {
+     "id": "D01",
+     "why": "对照“数据权利与获取”：互动媒体协议规定 AI 数字替身的同意和披露要求，并约定罢工期间暂停生成新内容授权的条件。",
+     "level": "直接记录"
+    },
+    {
+     "id": "M04",
+     "why": "对照“语音合成TTS”：互动媒体协议规定 AI 数字替身的同意和披露要求，并约定罢工期间暂停生成新内容授权的条件。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF14D414A845",
+     "title": "SAG-AFTRA Members Approve 2025 Video Game Agreement | SAG-AFTRA",
+     "url": "https://www.sagaftra.org/sag-aftra-members-approve-2025-video-game-agreement"
+    }
+   ]
+  },
+  {
+   "id": "EVAE22223DE7",
+   "date": "2025-09-01",
+   "date_precision": "日",
+   "title": "中国生成合成内容显式与隐式标识办法施行",
+   "actor": "中国内地｜网信办等四部门",
+   "action": "办法划分显式提示、文件元数据中的隐式标识，以及传播平台核验和提示职责。具体要求依服务类型及法定条件适用。",
+   "evidence": "查第四至六条及第十四条；生成方与传播方分别承担义务。",
+   "stage": "联合发布的规范性文件施行",
+   "stage_std": "制度生效/施行",
+   "claim_tier": "生效/设立",
+   "access_state": "",
+   "track": "政府与社会治理",
+   "batch": "现有",
+   "legacy_ids": [
+    "J18"
+   ],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "CN",
+    "jurisdiction_name": "中国",
+    "jurisdiction_group": "中国",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "约束",
+    "families": [
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "办法划分显式提示、文件元数据中的隐式标识，以及传播平台核验和提示职责。具体要求依服务类型及法定条件适用。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "对照“内容溯源与社会信任”：办法划分显式提示、文件元数据中的隐式标识，以及传播平台核验和提示职责。具体要求依服务类型及法定条件适用。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "对照“AI治理伦理与合规”：办法划分显式提示、文件元数据中的隐式标识，以及传播平台核验和提示职责。具体要求依服务类型及法定条件适用。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF77067D1667",
+     "title": "国家网信办等四部门｜人工智能生成合成内容标识办法（网站发布）",
+     "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm"
+    }
+   ]
+  },
+  {
+   "id": "EVB11073C4C7",
+   "date": "2025-09-17",
+   "date_precision": "日",
+   "title": "意大利通过首部国家 AI 法（第 132/2025 号法）",
+   "actor": "意大利议会",
+   "action": "参议院 9 月 17 日终审通过，9 月 23 日签署为第 132/2025 号法，10 月 10 日施行；对以 AI 伪造影像音频造成损害设刑责，授权最高 10 亿欧元投资。",
+   "evidence": "公开报道可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "EU-IT",
+    "jurisdiction_name": "意大利",
+    "jurisdiction_group": "欧盟成员国",
+    "actor_type": "议会",
+    "instrument": "立法",
+    "direction": "约束",
+    "families": [
+     "X08",
+     "X13",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X08",
+      "target": "K50",
+      "effect": "约束"
+     },
+     {
+      "family": "X08",
+      "target": "G06",
+      "effect": "约束"
+     },
+     {
+      "family": "X13",
+      "target": "G07",
+      "effect": "约束"
+     },
+     {
+      "family": "X13",
+      "target": "K14",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "意大利立法（文本），治理对象：算法决策与歧视、未成年人与陪伴聊天、生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G06",
+     "why": "该立法直接改变算法决策与歧视领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G07",
+     "why": "该立法直接改变未成年人与陪伴聊天领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该立法直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "立法类治理工具在算法决策与歧视、未成年人与陪伴聊天、生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF5803A21638",
+     "title": "意大利通过首部国家 AI 法（第 132/2025 号法）（insideprivacy.com）",
+     "url": "https://www.insideprivacy.com/artificial-intelligence/italy-adopts-artificial-intelligence-law/"
+    }
+   ]
+  },
+  {
+   "id": "EV93A1A09473",
+   "date": "2025-09-30",
+   "date_precision": "日",
+   "title": "Sora 2 与社交应用上线",
+   "actor": "OpenAI",
+   "action": "邀请制应用允许用户生成含本人“客串”的视频；版权方和名人肖像争议促使其调整为选择加入。",
+   "evidence": "原文可核对发布日期、系统名称与公开的能力说明。",
+   "stage": "有限预览/申请制",
+   "stage_std": "有限预览/申请制",
+   "claim_tier": "系统",
+   "access_state": "有限开放",
+   "track": "研究与技术",
+   "batch": "治理线",
+   "source_type": "原文",
+   "legacy_ids": [],
+   "governance": {
+    "line": "技术扩散",
+    "jurisdiction": "US",
+    "jurisdiction_name": "美国联邦",
+    "jurisdiction_group": "美国联邦",
+    "actor_type": "企业",
+    "instrument": "",
+    "direction": "",
+    "families": [
+     "X03",
+     "X04"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "M02",
+     "why": "OpenAI的发布改变了生成内容与深度伪造的可得范围（有限开放）。",
+     "level": "直接记录"
+    },
+    {
+     "id": "M06",
+     "why": "OpenAI的发布改变了生成内容与深度伪造的可得范围（有限开放）。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF0FB86458A1",
+     "title": "Sora 2 与社交应用上线（openai.com）",
+     "url": "https://openai.com/nb-NO/index/sora-2/"
+    }
+   ]
+  },
+  {
+   "id": "EVC3187DD3B0",
+   "date": "2025-10-22",
+   "date_precision": "日",
+   "title": "MeitY 提出 IT 规则修正草案，要求标注合成内容",
+   "actor": "MeitY",
+   "action": "草案要求可视内容至少 10% 面积显示标识，平台须核验用户声明。",
+   "evidence": "公开报道可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "IN",
+    "jurisdiction_name": "印度",
+    "jurisdiction_group": "印度",
+    "actor_type": "政府",
+    "instrument": "行政令/规章",
+    "direction": "约束",
+    "families": [
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "印度行政令/规章（文本），治理对象：生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该行政令/规章直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "行政令/规章类治理工具在生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFF9956A22F6",
+     "title": "MeitY 提出 IT 规则修正草案，要求标注合成内容（nishithdesai.com）",
+     "url": "https://www.nishithdesai.com/research-and-articles/hotline/technology-law-analysis/proposed-rules-for-ai-generated-content-amid-deepfake-concerns-impact-on-platforms-and-user-experience-15467"
+    }
+   ]
+  },
+  {
+   "id": "EV18A7073E13",
+   "date": "2025-11-25",
+   "date_precision": "日",
+   "title": "网信部门披露生成内容标识在生成与传播环节的缺陷",
+   "actor": "国家网信办",
+   "action": "公开执法通报分环节列出显式标识、元数据、平台声明或核验等具体问题，可与产品实际文件和界面对应。",
+   "evidence": "对生成、导出、上传与再展示各步骤留存样本及元数据解析结果。",
+   "stage": "研究或工程公开记录",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "",
+   "track": "政府与社会治理",
+   "batch": "现有",
+   "legacy_ids": [
+    "SK50H4"
+   ],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "CN",
+    "jurisdiction_name": "中国",
+    "jurisdiction_group": "中国",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "约束",
+    "families": [
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "执行层",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "K50",
+     "why": "该项检验涉及AI治理伦理与合规。对生成、导出、上传与再展示各步骤留存样本及元数据解析结果。",
+     "level": "方法例证"
+    },
+    {
+     "id": "G08",
+     "why": "与“内容溯源与社会信任”对应的已公开内容：公开执法通报分环节列出显式标识、元数据、平台声明或核验等具体问题，可与产品实际文件和界面对应。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF9F33C434D8",
+     "title": "国家网信办｜查处生成合成内容标识问题的移动应用程序，分生成与传播环节披露问题",
+     "url": "https://www.cac.gov.cn/2025-11/25/c_1765795550841819.htm"
+    }
+   ]
+  },
+  {
+   "id": "EV76091E19A6",
+   "date": "2025-12-22",
+   "date_precision": "日",
+   "title": "FTC 重开并撤销 Rytr 评论生成服务同意令",
+   "actor": "美国联邦贸易委员会、Rytr LLC",
+   "action": "FTC 在复核后认定原投诉所述事实不足以支持所指的法律违反，决定撤销 2024 年针对 Rytr 的最终命令。",
+   "evidence": "FTC 案卷列有 12 月 22 日命令与公告，并说明 Rytr 同意撤销。本事件只改变该案命令的效力。",
+   "stage": "重开与撤销",
+   "stage_std": "撤销/终止/更正",
+   "claim_tier": "执行",
+   "access_state": "",
+   "track": "企业治理",
+   "batch": "补录",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理回退",
+    "jurisdiction": "US",
+    "jurisdiction_name": "美国联邦",
+    "jurisdiction_group": "美国联邦",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "回退",
+    "families": [
+     "X17",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "FTC撤销同意令，政府回退",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "I45",
+     "why": "同一生成营销工具的法律约束发生变化，可沿图谱回溯被撤销的具体命令。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF81B883EDE1",
+     "title": "FTC Reopens and Sets Aside Rytr Final Order in Response to the Trump Administration’s AI Action Plan | Federal Trade Commission",
+     "url": "https://search.ftc.gov/news-events/news/press-releases/2025/12/ftc-reopens-sets-aside-rytr-final-order-response-trump-administrations-ai-action-plan"
+    },
+    {
+     "id": "REF007A2B2A97",
+     "title": "FTC • Rytr LLC, In the Matter of, order reopening and setting aside",
+     "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/rytr-llc-matter-timeline-item-2025-12-22"
+    }
+   ]
+  },
+  {
+   "id": "EV8016E480B1",
+   "date": "2026-01-01",
+   "date_precision": "日",
+   "title": "得州 TRAIGA 施行",
+   "actor": "得州",
+   "action": "总检察长获执法权，沙盒开始受理申请。",
+   "evidence": "公开报道可核对生效、设立或签署日期与适用范围。",
+   "stage": "制度生效/施行",
+   "stage_std": "制度生效/施行",
+   "claim_tier": "生效/设立",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "US-TX",
+    "jurisdiction_name": "得州",
+    "jurisdiction_group": "美国各州",
+    "actor_type": "议会",
+    "instrument": "立法",
+    "direction": "约束",
+    "families": [
+     "X08",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X08",
+      "target": "K50",
+      "effect": "约束"
+     },
+     {
+      "family": "X08",
+      "target": "G06",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "得州立法（生效/设立），治理对象：算法决策与歧视、生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G06",
+     "why": "该立法直接改变算法决策与歧视领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该立法直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "立法类治理工具在算法决策与歧视、生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFCDD257D0F7",
+     "title": "得州 TRAIGA 施行（skadden.com）",
+     "url": "https://www.skadden.com/-/media/files/publications/2025/06/texas_charts_new_path_on_ai_with_landmark_regulation.pdf"
+    }
+   ]
+  },
+  {
+   "id": "EVFD636E801C",
+   "date": "2026-01-02",
+   "date_precision": "日",
+   "title": "法国检方把 Grok 生成的性深伪并入对 X 的刑事调查",
+   "actor": "巴黎检察院",
+   "action": "巴黎检察院确认，把 Grok 按用户要求生成并在 X 上传播的未经同意性深伪（涉及未成年人）并入 2025 年 1 月起对 X 的既有调查；该调查此前已于 2025 年 11 月纳入 Grok 的否认大屠杀言论。",
+   "evidence": "公开报道可核对执法、裁决或实施的日期、对象与措施。",
+   "stage": "执行/裁决/实施披露",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "EU-FR",
+    "jurisdiction_name": "法国",
+    "jurisdiction_group": "欧盟成员国",
+    "actor_type": "法院",
+    "instrument": "执法/处罚",
+    "direction": "约束",
+    "families": [
+     "X03",
+     "X13",
+     "X15"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     },
+     {
+      "family": "X15",
+      "target": "G08",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "CIV",
+     "why": "法国执法/处罚（执行），治理对象：生成内容与深度伪造、选举与信息生态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该执法/处罚直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "执法/处罚类治理工具在生成内容与深度伪造、选举与信息生态上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFFDC829A6E7",
+     "title": "L'IA du réseau social X visée par une enquête（Paris Match / AFP，2026-01-02）",
+     "url": "https://www.parismatch.be/actualites/monde/2026/01/02/lia-du-reseau-social-x-visee-par-une-enquete-apres-avoir-genere-des-images-a-caractere-sexuel-a-la-demande-des-utilisateurs-D2QKLP5RGFDOFAFIYDXX5OXCVE/"
+    },
+    {
+     "id": "REFA2607D5F0A",
+     "title": "France: Prosecutors widen criminal investigation into X to cover Grok-generated explicit deepfakes（BHRRC 转引 POLITICO）",
+     "url": "https://www.business-humanrights.org/pt/últimas-notícias/france-prosecutors-widen-criminal-investigation-into-x-to-cover-grok-generated-explicit-deepfakes/"
+    }
+   ]
+  },
+  {
+   "id": "EV5C9C234306",
+   "date": "2026-01-09",
+   "date_precision": "日",
+   "title": "Grok 大量生成真人性化图像，X 将图像功能限于付费用户",
+   "actor": "xAI",
+   "action": "X 把 Grok 图像生成与编辑限于付费用户（独立应用仍可用）；1 月 15 日进一步禁止对真人生成暴露图像。",
+   "evidence": "公开报道可核对执法、裁决或实施的日期、对象与措施。",
+   "stage": "有限预览/申请制",
+   "stage_std": "有限预览/申请制",
+   "claim_tier": "执行",
+   "access_state": "不适用",
+   "track": "企业治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "事故症状",
+    "jurisdiction": "INT",
+    "jurisdiction_name": "跨国",
+    "jurisdiction_group": "国际/多边",
+    "actor_type": "企业",
+    "instrument": "",
+    "direction": "",
+    "families": [
+     "X03",
+     "X13"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "G08",
+     "why": "真实事故暴露生成内容与深度伪造的风险，是后续治理措施的事实依据。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF4CC7EE0A08",
+     "title": "Grok 大量生成真人性化图像，X 将图像功能限于付费用户（mlex.com）",
+     "url": "https://www.mlex.com/mlex/articles/2428291/x-limits-grok-image-editing-generation-to-paying-users-as-global-pressure-mounts"
+    }
+   ]
+  },
+  {
+   "id": "EVFB95062AFD",
+   "date": "2026-01-10",
+   "date_precision": "日",
+   "title": "印尼临时封锁 Grok",
+   "actor": "印度尼西亚通信与数字部",
+   "action": "因 Grok 生成真人性化深度伪造，印尼成为首个封锁该服务的国家，次日马来西亚跟进。",
+   "evidence": "公开报道可核对执法、裁决或实施的日期、对象与措施。",
+   "stage": "执行/裁决/实施披露",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "ID",
+    "jurisdiction_name": "印度尼西亚",
+    "jurisdiction_group": "东南亚",
+    "actor_type": "政府",
+    "instrument": "执法/处罚",
+    "direction": "约束",
+    "families": [
+     "X03",
+     "X13"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     },
+     {
+      "family": "X13",
+      "target": "G07",
+      "effect": "约束"
+     },
+     {
+      "family": "X13",
+      "target": "K14",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "印度尼西亚执法/处罚（执行），治理对象：生成内容与深度伪造、未成年人与陪伴聊天。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该执法/处罚直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G07",
+     "why": "该执法/处罚直接改变未成年人与陪伴聊天领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "执法/处罚类治理工具在生成内容与深度伪造、未成年人与陪伴聊天上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF16DCB73AD2",
+     "title": "印尼临时封锁 Grok（techcrunch.com）",
+     "url": "https://techcrunch.com/2026/01/10/indonesia-blocks-grok-over-non-consensual-sexualized-deepfakes/"
+    }
+   ]
+  },
+  {
+   "id": "EVFCCAADE5C9",
+   "date": "2026-01-11",
+   "date_precision": "日",
+   "title": "马来西亚临时封锁 Grok",
+   "actor": "马来西亚通讯与多媒体委员会",
+   "action": "继印尼之后限制访问，要求 X 整改。",
+   "evidence": "公开报道可核对执法、裁决或实施的日期、对象与措施。",
+   "stage": "执行/裁决/实施披露",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "MY",
+    "jurisdiction_name": "马来西亚",
+    "jurisdiction_group": "东南亚",
+    "actor_type": "监管",
+    "instrument": "执法/处罚",
+    "direction": "约束",
+    "families": [
+     "X03",
+     "X13"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     },
+     {
+      "family": "X13",
+      "target": "G07",
+      "effect": "约束"
+     },
+     {
+      "family": "X13",
+      "target": "K14",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "马来西亚执法/处罚（执行），治理对象：生成内容与深度伪造、未成年人与陪伴聊天。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该执法/处罚直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G07",
+     "why": "该执法/处罚直接改变未成年人与陪伴聊天领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "执法/处罚类治理工具在生成内容与深度伪造、未成年人与陪伴聊天上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF8F8A38DB76",
+     "title": "马来西亚临时封锁 Grok（e.vnexpress.net）",
+     "url": "https://e.vnexpress.net/news/tech/tech-news/malaysia-blocks-access-to-elon-musk-s-grok-ai-5004493.html"
+    }
+   ]
+  },
+  {
+   "id": "EV96C2420FBC",
+   "date": "2026-01-12",
+   "date_precision": "日",
+   "title": "Ofcom 依《在线安全法》对 X 就 Grok 深度伪造启动正式调查",
+   "actor": "Ofcom",
+   "action": "在 Grok 大量生成真人性化图像后，Ofcom 启动正式调查。",
+   "evidence": "公开报道可核对执法、裁决或实施的日期、对象与措施。",
+   "stage": "执行/裁决/实施披露",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "UK",
+    "jurisdiction_name": "英国",
+    "jurisdiction_group": "英国",
+    "actor_type": "监管",
+    "instrument": "执法/处罚",
+    "direction": "约束",
+    "families": [
+     "X03",
+     "X13"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     },
+     {
+      "family": "X13",
+      "target": "G07",
+      "effect": "约束"
+     },
+     {
+      "family": "X13",
+      "target": "K14",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "英国执法/处罚（执行），治理对象：生成内容与深度伪造、未成年人与陪伴聊天。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该执法/处罚直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G07",
+     "why": "该执法/处罚直接改变未成年人与陪伴聊天领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "执法/处罚类治理工具在生成内容与深度伪造、未成年人与陪伴聊天上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF16E0196126",
+     "title": "Ofcom 依《在线安全法》对 X 就 Grok 深度伪造启动正式调查（ofcom.org.uk）",
+     "url": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/investigation-into-x-internet-unlimited-company-and-its-compliance-with-duties-to-protect-its-users-from-illegal-content-and-child-users-from-harmful-content"
+    }
+   ]
+  },
+  {
+   "id": "EV06B240405F",
+   "date": "2026-01-21",
+   "date_precision": "日",
+   "title": "《AI 基本法》施行令经内阁通过",
+   "actor": "韩国内阁",
+   "action": "规定训练算力 10^26 次浮点运算以上为“高性能 AI”须承担风险管理义务，并规定境外企业指定境内代表的门槛；设罚款宽限期。",
+   "evidence": "公开报道可核对生效、设立或签署日期与适用范围。",
+   "stage": "制度生效/施行",
+   "stage_std": "制度生效/施行",
+   "claim_tier": "生效/设立",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "KR",
+    "jurisdiction_name": "韩国",
+    "jurisdiction_group": "韩国",
+    "actor_type": "政府",
+    "instrument": "行政令/规章",
+    "direction": "双向",
+    "families": [
+     "X01",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X01",
+      "target": "M01",
+      "effect": "双向"
+     },
+     {
+      "family": "X01",
+      "target": "G05",
+      "effect": "双向"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "双向"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "双向"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "双向"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "韩国行政令/规章（生效/设立），治理对象：前沿通用模型、生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G05",
+     "why": "该行政令/规章直接改变前沿通用模型领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该行政令/规章直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "行政令/规章类治理工具在前沿通用模型、生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFD9AE5EFD87",
+     "title": "《AI 基本法》施行令经内阁通过（jdsupra.com）",
+     "url": "https://www.jdsupra.com/legalnews/ai-watch-global-regulatory-tracker-4596683/"
+    }
+   ]
+  },
+  {
+   "id": "EVAC2DC8FA9C",
+   "date": "2026-01-22",
+   "date_precision": "日",
+   "title": "韩国《人工智能基本法》施行",
+   "actor": "韩国国会；科学技术信息通信部",
+   "action": "2025-01-21 公布的基本法与施行令同日生效，对高影响 AI 和生成式 AI 规定透明度、标识与安全义务，罚款设至少一年宽限期。",
+   "evidence": "韩国政府门户公告；施行令于 2026-01-21 经国务会议通过。",
+   "stage": "法律施行日",
+   "stage_std": "制度生效/施行",
+   "claim_tier": "生效/设立",
+   "access_state": "",
+   "track": "政府与社会治理",
+   "batch": "补录",
+   "source_type": "原文",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "KR",
+    "jurisdiction_name": "韩国",
+    "jurisdiction_group": "韩国",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "约束",
+    "families": [
+     "X01",
+     "X03",
+     "X08"
+    ],
+    "relevance": "核心",
+    "note": "原标仅X08",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "综合性 AI 法律开始适用。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "生成内容标识义务。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF09FAC83E96",
+     "title": "AI Basic Act takes effect（korea.net）",
+     "url": "https://www.korea.net/NewsFocus/policies/view?articleId=286183"
+    }
+   ]
+  },
+  {
+   "id": "EVA103C1E75C",
+   "date": "2026-01-26",
+   "date_precision": "日",
+   "title": "欧委会就 Grok 生成性化深度伪造对 X 采取 DSA 措施",
+   "actor": "欧盟委员会",
+   "action": "在 Grok 生成真人性化图像的全球争议后，委员会依 DSA 对 X 开启新的正式调查（Grok 功能部署前风险评估），并扩大 2023 年起的推荐系统调查。",
+   "evidence": "原文可核对执法、裁决或实施的日期、对象与措施。",
+   "stage": "执行/裁决/实施披露",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "原文",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "EU",
+    "jurisdiction_name": "欧盟",
+    "jurisdiction_group": "欧盟",
+    "actor_type": "监管",
+    "instrument": "执法/处罚",
+    "direction": "约束",
+    "families": [
+     "X03",
+     "X13"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "约束"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "约束"
+     },
+     {
+      "family": "X13",
+      "target": "G07",
+      "effect": "约束"
+     },
+     {
+      "family": "X13",
+      "target": "K14",
+      "effect": "约束"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "欧盟执法/处罚（执行），治理对象：生成内容与深度伪造、未成年人与陪伴聊天。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该执法/处罚直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G07",
+     "why": "该执法/处罚直接改变未成年人与陪伴聊天领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "执法/处罚类治理工具在生成内容与深度伪造、未成年人与陪伴聊天上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF6BADFE984B",
+     "title": "欧委会就 Grok 生成性化深度伪造对 X 采取 DSA 措施（digital-strategy.ec.europa.eu）",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-investigates-grok-and-xs-recommender-systems-under-digital-services-act"
+    }
+   ]
+  },
+  {
+   "id": "EVC51CCB7B8B",
+   "date": "2026-05-07",
+   "date_precision": "日",
+   "title": "AI 综合法案达成临时协议：高风险规则推迟，禁止“脱衣”应用",
+   "actor": "欧洲议会；欧盟理事会",
+   "action": "独立高风险系统义务推至 2027-12-02；同时新增禁止生成儿童性虐待内容或未经同意私密影像的 AI 系统，恢复高风险系统登记义务。",
+   "evidence": "公开报道可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "EU",
+    "jurisdiction_name": "欧盟",
+    "jurisdiction_group": "欧盟",
+    "actor_type": "议会",
+    "instrument": "立法",
+    "direction": "双向",
+    "families": [
+     "X08",
+     "X03",
+     "X13"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X08",
+      "target": "K50",
+      "effect": "双向"
+     },
+     {
+      "family": "X08",
+      "target": "G06",
+      "effect": "双向"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "双向"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "双向"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "双向"
+     },
+     {
+      "family": "X13",
+      "target": "G07",
+      "effect": "双向"
+     },
+     {
+      "family": "X13",
+      "target": "K14",
+      "effect": "双向"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "欧盟立法（文本），治理对象：算法决策与歧视、生成内容与深度伪造、未成年人与陪伴聊天。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G06",
+     "why": "该立法直接改变算法决策与歧视领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该立法直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G07",
+     "why": "该立法直接改变未成年人与陪伴聊天领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "立法类治理工具在算法决策与歧视、生成内容与深度伪造、未成年人与陪伴聊天上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF5C50243000",
+     "title": "AI 综合法案达成临时协议：高风险规则推迟，禁止“脱衣”应用（whitecase.com）",
+     "url": "https://www.whitecase.com/insight-alert/eu-agrees-digital-omnibus-deal-simplify-ai-rules"
+    }
+   ]
+  },
+  {
+   "id": "EVA1EEA979C5",
+   "date": "2026-06-16",
+   "date_precision": "日",
+   "title": "欧洲议会一读通过 AI 综合法案",
+   "actor": "欧洲议会",
+   "action": "议会全会表决通过临时协议文本，待理事会正式通过。",
+   "evidence": "公开报道可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "EU",
+    "jurisdiction_name": "欧盟",
+    "jurisdiction_group": "欧盟",
+    "actor_type": "议会",
+    "instrument": "立法",
+    "direction": "双向",
+    "families": [
+     "X08",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X08",
+      "target": "K50",
+      "effect": "双向"
+     },
+     {
+      "family": "X08",
+      "target": "G06",
+      "effect": "双向"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "双向"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "双向"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "双向"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "欧盟立法（文本），治理对象：算法决策与歧视、生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G06",
+     "why": "该立法直接改变算法决策与歧视领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该立法直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "立法类治理工具在算法决策与歧视、生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF0B6D59B257",
+     "title": "欧洲议会一读通过 AI 综合法案（datamatters.sidley.com）",
+     "url": "https://datamatters.sidley.com/2026/06/22/eu-lawmakers-reach-provisional-agreement-to-delay-key-eu-ai-act-obligations/"
+    }
+   ]
+  },
+  {
+   "id": "EVC6F504041F",
+   "date": "2026-06-17",
+   "date_precision": "日",
+   "title": "ASA 裁定 SoulTalk 的 AI 图像广告不得以原形式再刊",
+   "actor": "Optimize Business Ltd（经营 SoulTalk）、英国广告标准管理局（ASA）",
+   "action": "广告主为推广移动应用在 TikTok 投放含五幅 AI 生成图像的付费广告。ASA 认定画面物化女性并造成有害性别刻板印象，要求该广告不得以原形式再刊。",
+   "evidence": "裁决注明观察到广告的时间为 2026 年 1 月，裁决日为 6 月 17 日；这里记录监管决定，未独立验证各投放位置的实际撤稿时间。",
+   "stage": "具体广告禁再刊",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "",
+   "track": "企业治理",
+   "batch": "补录",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "UK",
+    "jurisdiction_name": "英国",
+    "jurisdiction_group": "英国",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "约束",
+    "families": [
+     "X03",
+     "X17"
+    ],
+    "relevance": "核心",
+    "note": "ASA裁定，政府",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "I45",
+     "why": "使生成广告的制作方式、投放渠道、内容审查标准及处置结果有据可查。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF2BEE7A9DE3",
+     "title": "Optimize Business Ltd - ASA | CAP",
+     "url": "https://www.asa.org.uk/rulings/optimize-business-ltd-a26-1334631-optimize-business-ltd.html"
+    }
+   ]
+  },
+  {
+   "id": "EV6439B07B58",
+   "date": "2026-06-29",
+   "date_precision": "日",
+   "title": "理事会正式通过 AI 综合法案，立法程序结束",
+   "actor": "欧盟理事会",
+   "action": "7 月 24 日刊登公报、7 月 27 日生效（生效事件库内已有）。",
+   "evidence": "公开报道可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "EU",
+    "jurisdiction_name": "欧盟",
+    "jurisdiction_group": "欧盟",
+    "actor_type": "议会",
+    "instrument": "立法",
+    "direction": "双向",
+    "families": [
+     "X08",
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X08",
+      "target": "K50",
+      "effect": "双向"
+     },
+     {
+      "family": "X08",
+      "target": "G06",
+      "effect": "双向"
+     },
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "双向"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "双向"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "双向"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "欧盟立法（文本），治理对象：算法决策与歧视、生成内容与深度伪造。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G06",
+     "why": "该立法直接改变算法决策与歧视领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该立法直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "立法类治理工具在算法决策与歧视、生成内容与深度伪造上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFF3DFFE9972",
+     "title": "理事会正式通过 AI 综合法案，立法程序结束（heuking.de）",
+     "url": "https://www.heuking.de/en/news-events/newsletter-articles/detail/ai-omnibus-2026-trilogue-agreement-on-amendments-to-the-ai-act-brings-longer-deadlines-and-less-bureaucracy.html"
+    }
+   ]
+  },
+  {
+   "id": "EV2A920543A0",
+   "date": "2026-08-02",
+   "date_precision": "日",
+   "title": "欧盟部分 AI 透明度义务开始适用",
+   "actor": "欧盟｜系统提供者和部署者",
+   "action": "部分人机交互须告知用户，特定深度伪造内容须披露，并涉及合成内容机器可读标记。8 月 2 日前已上市的相关生成系统，落实第 50(2) 条的过渡期至 2026-12-02。",
+   "evidence": "核对第 50 条及修订后第 111(4) 条；不能把整个高风险章节一并记成这天适用。",
+   "stage": "欧盟条例条款开始适用；区分角色、例外和过渡安排",
+   "stage_std": "制度生效/施行",
+   "claim_tier": "生效/设立",
+   "access_state": "",
+   "track": "政府与社会治理",
+   "batch": "现有",
+   "legacy_ids": [
+    "J30"
+   ],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "EU",
+    "jurisdiction_name": "欧盟",
+    "jurisdiction_group": "欧盟",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "约束",
+    "families": [
+     "X03"
+    ],
+    "relevance": "核心",
+    "note": "第50条透明度（深伪标注），原标X08有误",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "部分人机交互须告知用户，特定深度伪造内容须披露，并涉及合成内容机器可读标记。8 月 2 日前已上市的相关生成系统，落实第 50(2) 条的过渡期至 2026-12-02。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "对照“内容溯源与社会信任”：部分人机交互须告知用户，特定深度伪造内容须披露，并涉及合成内容机器可读标记。8 月 2 日前已上市的相关生成系统，落实第 50(2) 条的过渡期至 2026-12-02。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "对照“AI治理伦理与合规”：部分人机交互须告知用户，特定深度伪造内容须披露，并涉及合成内容机器可读标记。8 月 2 日前已上市的相关生成系统，落实第 50(2) 条的过渡期至 2026-12-02。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF70C123BDAA",
+     "title": "欧盟官方公报｜Regulation (EU) 2024/1689（原始文本，公报日期）",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng/pdf"
+    },
+    {
+     "id": "REF69DFC20972",
+     "title": "欧盟官方公报｜Regulation (EU) 2026/1744（公报日期）",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf"
+    },
+    {
+     "id": "REF255B699B4C",
+     "title": "欧盟委员会｜8 月 2 日透明度义务及执行工作说明",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,398 @@
+{
+ "as_of": "2026-12-04",
+ "descriptors": [
+  {
+   "id": "CG1",
+   "title": "安全伦理",
+   "kind": "治理路线",
+   "group_id": "",
+   "group_title": "",
+   "scope": "",
+   "coverage_note": ""
+  },
+  {
+   "id": "CG2",
+   "title": "福利责任",
+   "kind": "治理路线",
+   "group_id": "",
+   "group_title": "",
+   "scope": "",
+   "coverage_note": ""
+  },
+  {
+   "id": "I15",
+   "title": "AI监督员工",
+   "kind": "企业治理能力",
+   "group_id": "CG1",
+   "group_title": "安全伦理",
+   "scope": "原案工作对象：只在授权流程中提示可复核的异常，员工可查看依据和提出异议。",
+   "coverage_note": "任务分配、使用数据可见性及扫描指标存储有真实记录。招聘算法条目仅类比员工治理的入职环节。"
+  },
+  {
+   "id": "I22",
+   "title": "员工福利",
+   "kind": "企业治理能力",
+   "group_id": "CG2",
+   "group_title": "福利责任",
+   "scope": "原案工作对象：按岗位群体检查自动化节约的工时是否转成休息或其他福利。",
+   "coverage_note": "有工时、远程安排、教育资助、骑手社保的企业措施。现有案例不足以把福利变化因果归于 AI 提效。"
+  },
+  {
+   "id": "I24",
+   "title": "社会责任",
+   "kind": "企业治理能力",
+   "group_id": "CG2",
+   "group_title": "福利责任",
+   "scope": "原案工作对象：按地区与群体核对受益和损害，为高影响事项指定纠正责任人。",
+   "coverage_note": "碳排放报告可与既有承诺对读；公司自报的总量不能直接拆给某一 AI 系统，公共利益结果还要核对受影响者。"
+  },
+  {
+   "id": "I26",
+   "title": "社会契约",
+   "kind": "企业治理能力",
+   "group_id": "CG2",
+   "group_title": "福利责任",
+   "scope": "原案工作对象：协商自动化收益归属、职责移交和下一轮复议条件。",
+   "coverage_note": "记录正式条款、成员批准和较弱的协商安排，按签约主体、职业与项目限定协议范围。"
+  }
+ ],
+ "events": [
+  {
+   "id": "EVC5C7873307",
+   "date": "2020-12-01",
+   "date_precision": "日",
+   "title": "微软调整 Productivity Score 的个人可见性",
+   "actor": "Microsoft",
+   "action": "收到反馈后，公司宣布移除可识别个人的用户名，使相关使用指标改为组织层级汇总。",
+   "evidence": "产品变更公告说明管理员能看见的信息、个人身份移除范围和变更理由。",
+   "stage": "整改",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "",
+   "track": "企业治理",
+   "batch": "补录",
+   "legacy_ids": [],
+   "governance": {
+    "line": "企业自律",
+    "jurisdiction": "CO",
+    "jurisdiction_name": "企业",
+    "jurisdiction_group": "企业",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "约束",
+    "families": [
+     "X09",
+     "X12"
+    ],
+    "relevance": "相关",
+    "note": "员工监测可见性收紧",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "I15",
+     "why": "信息可见粒度从个人改为组织，直接改变管理者能怎样检查员工行为。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFD3F02CC608",
+     "title": "Our commitment to privacy in Microsoft Productivity Score | Microsoft 365 Blog",
+     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2020/12/01/our-commitment-to-privacy-in-microsoft-productivity-score/"
+    }
+   ]
+  },
+  {
+   "id": "EVB14D81E053",
+   "date": "2021-11-05",
+   "date_precision": "日",
+   "title": "美团公开外卖订单分配算法的运作说明",
+   "actor": "美团",
+   "action": "公司说明订单如何分给配送员、哪些因素纳入分配，回应骑手对接单公平和路线安排的疑问。",
+   "evidence": "平台第二次算法公开原文及原发布时间；不把规则解释自动等同于公平性的独立验证。",
+   "stage": "算法规则披露",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "",
+   "track": "企业治理",
+   "batch": "补录",
+   "legacy_ids": [],
+   "governance": {
+    "line": "企业自律",
+    "jurisdiction": "CO",
+    "jurisdiction_name": "企业",
+    "jurisdiction_group": "企业",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "约束",
+    "families": [
+     "X08",
+     "X12"
+    ],
+    "relevance": "核心",
+    "note": "算法透明（骑手派单）",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "I15",
+     "why": "劳动任务由算法分派，公开了参与判定的实际环节。",
+     "level": "直接记录"
+    },
+    {
+     "id": "I24",
+     "why": "平台对影响配送员的劳动分配机制承担公开解释。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFDD0BF2A89C",
+     "title": "第二次算法公开：美团外卖“订单分配”算法公开",
+     "url": "https://www.meituan.com/news/NN25011005301105X"
+    }
+   ]
+  },
+  {
+   "id": "EV903D98300F",
+   "date": "2023-09-11",
+   "date_precision": "日",
+   "title": "EEOC 公布自动筛选求职者案件和解",
+   "actor": "美国 EEOC、iTutorGroup",
+   "action": "监管机构公布 iTutorGroup 同意支付 36.5 万美元并承担其他救济，以了结涉及年龄筛选的招聘歧视诉讼。",
+   "evidence": "核对 EEOC 的和解公报、赔偿对象与禁止歧视安排；对象为求职者。",
+   "stage": "和解公布",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "",
+   "track": "企业治理",
+   "batch": "补录",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "US",
+    "jurisdiction_name": "美国联邦",
+    "jurisdiction_group": "美国联邦",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "约束",
+    "families": [
+     "X08",
+     "X12"
+    ],
+    "relevance": "核心",
+    "note": "EEOC执法，政府",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "I15",
+     "why": "自动筛选及其纠错流程适用于招聘入口，不能当作在职员工绩效监控实例。",
+     "level": "局部先例"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFF8468FE73E",
+     "title": "iTutorGroup to Pay $365,000 to Settle EEOC Discriminatory Hiring Suit | U.S. Equal Employment Opportunity Commission",
+     "url": "https://www.eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit"
+    }
+   ]
+  },
+  {
+   "id": "EV97B7C3756C",
+   "date": "2023-12-27",
+   "date_precision": "日",
+   "title": "法国监管机构就仓储员工数据处理作出处分",
+   "actor": "法国 CNIL、Amazon France Logistique",
+   "action": "CNIL 对 Amazon France Logistique 使用扫描器活动数据等做法作出处分，初始罚款为 3,200 万欧元。",
+   "evidence": "2025 年最高行政法院裁判回溯原处分号 SAN-2023-021、初始金额及各项争议；金额此后经上诉改判。",
+   "stage": "初始监管处分",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "",
+   "track": "企业治理",
+   "batch": "补录",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "EU-FR",
+    "jurisdiction_name": "法国",
+    "jurisdiction_group": "欧盟成员国",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "约束",
+    "families": [
+     "X09",
+     "X12"
+    ],
+    "relevance": "核心",
+    "note": "CNIL执法，政府",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "I15",
+     "why": "可识别具体设备、个人行为指标及保存用途。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF692F2385AB",
+     "title": "Conseil d'État, 10ème - 9ème chambres réunies, 23/12/2025, 492830, Inédit au recueil Lebon - Légifrance",
+     "url": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000053163189"
+    }
+   ]
+  },
+  {
+   "id": "EV19CA772476",
+   "date": "2025-02",
+   "date_precision": "月",
+   "title": "美团将骑手超时免罚方案投入试点",
+   "actor": "美团",
+   "action": "平台说明开始试验用积分等机制替代部分负向超时扣款，并区分试点与后续推广。",
+   "evidence": "第九次算法公开交代原有处罚、试点措施及与骑手意见的关系；不能把试点等同于当月全国执行。",
+   "stage": "制度试点",
+   "stage_std": "组织设立/协议签署",
+   "claim_tier": "生效/设立",
+   "access_state": "",
+   "track": "企业治理",
+   "batch": "补录",
+   "legacy_ids": [],
+   "governance": {
+    "line": "企业自律",
+    "jurisdiction": "CO",
+    "jurisdiction_name": "企业",
+    "jurisdiction_group": "企业",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "约束",
+    "families": [
+     "X08",
+     "X12"
+    ],
+    "relevance": "相关",
+    "note": "骑手算法规则放宽处罚，原标促进",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "I15",
+     "why": "配送时长指标如何影响员工收入发生实际规则变更。",
+     "level": "直接记录"
+    },
+    {
+     "id": "I22",
+     "why": "可具体观察对骑手收入风险的保障安排。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF8E419DFDCD",
+     "title": "第九次算法公开：美团骑手“超时免罚”举措正式试点",
+     "url": "https://www.meituan.com/news/NN250901133002674"
+    }
+   ]
+  },
+  {
+   "id": "EVAB2FA7FF22",
+   "date": "2025-12-23",
+   "date_precision": "日",
+   "title": "法国最高行政法院调整仓储员工监测案罚款",
+   "actor": "法国最高行政法院、Amazon France Logistique",
+   "action": "法院未维持对三类实时指标处理的原认定，但确认无差别保留全部指标 31 天违反数据最小化，将罚款调整为 1,500 万欧元。",
+   "evidence": "第 19–24 段及裁判主文分别给出实时处理、保存期限与金额结论。",
+   "stage": "司法复核",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "",
+   "track": "企业治理",
+   "batch": "补录",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理解药",
+    "jurisdiction": "EU-FR",
+    "jurisdiction_name": "法国",
+    "jurisdiction_group": "欧盟成员国",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "约束",
+    "families": [
+     "X09",
+     "X12"
+    ],
+    "relevance": "核心",
+    "note": "法国最高行政法院，政府",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "I15",
+     "why": "把实时调度与长期保存分开评价，更新原处分在时间线上的法律结果。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF692F2385AB",
+     "title": "Conseil d'État, 10ème - 9ème chambres réunies, 23/12/2025, 492830, Inédit au recueil Lebon - Légifrance",
+     "url": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000053163189"
+    }
+   ]
+  },
+  {
+   "id": "EV9D36BA1C0B",
+   "date": "2026-06-16",
+   "date_precision": "日",
+   "title": "美团公开骑手参与算法治理和反馈汇总的进展",
+   "actor": "美团",
+   "action": "美团网站发布治理回顾，列举围绕时长、扣款、定位等问题形成改进建议和开展协商的过程。",
+   "evidence": "回顾披露截至 2026 年 4 月的参与与建议数；发布日期和被统计期间分别记录。",
+   "stage": "程序运行披露",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "",
+   "track": "企业治理",
+   "batch": "补录",
+   "legacy_ids": [],
+   "governance": {
+    "line": "企业自律",
+    "jurisdiction": "CO",
+    "jurisdiction_name": "企业",
+    "jurisdiction_group": "企业",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "约束",
+    "families": [
+     "X08",
+     "X12"
+    ],
+    "relevance": "相关",
+    "note": "",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "I15",
+     "why": "被算法管理的骑手能够反馈哪些实际指标造成问题。",
+     "level": "直接记录"
+    },
+    {
+     "id": "I26",
+     "why": "骑手参加协商和问题反馈，公开材料未将其界定为集体劳动合同。",
+     "level": "局部先例"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFAF4EBF1A37",
+     "title": "美团：优化算法治理 保障骑手合法权益",
+     "url": "https://www.meituan.com/news/NN260616186003415"
+    }
+   ]
+  }
+ ]
+}

@@ -1,8 +1,21 @@
-# 赛博2048 · cyberpunk2048
+<div align="center">
 
-*A backtestable multi-agent simulation of the AI era: technology, economy and governance, from the real 2018 to 2055.*
+# 赛博2048 · Cyberpunk 2048
 
 **未来只发生一次。在这里，它可以发生一千次。**
+
+*A backtestable multi-agent simulation of the AI era:<br>technology, economy and governance, from the real 2018 to 2055.*
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-3b82f6)](LICENSE)
+[![事件](https://img.shields.io/badge/%E5%B9%B4%E8%A1%A8%E4%BA%8B%E4%BB%B6-1182-8b5cf6)](data/timeline/)
+[![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E8%AE%BE%E8%AE%A1%E7%A8%BF%20%2B%20%E6%95%B0%E6%8D%AE%E7%AC%AC%E4%B8%80%E7%89%88-f59e0b)](#现在做到哪了)
+[![欢迎参与](https://img.shields.io/badge/%E6%AC%A2%E8%BF%8E-%E6%9D%A5%E6%94%B9-10b981)](CONTRIBUTING.md)
+
+[故事线](STORYLINE.md) · [规则与公式](docs/systems.md) · [2018–2026 年表](data/timeline/) · [怎么参与](CONTRIBUTING.md)
+
+</div>
+
+---
 
 2022 年 11 月，一个聊天机器人上线。四年后，芯片成了大国之间的筹码，顶尖研究员被天价薪酬包争抢，数据中心的投资以千亿美元计。没有人事先写好这个剧本。它是几百家公司、几个大国和几百位科学家各自做决定，一步一步堆出来的。
 
@@ -99,6 +112,8 @@
 | 对抗改变供给 | 2022 年 10 月起，美国出台并多次加码先进芯片出口管制；中国随后管制镓、锗和稀土 |
 | 落地引来治理 | 2023 年 3 月，意大利数据保护机构限制 ChatGPT |
 
+年表已经在仓库里：[data/timeline/](data/timeline/)。下载其中的 `viewer.html` 双击打开，就能按年份、技术方向和辖区翻看全部事件，每条都能点回原文。
+
 引擎要先通过一场考试：从 2018 年起跑，跑出来的 2026 年要和真实的 2026 年对得上。考过了，才让它往后转。
 
 ## 终点有 55 个
@@ -116,9 +131,9 @@
 
 | 部分 | 状态 |
 |---|---|
-| 2018–2026 事实年表 | 第一版完成 |
-| 55 个终局和资料卡 | 第一版完成 |
-| 从终局往回推的科技树 | 推完 7 个终局，100 个门槛节点 |
+| 2018–2026 事实年表 | 第一版完成，在 [data/timeline/](data/timeline/) |
+| 55 个终局和资料卡 | 第一版完成，暂未放进仓库 |
+| 从终局往回推的科技树 | 推完 7 个终局，100 个门槛节点，暂未放进仓库 |
 | 界面原型“观象” | 可以点，数据是手写的 |
 | 各系统的规则和公式 | 设计稿，见 [docs/systems.md](docs/systems.md) |
 | 资金和人才的数据 | 还没有 |
@@ -147,16 +162,21 @@
 - **技术预测。** 关键门槛哪一年会被越过，公开登记，到期打分。
 - **一份公开数据集和几篇论文。** 见 [docs/research.md](docs/research.md)。
 
-## 文档
+## 仓库里有什么
 
-| 文件 | 内容 |
-|---|---|
-| [STORYLINE.md](STORYLINE.md) | 把整个项目讲成三幕：已经发生的事、世界怎么转、往后三十年 |
-| [docs/systems.md](docs/systems.md) | 各系统的规则和公式 |
-| [docs/data.md](docs/data.md) | 数据有什么、缺什么 |
-| [docs/research.md](docs/research.md) | 研究问题、验证办法、论文计划 |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | 怎么改分类、补事件、提意见 |
-| [docs/assets/](docs/assets/) | 两张机制图的矢量文件、曲线数据和生成脚本 |
+```
+cyberpunk2048/
+├── README.md            你正在看的这页
+├── STORYLINE.md         把项目讲成三幕：已经发生的事、世界怎么转、往后三十年
+├── CONTRIBUTING.md      怎么改分类、补事件、提意见
+├── data/
+│   └── timeline/        2018–2026 事实年表：JSON、CSV、Excel、图谱、离线浏览器
+└── docs/
+    ├── systems.md       各系统的规则和公式
+    ├── data.md          数据有什么、缺什么
+    ├── research.md      研究问题、验证办法、论文计划
+    └── assets/          两张机制图、曲线数据和生成脚本
+```
 
 ## 许可
 

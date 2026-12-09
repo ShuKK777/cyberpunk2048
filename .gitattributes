@@ -1,0 +1,7 @@
+# 生成的大文件不计入语言统计，diff 里默认折叠
+data/timeline/viewer.html linguist-generated
+data/timeline/*.graphml linguist-generated
+data/timeline/graph.json linguist-generated
+docs/assets/*.svg linguist-generated
+docs/assets/scene.json linguist-generated
+*.xlsx binary

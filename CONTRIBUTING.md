@@ -32,6 +32,13 @@
 - 你建议怎么改。
 - 一两个能说明问题的例子，最好是具体的论文、产品或事件。
 
+## 直接改数据
+
+年表在 [data/timeline/](data/timeline/)。主表是 `history.json`，其他文件由它派生。
+
+- 小改动（一两个事件）：开 issue 就行，我们来合并。
+- 想自己动手：改 `history.json`，运行 `python data/timeline/validate.py`，通过后提 pull request。CSV、Excel 和图谱文件由维护者统一重新生成，不用手改。
+
 ## 提交代码或文档
 
 - 从 `main` 开一个分支，改完提 pull request。

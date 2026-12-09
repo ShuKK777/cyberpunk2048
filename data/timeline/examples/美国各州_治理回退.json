@@ -1,0 +1,466 @@
+{
+ "as_of": "2026-12-04",
+ "descriptors": [
+  {
+   "id": "DISC14",
+   "title": "治理与组织科学",
+   "kind": "一级学科",
+   "group_id": "",
+   "group_title": "",
+   "scope": "图鉴下属二级技能：AI治理伦理与合规、组织运营与行业交付。",
+   "coverage_note": ""
+  },
+  {
+   "id": "SECTORG",
+   "title": "智能社会与治理",
+   "kind": "产业主线",
+   "group_id": "",
+   "group_title": "",
+   "scope": "",
+   "coverage_note": ""
+  },
+  {
+   "id": "POL",
+   "title": "政府政策",
+   "kind": "治理层级",
+   "group_id": "",
+   "group_title": "",
+   "scope": "",
+   "coverage_note": ""
+  },
+  {
+   "id": "CIV",
+   "title": "社会制度",
+   "kind": "治理层级",
+   "group_id": "",
+   "group_title": "",
+   "scope": "",
+   "coverage_note": ""
+  },
+  {
+   "id": "G05",
+   "title": "AI安全与对齐保障",
+   "kind": "技术方向",
+   "group_id": "SECTORG",
+   "group_title": "智能社会与治理",
+   "scope": "原案工作对象：范围清楚的保障报告、能力阈值、需追加的保护措施和复测日期。",
+   "coverage_note": ""
+  },
+  {
+   "id": "G06",
+   "title": "AI治理伦理与组织制度",
+   "kind": "技术方向",
+   "group_id": "SECTORG",
+   "group_title": "智能社会与治理",
+   "scope": "原案工作对象：可交付的风险台账、责任分工、审批模板和带变更记录的审查报告。",
+   "coverage_note": ""
+  },
+  {
+   "id": "G08",
+   "title": "内容溯源与社会信任",
+   "kind": "技术方向",
+   "group_id": "SECTORG",
+   "group_title": "智能社会与治理",
+   "scope": "原案工作对象：可交付的内容标识、来源凭据、原始发布与再传播链记录。",
+   "coverage_note": ""
+  },
+  {
+   "id": "K50",
+   "title": "AI治理伦理与合规",
+   "kind": "二级技能",
+   "group_id": "DISC14",
+   "group_title": "治理与组织科学",
+   "scope": "理论：价值冲突 公平 责任 权利与风险治理原理。应用：影响评估 审核 数据授权 组织问责与事件处置。",
+   "coverage_note": ""
+  }
+ ],
+ "events": [
+  {
+   "id": "EVE459547381",
+   "date": "2024-09-29",
+   "date_precision": "日",
+   "title": "加州州长否决 SB 1047 前沿模型安全法案",
+   "actor": "加利福尼亚州州长",
+   "action": "州长退回 SB 1047，理由是法案按训练算力和成本划定对象，而不区分部署场景与风险。",
+   "evidence": "否决函原文。",
+   "stage": "监管决定",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "",
+   "track": "政府与社会治理",
+   "batch": "补录",
+   "source_type": "原文",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理回退",
+    "jurisdiction": "US-CA",
+    "jurisdiction_name": "加州",
+    "jurisdiction_group": "美国各州",
+    "actor_type": "",
+    "instrument": "",
+    "direction": "回退",
+    "families": [
+     "X01"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": []
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "立法未生效，开发者义务维持原状。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G05",
+     "why": "以算力阈值界定前沿模型的做法受挑战。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFCB25341059",
+     "title": "SB 1047 Veto Message",
+     "url": "https://www.gov.ca.gov/wp-content/uploads/2024/09/SB-1047-Veto-Message.pdf"
+    }
+   ]
+  },
+  {
+   "id": "EV339BDBD433",
+   "date": "2024-10-02",
+   "date_precision": "日",
+   "title": "法院初步禁止执行加州 AB 2839 选举深度伪造法",
+   "actor": "美国联邦地区法院",
+   "action": "在 Kohls 诉 Bonta 案中，法官认为该法可能过度限制受第一修正案保护的讽刺与政治言论。",
+   "evidence": "公开报道可核对执法、裁决或实施的日期、对象与措施。",
+   "stage": "执行/裁决/实施披露",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理回退",
+    "jurisdiction": "US-CA",
+    "jurisdiction_name": "加州",
+    "jurisdiction_group": "美国各州",
+    "actor_type": "法院",
+    "instrument": "诉讼/判决",
+    "direction": "回退",
+    "families": [
+     "X03",
+     "X15"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X03",
+      "target": "G08",
+      "effect": "回退"
+     },
+     {
+      "family": "X03",
+      "target": "M02",
+      "effect": "回退"
+     },
+     {
+      "family": "X03",
+      "target": "M06",
+      "effect": "回退"
+     },
+     {
+      "family": "X15",
+      "target": "G08",
+      "effect": "回退"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "CIV",
+     "why": "加州诉讼/判决（执行），治理对象：生成内容与深度伪造、选举与信息生态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G08",
+     "why": "该诉讼/判决直接改变生成内容与深度伪造领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "诉讼/判决类治理工具在生成内容与深度伪造、选举与信息生态上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFFE4AE8B36A",
+     "title": "法院初步禁止执行加州 AB 2839 选举深度伪造法（winston.com）",
+     "url": "https://winston.com/en/insights-news/18-ai-related-laws-governor-newsom-did-not-veto"
+    }
+   ]
+  },
+  {
+   "id": "EV0F7FF44D10",
+   "date": "2025-08-28",
+   "date_precision": "日",
+   "title": "科罗拉多以 SB 25B-004 把 AI 法施行日推迟到 2026-06-30",
+   "actor": "科罗拉多州州长",
+   "action": "特别会期内多项修正案未果，只通过推迟施行日的法案。",
+   "evidence": "原文可核对生效、设立或签署日期与适用范围。",
+   "stage": "制度生效/施行",
+   "stage_std": "制度生效/施行",
+   "claim_tier": "生效/设立",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "原文",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理回退",
+    "jurisdiction": "US-CO",
+    "jurisdiction_name": "科罗拉多州",
+    "jurisdiction_group": "美国各州",
+    "actor_type": "议会",
+    "instrument": "立法",
+    "direction": "回退",
+    "families": [
+     "X08"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X08",
+      "target": "K50",
+      "effect": "回退"
+     },
+     {
+      "family": "X08",
+      "target": "G06",
+      "effect": "回退"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "科罗拉多州立法（生效/设立），治理对象：算法决策与歧视。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G06",
+     "why": "该立法直接改变算法决策与歧视领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "立法类治理工具在算法决策与歧视上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF0022083869",
+     "title": "科罗拉多以 SB 25B-004 把 AI 法施行日推迟到 2026-06-30（govtech.com）",
+     "url": "https://www.govtech.com/artificial-intelligence/colorado-passes-bill-amending-current-ai-legislation"
+    }
+   ]
+  },
+  {
+   "id": "EVA0FC47D235",
+   "date": "2026-04-09",
+   "date_precision": "日",
+   "title": "xAI 起诉科罗拉多总检察长，阻止 AI 法执行",
+   "actor": "xAI",
+   "action": "xAI 在联邦法院起诉，请求禁止执行原定 6 月 30 日施行的科罗拉多 AI 法。",
+   "evidence": "公开报道可核对生效、设立或签署日期与适用范围。",
+   "stage": "诉讼提起",
+   "stage_std": "诉讼提起",
+   "claim_tier": "生效/设立",
+   "access_state": "不适用",
+   "track": "企业治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理回退",
+    "jurisdiction": "US-CO",
+    "jurisdiction_name": "科罗拉多州",
+    "jurisdiction_group": "美国各州",
+    "actor_type": "企业",
+    "instrument": "诉讼/判决",
+    "direction": "回退",
+    "families": [
+     "X08"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X08",
+      "target": "K50",
+      "effect": "回退"
+     },
+     {
+      "family": "X08",
+      "target": "G06",
+      "effect": "回退"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "CIV",
+     "why": "企业以诉讼/判决改变算法决策与歧视的治理状态。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF715AD65DA7",
+     "title": "xAI 起诉科罗拉多总检察长，阻止 AI 法执行（chambers.com）",
+     "url": "https://chambers.com/practice-guides/guides/artificial-intelligence-2026/usa-colorado/trends-and-developments"
+    }
+   ]
+  },
+  {
+   "id": "EV06F1B401FF",
+   "date": "2026-04-27",
+   "date_precision": "日",
+   "title": "联邦法官暂停科罗拉多 AI 法的执行",
+   "actor": "联邦治安法官",
+   "action": "在总检察长同意后，治安法官裁定暂缓执行原科罗拉多 AI 法。",
+   "evidence": "公开报道可核对执法、裁决或实施的日期、对象与措施。",
+   "stage": "执行/裁决/实施披露",
+   "stage_std": "执行/裁决/实施披露",
+   "claim_tier": "执行",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理回退",
+    "jurisdiction": "US-CO",
+    "jurisdiction_name": "科罗拉多州",
+    "jurisdiction_group": "美国各州",
+    "actor_type": "法院",
+    "instrument": "诉讼/判决",
+    "direction": "回退",
+    "families": [
+     "X08"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X08",
+      "target": "K50",
+      "effect": "回退"
+     },
+     {
+      "family": "X08",
+      "target": "G06",
+      "effect": "回退"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "CIV",
+     "why": "科罗拉多州诉讼/判决（执行），治理对象：算法决策与歧视。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G06",
+     "why": "该诉讼/判决直接改变算法决策与歧视领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "诉讼/判决类治理工具在算法决策与歧视上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFFD64A741B7",
+     "title": "联邦法官暂停科罗拉多 AI 法的执行（jdsupra.com）",
+     "url": "https://www.jdsupra.com/legalnews/colorado-s-ai-reset-two-weeks-a-white-1874953/"
+    }
+   ]
+  },
+  {
+   "id": "EV9E9EF1CC64",
+   "date": "2026-05-14",
+   "date_precision": "日",
+   "title": "科罗拉多签署 SB 26-189，废止并以较窄的自动决策技术法取代原 AI 法",
+   "actor": "科罗拉多州州长",
+   "action": "原 2024 年法律不再施行；新法只要求在不利结果后 30 天内说明自动决策技术的作用，取消开发者与部署者的注意义务，2027-01-01 施行。",
+   "evidence": "公开报道可核对发布日期、发布主体与文本要点。",
+   "stage": "制度文本发布",
+   "stage_std": "制度文本发布",
+   "claim_tier": "文本",
+   "access_state": "不适用",
+   "track": "政府与社会治理",
+   "batch": "治理线",
+   "source_type": "二手",
+   "legacy_ids": [],
+   "governance": {
+    "line": "治理回退",
+    "jurisdiction": "US-CO",
+    "jurisdiction_name": "科罗拉多州",
+    "jurisdiction_group": "美国各州",
+    "actor_type": "议会",
+    "instrument": "立法",
+    "direction": "回退",
+    "families": [
+     "X08"
+    ],
+    "relevance": "核心",
+    "note": "",
+    "governs": [
+     {
+      "family": "X08",
+      "target": "K50",
+      "effect": "回退"
+     },
+     {
+      "family": "X08",
+      "target": "G06",
+      "effect": "回退"
+     }
+    ]
+   },
+   "matches": [
+    {
+     "id": "POL",
+     "why": "科罗拉多州立法（文本），治理对象：算法决策与歧视。",
+     "level": "直接记录"
+    },
+    {
+     "id": "G06",
+     "why": "该立法直接改变算法决策与歧视领域的规则或执行状态。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K50",
+     "why": "立法类治理工具在算法决策与歧视上的应用实例。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF2CBF49FF4F",
+     "title": "科罗拉多签署 SB 26-189，废止并以较窄的自动决策技术法取代原 AI 法（mofo.com）",
+     "url": "https://www.mofo.com/resources/insights/260515-colorado-hits-reset-ai-regulation"
+    }
+   ]
+  }
+ ]
+}

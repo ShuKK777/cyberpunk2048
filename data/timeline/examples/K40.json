@@ -1,0 +1,733 @@
+{
+ "as_of": "2026-12-04",
+ "descriptors": [
+  {
+   "id": "DISC02",
+   "title": "统计学",
+   "kind": "一级学科",
+   "group_id": "",
+   "group_title": "",
+   "scope": "图鉴下属二级技能：概率与统计推断、统计学习、实验设计与测量。",
+   "coverage_note": ""
+  },
+  {
+   "id": "DISC04",
+   "title": "人工智能",
+   "kind": "一级学科",
+   "group_id": "",
+   "group_title": "",
+   "scope": "图鉴下属二级技能：模型架构与表征、预训练与后训练、强化学习与决策规划、信息检索与知识表示、视觉与多模态学习、语音与音频学习、智能体与闭环工程。",
+   "coverage_note": ""
+  },
+  {
+   "id": "DISC08",
+   "title": "经济学",
+   "kind": "一级学科",
+   "group_id": "",
+   "group_title": "",
+   "scope": "图鉴下属二级技能：经济与金融系统、计量经济学与因果识别、博弈论与机制设计。",
+   "coverage_note": ""
+  },
+  {
+   "id": "DISC09",
+   "title": "心理与认知科学",
+   "kind": "一级学科",
+   "group_id": "",
+   "group_title": "",
+   "scope": "图鉴下属二级技能：计算心理学、心理测量与访谈、认知与神经科学。",
+   "coverage_note": ""
+  },
+  {
+   "id": "DISC10",
+   "title": "社会科学",
+   "kind": "一级学科",
+   "group_id": "",
+   "group_title": "",
+   "scope": "图鉴下属二级技能：社会仿真与主体建模、社会网络与制度研究。",
+   "coverage_note": ""
+  },
+  {
+   "id": "SECTORT",
+   "title": "智能体与运行系统",
+   "kind": "产业主线",
+   "group_id": "",
+   "group_title": "",
+   "scope": "",
+   "coverage_note": ""
+  },
+  {
+   "id": "SECTORS",
+   "title": "社会智能",
+   "kind": "产业主线",
+   "group_id": "",
+   "group_title": "",
+   "scope": "",
+   "coverage_note": ""
+  },
+  {
+   "id": "K07",
+   "title": "实验设计与测量",
+   "kind": "二级技能",
+   "group_id": "DISC02",
+   "group_title": "统计学",
+   "scope": "理论：可识别性 测量误差 因果实验与样本设计。应用：A/B试验 基准隔离 评测校准 重现性与质量控制。",
+   "coverage_note": ""
+  },
+  {
+   "id": "K21",
+   "title": "智能体与闭环工程",
+   "kind": "二级技能",
+   "group_id": "DISC04",
+   "group_title": "人工智能",
+   "scope": "理论：规划工具协同 记忆 状态机 停止规则与可靠性设计。应用：Harness 工具接入 重试恢复checkpoint 多智能体部署。",
+   "coverage_note": ""
+  },
+  {
+   "id": "K34",
+   "title": "经济与金融系统",
+   "kind": "二级技能",
+   "group_id": "DISC08",
+   "group_title": "经济学",
+   "scope": "理论：市场 资源配置 资产定价 信用与风险原理。应用：合同 指数 计量 结算 风控 产业经营与交易运营。",
+   "coverage_note": ""
+  },
+  {
+   "id": "K37",
+   "title": "计算心理学",
+   "kind": "二级技能",
+   "group_id": "DISC09",
+   "group_title": "心理与认知科学",
+   "scope": "理论：认知潜变量 贝叶斯心智 理性与有限理性建模。应用：行为任务拟合 个体模型 校准 纵向验证与不确定性报告。",
+   "coverage_note": ""
+  },
+  {
+   "id": "K40",
+   "title": "社会仿真与主体建模",
+   "kind": "二级技能",
+   "group_id": "DISC10",
+   "group_title": "社会科学",
+   "scope": "理论：异质主体 互动网络 涌现 外部效度与群体机制。应用：多智能体场景 人群校准 社会实验 与真实数据对照。",
+   "coverage_note": ""
+  },
+  {
+   "id": "S04",
+   "title": "多智能体社会仿真",
+   "kind": "技术方向",
+   "group_id": "SECTORS",
+   "group_title": "社会智能",
+   "scope": "原案工作对象：可重放的模拟轨迹、群体分布与基线情景之差",
+   "coverage_note": ""
+  },
+  {
+   "id": "S05",
+   "title": "经济与市场模拟",
+   "kind": "技术方向",
+   "group_id": "SECTORS",
+   "group_title": "社会智能",
+   "scope": "原案工作对象：配对基线与干预路径、分布效应及不确定区间",
+   "coverage_note": ""
+  },
+  {
+   "id": "S07",
+   "title": "社会智能基础模型",
+   "kind": "技术方向",
+   "group_id": "SECTORS",
+   "group_title": "社会智能",
+   "scope": "原案工作对象：可替换的社会决策模块、分地区模型卡和适用域",
+   "coverage_note": ""
+  },
+  {
+   "id": "T06",
+   "title": "多智能体编排与协同",
+   "kind": "技术方向",
+   "group_id": "SECTORT",
+   "group_title": "智能体与运行系统",
+   "scope": "原案工作对象：可追踪的协作轨迹、分歧与各角色贡献",
+   "coverage_note": ""
+  }
+ ],
+ "events": [
+  {
+   "id": "EV29C814B450",
+   "date": "2019-04-26",
+   "date_precision": "日",
+   "title": "ABIDES 用离散事件重放交易主体互动",
+   "actor": "David Byrd 等",
+   "action": "预印本描述按消息传递和市场时间推进的交易所模拟器，让不同交易主体与同一撮合环境交互。",
+   "evidence": "核对订单、撤单、成交和延迟日志能否重放同次试验。",
+   "stage": "研究或工程公开记录",
+   "stage_std": "代码开源",
+   "claim_tier": "系统",
+   "access_state": "代码开源",
+   "track": "研究与技术",
+   "batch": "现有",
+   "legacy_ids": [
+    "SK40H1"
+   ],
+   "matches": [
+    {
+     "id": "K40",
+     "why": "该项检验涉及社会仿真与主体建模。核对订单、撤单、成交和延迟日志能否重放同次试验。",
+     "level": "方法例证"
+    },
+    {
+     "id": "S05",
+     "why": "与“经济与市场模拟”对应的已公开内容：预印本描述按消息传递和市场时间推进的交易所模拟器，让不同交易主体与同一撮合环境交互。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF9FEBAB5AAA",
+     "title": "ABIDES: Towards High-Fidelity Market Simulation for AI Research",
+     "url": "https://arxiv.org/abs/1904.12066"
+    }
+   ]
+  },
+  {
+   "id": "EV14089397E9",
+   "date": "2021-10-27",
+   "date_precision": "日",
+   "title": "ABIDES-Gym 将订单簿仿真接入统一智能体实验接口",
+   "actor": "ABIDES-Gym 作者团队",
+   "action": "作者把离散事件金融市场模拟器包装为可进行交互式学习的环境，提供交易与执行等示例任务。",
+   "evidence": "预印本区分仿真市场背景代理、被训练策略和状态交互接口。",
+   "stage": "研究预印本",
+   "stage_std": "代码开源",
+   "claim_tier": "系统",
+   "access_state": "代码开源",
+   "track": "研究与技术",
+   "batch": "补录",
+   "legacy_ids": [],
+   "matches": [
+    {
+     "id": "S05",
+     "why": "订单处理的离散事件环境可被不同策略反复调用",
+     "level": "直接记录"
+    },
+    {
+     "id": "K40",
+     "why": "交易主体与学习代理具有不同角色",
+     "level": "方法例证"
+    },
+    {
+     "id": "K34",
+     "why": "策略评价以交易执行环境为前提",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF997C08196E",
+     "title": "ABIDES-Gym: Gym Environments for Multi-Agent Discrete Event Simulation and Application to Financial Markets",
+     "url": "https://arxiv.org/abs/2110.14771"
+    }
+   ]
+  },
+  {
+   "id": "EV682921C4EB",
+   "date": "2023-01-18",
+   "date_precision": "日",
+   "title": "Horton 以语言模型充当模拟经济主体（Homo silicus）",
+   "actor": "John J. Horton（MIT、NBER）",
+   "action": "预印本让语言模型扮演被赋予禀赋、信息和偏好的经济主体，重做公平、禀赋与现状偏好等经典实验，并设计最低工资情景。",
+   "evidence": "arXiv v1 的实验设置；2026 年 v2 由三位作者修订，结论以 v1 时点为准另记。",
+   "stage": "预印本首版",
+   "stage_std": "论文/预印本",
+   "claim_tier": "方法",
+   "access_state": "仅文本描述",
+   "track": "研究与技术",
+   "batch": "补录",
+   "source_type": "原文",
+   "legacy_ids": [],
+   "matches": [
+    {
+     "id": "K40",
+     "why": "把语言模型作为可设定的异质主体，改变了主体建模的构造方式。",
+     "level": "直接记录"
+    },
+    {
+     "id": "S05",
+     "why": "经济情景模拟以语言模型主体运行。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K34",
+     "why": "以经典行为经济学实验为参照。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF721DFD1CE0",
+     "title": "Large Language Models as Simulated Economic Agents: What Can We Learn from Homo Silicus?",
+     "url": "https://arxiv.org/abs/2301.07543v1"
+    }
+   ]
+  },
+  {
+   "id": "EVD25E2FDFBC",
+   "date": "2023-04-07",
+   "date_precision": "日",
+   "title": "25 个生成式居民在小镇互动",
+   "actor": "Park 等",
+   "action": "研究团队给居民加入记忆、反思和规划，让 25 个智能体在沙盒里传播邀请、结识彼此、协调活动。",
+   "evidence": "作者展示聚会案例，并通过消融比较记忆、反思和规划对行为可信度的影响。",
+   "stage": "历史公开记录",
+   "stage_std": "论文/预印本",
+   "claim_tier": "方法",
+   "access_state": "仅文本描述",
+   "track": "研究与技术",
+   "batch": "现有",
+   "legacy_ids": [
+    "H004",
+    "SK40H2"
+   ],
+   "matches": [
+    {
+     "id": "S04",
+     "why": "对照“多智能体社会仿真”：研究团队给居民加入记忆、反思和规划，让 25 个智能体在沙盒里传播邀请、结识彼此、协调活动。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K40",
+     "why": "该项检验涉及社会仿真与主体建模。查场景设置、角色记忆、消融和评价问题。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFBD0923A99A",
+     "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+     "url": "https://arxiv.org/abs/2304.03442"
+    }
+   ]
+  },
+  {
+   "id": "EVD10AA9B213",
+   "date": "2023-08-25",
+   "date_precision": "日",
+   "title": "JAX‑LOB 以 GPU 并行运行限价订单簿仿真",
+   "actor": "Sascha Frey 等",
+   "action": "论文以订单簿和事件更新为基础，展示并行市场模拟对大规模试验的支持。",
+   "evidence": "重放同一条订单流，对比基线撮合结果、吞吐量及成交统计。",
+   "stage": "研究或工程公开记录",
+   "stage_std": "代码开源",
+   "claim_tier": "系统",
+   "access_state": "代码开源",
+   "track": "研究与技术",
+   "batch": "现有",
+   "legacy_ids": [
+    "HAS05"
+   ],
+   "matches": [
+    {
+     "id": "K34",
+     "why": "该项检验涉及经济与金融系统。重放同一条订单流，对比基线撮合结果、吞吐量及成交统计。",
+     "level": "方法例证"
+    },
+    {
+     "id": "K40",
+     "why": "该项检验涉及社会仿真与主体建模。重放同一条订单流，对比基线撮合结果、吞吐量及成交统计。",
+     "level": "方法例证"
+    },
+    {
+     "id": "S05",
+     "why": "与“经济与市场模拟”对应的已公开内容：论文以订单簿和事件更新为基础，展示并行市场模拟对大规模试验的支持。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF67752EB5AC",
+     "title": "JAX-LOB: A GPU-Accelerated limit order book simulator to unlock large scale reinforcement learning for trading",
+     "url": "https://arxiv.org/abs/2308.13289"
+    }
+   ]
+  },
+  {
+   "id": "EV025C1309D3",
+   "date": "2023-10-16",
+   "date_precision": "日",
+   "title": "EconAgent 用语言模型构造多期宏观经济参与者",
+   "actor": "EconAgent 作者团队",
+   "action": "研究以具有不同属性的代理模拟劳动、收入与消费选择，观察多期经济指标的变化。",
+   "evidence": "论文列出环境、决策设定及宏观规律比较；模拟输出不等价于已验证的政策效应。",
+   "stage": "研究预印本",
+   "stage_std": "代码开源",
+   "claim_tier": "系统",
+   "access_state": "代码开源",
+   "track": "研究与技术",
+   "batch": "补录",
+   "legacy_ids": [],
+   "matches": [
+    {
+     "id": "S05",
+     "why": "家庭式决策与宏观量之间存在可追踪的模型闭环",
+     "level": "直接记录"
+    },
+    {
+     "id": "K34",
+     "why": "把就业或消费选择放入多期经济环境",
+     "level": "方法例证"
+    },
+    {
+     "id": "K40",
+     "why": "异质代理按各自条件作选择",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF76FCAEB3E1",
+     "title": "EconAgent: Large Language Model-Empowered Agents for Simulating Macroeconomic Activities",
+     "url": "https://arxiv.org/abs/2310.10436"
+    }
+   ]
+  },
+  {
+   "id": "EVFBCA886D4F",
+   "date": "2023-10-18",
+   "date_precision": "日",
+   "title": "SOTOPIA 在交互任务中评估语言代理的社会智能",
+   "actor": "Xuhui Zhou 等",
+   "action": "研究设置角色、私人目标及交互情境，根据完整对话从多个维度评估目标完成与社会表现。",
+   "evidence": "论文列明角色信息可见性、交互轨迹和评价维度。",
+   "stage": "研究预印本",
+   "stage_std": "数据或基准发布",
+   "claim_tier": "系统",
+   "access_state": "数据/基准开放",
+   "track": "研究与技术",
+   "batch": "补录",
+   "legacy_ids": [],
+   "matches": [
+    {
+     "id": "S07",
+     "why": "模型要通过交互而非单轮作答完成社会目标",
+     "level": "直接记录"
+    },
+    {
+     "id": "K37",
+     "why": "将社会认知表现分解为具体任务",
+     "level": "方法例证"
+    },
+    {
+     "id": "K40",
+     "why": "角色行为在共享场景中产生对话轨迹",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF19A02F9861",
+     "title": "SOTOPIA: Interactive Evaluation for Social Intelligence in Language Agents",
+     "url": "https://arxiv.org/abs/2310.11667"
+    }
+   ]
+  },
+  {
+   "id": "EV769A42DF90",
+   "date": "2023-12-06",
+   "date_precision": "日",
+   "title": "Concordia 提供具有主持者与角色的社会仿真框架",
+   "actor": "Google DeepMind 等",
+   "action": "研究框架使用可组合的角色、行动和主持者机制，把自然语言行动连接到物理、社会或数字世界状态。",
+   "evidence": "团队出版页及论文列举可更换的环境、行动解释和实验情景。",
+   "stage": "框架公开",
+   "stage_std": "代码开源",
+   "claim_tier": "系统",
+   "access_state": "代码开源",
+   "track": "研究与技术",
+   "batch": "补录",
+   "legacy_ids": [],
+   "matches": [
+    {
+     "id": "S04",
+     "why": "行动要经环境解释并改变共享状态",
+     "level": "直接记录"
+    },
+    {
+     "id": "K40",
+     "why": "可分别设定代理和决定状态转移的环境",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFAC7ABA75A2",
+     "title": "Generative agent-based modeling with actions grounded in physical, social, or digital space using Concordia — Google DeepMind",
+     "url": "https://deepmind.google/research/publications/64717/"
+    }
+   ]
+  },
+  {
+   "id": "EV399F3FF43C",
+   "date": "2024-03-13",
+   "date_precision": "日",
+   "title": "SOTOPIA-π 使用互动反馈训练社会语言代理",
+   "actor": "SOTOPIA-π 作者团队",
+   "action": "基于模拟互动生成训练数据并调整代理，对比训练前后的社会目标完成能力。",
+   "evidence": "论文给出训练与评测情境以及模型对照；结果属于模拟环境。",
+   "stage": "研究预印本",
+   "stage_std": "代码开源",
+   "claim_tier": "系统",
+   "access_state": "代码开源",
+   "track": "研究与技术",
+   "batch": "补录",
+   "legacy_ids": [],
+   "matches": [
+    {
+     "id": "S07",
+     "why": "从评估语言代理推进到基于互动结果的训练",
+     "level": "直接记录"
+    },
+    {
+     "id": "K40",
+     "why": "代理轨迹可作为下一阶段学习资料",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFC1226D47CA",
+     "title": "SOTOPIA-$π$: Interactive Learning of Socially Intelligent Language Agents",
+     "url": "https://arxiv.org/abs/2403.08715"
+    }
+   ]
+  },
+  {
+   "id": "EVACF5C94088",
+   "date": "2024-10-31",
+   "date_precision": "日",
+   "title": "Altera 报告 10–1000+ 个代理的 Project Sid 文明仿真",
+   "actor": "Altera.AL",
+   "action": "技术报告在 Minecraft 环境中运行 10 到 1000 多个自主代理，测量职业分化、集体规则修改和文化传播等指标。",
+   "evidence": "报告中的代理数量、运行时长与指标定义；未公开代码与轨迹。",
+   "stage": "预印本首发",
+   "stage_std": "论文/预印本",
+   "claim_tier": "方法",
+   "access_state": "仅文本描述",
+   "track": "研究与技术",
+   "batch": "补录",
+   "source_type": "原文",
+   "legacy_ids": [],
+   "matches": [
+    {
+     "id": "K40",
+     "why": "把社会仿真的代理规模推到千人量级并引入文明进展指标。",
+     "level": "直接记录"
+    },
+    {
+     "id": "S04",
+     "why": "多智能体社会仿真的规模与评价方式。",
+     "level": "直接记录"
+    },
+    {
+     "id": "T06",
+     "why": "大规模并发代理架构。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF3CF7B93F31",
+     "title": "Project Sid: Many-agent simulations toward AI civilization",
+     "url": "https://arxiv.org/abs/2411.00114"
+    }
+   ]
+  },
+  {
+   "id": "EVD28D7185C7",
+   "date": "2024-11-18",
+   "date_precision": "日",
+   "title": "OASIS 发布大规模社交平台代理仿真原型",
+   "actor": "OASIS 社交仿真项目团队",
+   "action": "预印本将社交平台环境、推荐和代理行动放入统一系统，并报告大规模运行。规模与经验校准可分开核验。",
+   "evidence": "核查主体数量定义、实际活跃数量、可重放的行动记录与现实参照。",
+   "stage": "研究或工程公开记录",
+   "stage_std": "代码开源",
+   "claim_tier": "系统",
+   "access_state": "代码开源",
+   "track": "研究与技术",
+   "batch": "现有",
+   "legacy_ids": [
+    "HAS04"
+   ],
+   "matches": [
+    {
+     "id": "K21",
+     "why": "该项检验涉及智能体与闭环工程。核查主体数量定义、实际活跃数量、可重放的行动记录与现实参照。",
+     "level": "方法例证"
+    },
+    {
+     "id": "K40",
+     "why": "该项检验涉及社会仿真与主体建模。核查主体数量定义、实际活跃数量、可重放的行动记录与现实参照。",
+     "level": "方法例证"
+    },
+    {
+     "id": "S04",
+     "why": "与“多智能体社会仿真”对应的已公开内容：预印本将社交平台环境、推荐和代理行动放入统一系统，并报告大规模运行。规模与经验校准可分开核验。",
+     "level": "直接记录"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF5B17F78903",
+     "title": "OASIS: Open Agent Social Interaction Simulations with One Million Agents",
+     "url": "https://arxiv.org/abs/2411.11581"
+    }
+   ]
+  },
+  {
+   "id": "EVF2A433CF81",
+   "date": "2025-02-12",
+   "date_precision": "日",
+   "title": "AgentSociety 运行万人社会仿真",
+   "actor": "Piao 等",
+   "action": "研究团队把语言模型代理、社会环境与仿真引擎结合，对极化、基本收入、外部冲击等场景开展计算实验。",
+   "evidence": "首稿报告超过一万个代理、约五百万次交互，给出调查、访谈与干预示例。",
+   "stage": "历史公开记录",
+   "stage_std": "代码开源",
+   "claim_tier": "系统",
+   "access_state": "代码开源",
+   "track": "研究与技术",
+   "batch": "现有",
+   "legacy_ids": [
+    "H022",
+    "SK40H3"
+   ],
+   "matches": [
+    {
+     "id": "S04",
+     "why": "对照“多智能体社会仿真”：研究团队把语言模型代理、社会环境与仿真引擎结合，对极化、基本收入、外部冲击等场景开展计算实验。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K40",
+     "why": "该项检验涉及社会仿真与主体建模。对照规模、通信开销、复现实验与现实参考指标。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFDD818EC557",
+     "title": "AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents",
+     "url": "https://arxiv.org/abs/2502.08691v1"
+    }
+   ]
+  },
+  {
+   "id": "EV87343F8C5C",
+   "date": "2025-05-12",
+   "date_precision": "日",
+   "title": "YuLan-OneSim 从场景描述生成多智能体社会实验",
+   "actor": "中国人民大学等作者团队",
+   "action": "平台支持从自然语言生成可执行社会情境，作者分别测试场景质量、运行可靠性及效率。",
+   "evidence": "预印本给出情景生成、执行与评价的区别；平台规模不等于真实人群效应复现。",
+   "stage": "研究预印本",
+   "stage_std": "代码开源",
+   "claim_tier": "系统",
+   "access_state": "代码开源",
+   "track": "研究与技术",
+   "batch": "补录",
+   "legacy_ids": [],
+   "matches": [
+    {
+     "id": "S04",
+     "why": "同一机制可扩展到多种可执行社会场景",
+     "level": "直接记录"
+    },
+    {
+     "id": "K40",
+     "why": "可检验代理设置与环境规则的可复现性",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF663B52A0C2",
+     "title": "YuLan-OneSim: Towards the Next Generation of Social Simulator with Large Language Models",
+     "url": "https://arxiv.org/abs/2505.07581"
+    }
+   ]
+  },
+  {
+   "id": "EV12CE570AFC",
+   "date": "2026-01-31",
+   "date_precision": "日",
+   "title": "HumanStudy-Bench 按完整实验协议评估模拟参与者",
+   "actor": "HumanStudy-Bench 作者团队",
+   "action": "研究将 12 个既有人类实验转换成完整协议，比较模型与不同代理设定在复现行为结果上的差异。",
+   "evidence": "任务区分模型本身、参与者属性设定及协议；评价对象是已有实验结果。",
+   "stage": "研究预印本",
+   "stage_std": "数据或基准发布",
+   "claim_tier": "系统",
+   "access_state": "数据/基准开放",
+   "track": "研究与技术",
+   "batch": "补录",
+   "legacy_ids": [],
+   "matches": [
+    {
+     "id": "S04",
+     "why": "模拟参与者能否复现真实实验由协议级结果检查",
+     "level": "直接记录"
+    },
+    {
+     "id": "K40",
+     "why": "让不同代理机制接受同一人类实验约束",
+     "level": "方法例证"
+    },
+    {
+     "id": "K07",
+     "why": "固定的实验协议支持对照",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REF6319D597DB",
+     "title": "HumanStudy-Bench: Towards AI Agent Design for Participant Simulation",
+     "url": "https://arxiv.org/abs/2602.00685"
+    }
+   ]
+  },
+  {
+   "id": "EV5093DFBF5D",
+   "date": "2026-11-21",
+   "date_precision": "日",
+   "title": "REFLEX 对比社会知识与干预效应复现",
+   "actor": "Zheng 等",
+   "action": "预印本在 30 个源于人类实验的反事实场景中，区分模型直接判断效应方向与代理交互后得到的处理效应。",
+   "evidence": "作者报告最佳模型的两个净方向得分分别为 0.847 与 0.453，显示群体效应仍须单独验证。",
+   "stage": "历史公开记录",
+   "stage_std": "论文/预印本",
+   "claim_tier": "方法",
+   "access_state": "仅文本描述",
+   "track": "研究与技术",
+   "batch": "现有",
+   "legacy_ids": [
+    "H035",
+    "SK40H4"
+   ],
+   "matches": [
+    {
+     "id": "S04",
+     "why": "对照“多智能体社会仿真”：预印本在 30 个源于人类实验的反事实场景中，区分模型直接判断效应方向与代理交互后得到的处理效应。",
+     "level": "直接记录"
+    },
+    {
+     "id": "K40",
+     "why": "该项检验涉及社会仿真与主体建模。在相同干预下比较直接回答、个体行为和最终群体效应各自的误差。",
+     "level": "方法例证"
+    }
+   ],
+   "sources": [
+    {
+     "id": "REFE76573933E",
+     "title": "Bias Cascade: Understanding the Gap Between Knowledge Alignment and Effect Replication in LLM-based Social Simulation",
+     "url": "https://arxiv.org/abs/2611.28854"
+    }
+   ]
+  }
+ ]
+}

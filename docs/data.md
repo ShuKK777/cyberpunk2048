@@ -1,6 +1,8 @@
 # 数据底座
 
-技术和治理两段的数据已经齐备；资金和人才两段几乎是空的，是最先要补的部分。数据文件暂未放进本仓库。
+技术和治理两段的数据已经齐备；资金和人才两段几乎是空的，是最先要补的部分。
+
+2018–2026 事实年表已经放进仓库，在 [data/timeline/](../data/timeline/)。终局库和倒推科技树暂未放入。
 
 ## 已有
 
@@ -13,7 +15,7 @@
 | 终局库 | 55 个终局，718 条设计取值 | 终局判定 |
 | 倒推科技树 | 100 个节点、166 条线，覆盖 7 个终局 | 门槛；路径校验 |
 
-事实年表的文件构成：`history.json`（主表）、`graph.json` 和 `history.graphml`（图谱）、`tables/` 下的 CSV、Excel 工作簿、`governance_codebook.json`（治理与模拟器代码表）、离线浏览器 `graph.html`。
+事实年表的文件说明见 [data/timeline/README.md](../data/timeline/README.md)。
 
 ## 要补
 

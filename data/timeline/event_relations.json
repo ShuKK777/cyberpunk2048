@@ -1,0 +1,2313 @@
+[
+ {
+  "source": "EV52EE847B33",
+  "target": "EV505498872B",
+  "kind": "原型扩展为多州服务",
+  "why": "同一产品。",
+  "evidence": [
+   "REF023916CA2D",
+   "REF8E208F3856"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV5A5BD095C3",
+  "target": "EV4C4839ED53",
+  "kind": "增补可及性准则",
+  "why": "W3C 同一标准系列。",
+  "evidence": [
+   "REFAAAA5693AC",
+   "REFAACC0B649C"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV561BDF57A6",
+  "target": "EV5BFE2D10CB",
+  "kind": "大版本扩展生成式应用追踪",
+  "why": "同一项目版本迭代。",
+  "evidence": [
+   "REFE379570E5A",
+   "REF911B0B59A4"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV72D749CB7B",
+  "target": "EV658303BD95",
+  "kind": "原则修改",
+  "why": "2018 原则中的禁止清单被删除。",
+  "evidence": [
+   "REF7C7CB1FCF4",
+   "REFCC45E285D7"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV47329DB6AE",
+  "target": "EV02F7563405",
+  "kind": "加入年龄维度扩展图谱",
+  "why": "同一联盟的后续数据版本。",
+  "evidence": [
+   "REFF83323B298",
+   "REFE94AC73977"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV7F1389D35A",
+  "target": "EVA8BCAB3646",
+  "kind": "开放代码与预训练检查点",
+  "why": "10 月预印本描述方法，11 月 2 日开放实现与检查点，外部团队从此可直接微调。",
+  "evidence": [
+   "REF53A411728D",
+   "REFAF11F723B0"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV7F1389D35A",
+  "target": "EVF99F3B5AAD",
+  "kind": "改造为双塔句向量",
+  "why": "Sentence-BERT 直接以 BERT 为编码器，并加入孪生或三元组训练，使候选句向量能预先计算。变化发生在模型结构和检索方式。",
+  "evidence": [
+   "REF53A411728D",
+   "REF880EC0D495"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EV7F1389D35A",
+  "target": "EV548A8F6C6A",
+  "kind": "方法用于搜索排序",
+  "why": "Google 的搜索公告明确点名 BERT，并说明先在美国英语查询的一部分上改变排序。本边仅覆盖公告所述的搜索功能与范围。",
+  "evidence": [
+   "REF53A411728D",
+   "REF7610D85525"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EVA8BCAB3646",
+  "target": "EV548A8F6C6A",
+  "kind": "开放模型进入搜索排序",
+  "why": "Google 搜索公告点名 BERT；开放检查点与搜索排序是同一模型从公开权重到产品使用的两个时点。",
+  "evidence": [
+   "REFAF11F723B0",
+   "REF7610D85525"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVE7CD259F8F",
+  "target": "EVB609B38A54",
+  "kind": "修订地区薪资系数",
+  "why": "同一公司薪酬时间线。",
+  "evidence": [
+   "REF465E447DAF",
+   "REF465E447DAF"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV769DF1DA5D",
+  "target": "EV55E998DAA0",
+  "kind": "开放暂缓发布的权重",
+  "why": "2 月公告暂缓完整 GPT-2，11 月公告明确称为分阶段发布的最后一批，并交付 15 亿参数权重、检测工具和模型卡。",
+  "evidence": [
+   "REF3BA741EA5A",
+   "REFC3A668CE80"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EV10EF26F836",
+  "target": "EV16ACB8AE26",
+  "kind": "撤销刚设立的委员会",
+  "why": "同一公告页追加说明，已共用来源。",
+  "evidence": [
+   "REF82713B4271",
+   "REF82713B4271"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV29C814B450",
+  "target": "EV14089397E9",
+  "kind": "封装为统一智能体实验接口",
+  "why": "ABIDES-Gym 以 ABIDES 为底层模拟器。",
+  "evidence": [
+   "REF9FEBAB5AAA",
+   "REF997C08196E"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVED79AEDD4F",
+  "target": "EVA6955A0F28",
+  "kind": "论文方法实现为开源库",
+  "why": "ZeRO 论文 2019-10 发布，2020-02-10 随 DeepSpeed 开源第一阶段。",
+  "evidence": [
+   "REF5A18E8F501",
+   "REF34DEE84AF8"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV70121A5B99",
+  "target": "EV772A1D05DF",
+  "kind": "产品线退役",
+  "why": "Project Cortex 于 2021 年以 Viva Topics 推出，该产品后被停止支持。",
+  "evidence": [
+   "REF8CE3B96EDD",
+   "REF3A79F9565D"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVD4073FEB9B",
+  "target": "EVE2059D2ABD",
+  "kind": "压缩后期交互索引",
+  "why": "ColBERTv2 沿用第一版逐词后期交互检索，增加残差压缩和改进的监督。需要分别核对索引占用与检索质量。",
+  "evidence": [
+   "REF5E7BBCF685",
+   "REF2FE8311E3B"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EV2451FA096F",
+  "target": "EV8481267705",
+  "kind": "设立后首批裁决",
+  "why": "同一机构。",
+  "evidence": [
+   "REFDF61857618",
+   "REFA33E03FD26"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV35BFF93FF0",
+  "target": "EV13119A71B3",
+  "kind": "论文模型以私测 API 提供",
+  "why": "GPT-3 论文后两周，同一模型族以私测 API 开放。",
+  "evidence": [
+   "REF09794A7061",
+   "REFDF70DA5665"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV52DB75DBDC",
+  "target": "EVD81ECF7909",
+  "kind": "到期前无限期延长",
+  "why": "一年期暂停到期前延长至另行通知。",
+  "evidence": [
+   "REF3469417334",
+   "REFD3373A4DFE"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVD27FA52226",
+  "target": "EV65453F3758",
+  "kind": "后继卫星任务",
+  "why": "同一任务系列。",
+  "evidence": [
+   "REFFABEED3182",
+   "REFA9ECDE7D89",
+   "REFA0A27FA00B"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV983733071A",
+  "target": "EV70ECB8AA0F",
+  "kind": "运营数据评估已开放服务",
+  "why": "碰撞比较使用凤凰城等地无人运营里程。",
+  "evidence": [
+   "REF0BF1E6B637",
+   "REF9CB20D326C"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV77DF3E328D",
+  "target": "EV7A9D05FFBD",
+  "kind": "项目迁入独立开源组织",
+  "why": "同一项目治理变更。",
+  "evidence": [
+   "REFF272CE6002",
+   "REF475FDA75E1"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV93E57E55C2",
+  "target": "EV03325C0B01",
+  "kind": "试点扩展到新地区",
+  "why": "同一公司公告页。",
+  "evidence": [
+   "REFC2399AEA23",
+   "REFC2399AEA23"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVD3CC9FDF86",
+  "target": "EV1235AF7C57",
+  "kind": "技术验证飞行结束",
+  "why": "同一任务的首飞与终止。",
+  "evidence": [
+   "REF8AB09EF390",
+   "REF782B80B58B"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVD2BCC83867",
+  "target": "EVFAF5EBE998",
+  "kind": "立法推进",
+  "why": "委员会草案进入议会谈判立场，议会加入基础模型义务。",
+  "evidence": [
+   "REFD1BE144F7E"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVE8A737ABDD",
+  "target": "EVE1F76F010B",
+  "kind": "对原论文发表具名增补",
+  "why": "两事件共用 Nature 增补页；增补针对 2021 年论文方法与结果的说明。",
+  "evidence": [
+   "REF5D04DB0700",
+   "REF69BB840600",
+   "REF69BB840600",
+   "REFE9BB91FC5E"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVC96441DD52",
+  "target": "EV9194672DD0",
+  "kind": "结束预览正式开放",
+  "why": "同一产品由邀请制预览转为订阅。",
+  "evidence": [
+   "REF99C7E0A75A",
+   "REF44DA849CB1"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV0B2B745925",
+  "target": "EVF01A6767AE",
+  "kind": "由 Isaac Gym 过渡到 Isaac Lab",
+  "why": "NVIDIA 将 Isaac Gym 标为停止维护，并指引用户迁移到 Isaac Lab。",
+  "evidence": [
+   "REF9FED16049E",
+   "REF0FC2575606"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV58134CF1A1",
+  "target": "EV13488330C5",
+  "kind": "界定透明记录强制范围",
+  "why": "英国政府在既有算法透明记录标准之上明确哪些中央政府组织及算法工具必须公布记录，并说明豁免的办理条件。",
+  "evidence": [
+   "REF69F920E2BE",
+   "REFA100C0A143"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EVD9CFE2D103",
+  "target": "EV4C51A49F56",
+  "kind": "开放潜空间扩散模型权重",
+  "why": "Stable Diffusion 沿用潜空间扩散方法并公开可下载权重；两者共用 arXiv 2112.10752。",
+  "evidence": [
+   "REFFCD11BBB7F",
+   "REF95F4C8F852",
+   "REFFCD11BBB7F"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV437A64F17B",
+  "target": "EV551C2872CC",
+  "kind": "按规定公布算法备案名单",
+  "why": "备案依据为算法推荐规定。",
+  "evidence": [
+   "REF83C036D9FC",
+   "REF239AE6209E"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVD2DA574C7B",
+  "target": "EVFA363261DF",
+  "kind": "规范第二版",
+  "why": "同一联盟规范迭代。",
+  "evidence": [
+   "REF5AD344C277",
+   "REF74083C5290"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVD64B04E54C",
+  "target": "EV8F3BD79927",
+  "kind": "新加速器获得 HBM3 供货确认",
+  "why": "SK 海力士公告称 HBM3 用于 H100。",
+  "evidence": [
+   "REF4AFE96D5B2",
+   "REFA8B6F99953"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVD64B04E54C",
+  "target": "EVFC4839B450",
+  "kind": "新硬件特性被内核利用",
+  "why": "FA-3 使用 Hopper 的异步与 FP8 特性。",
+  "evidence": [
+   "REF4AFE96D5B2",
+   "REF68A3B8942E"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV30841BFDD5",
+  "target": "EVEFF48CEF5C",
+  "kind": "扩充供者与组织的 2.0 版",
+  "why": "2.0 版明确在初版基础上加 9 位供者与 4 种组织。",
+  "evidence": [
+   "REF2686310091",
+   "REF5117031CEA"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV2418B33047",
+  "target": "EVFD62EB33BD",
+  "kind": "工具交由基金会开源维护",
+  "why": "同一工具的治理主体变化。",
+  "evidence": [
+   "REFE75F5EECD3",
+   "REFE0FF2BF16D"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV7A8A3561A1",
+  "target": "EVFC4839B450",
+  "kind": "针对新硬件重写注意力内核",
+  "why": "FA-3 论文以 FA/FA-2 为基线并面向 Hopper。",
+  "evidence": [
+   "REFC87BB1D254",
+   "REF68A3B8942E"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV70352E747A",
+  "target": "EV4FC676DE06",
+  "kind": "法案失效",
+  "why": "C-27 因议会休会失效。",
+  "evidence": [
+   "REF89EBA28EB0",
+   "REF8F93C8E870"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV9194672DD0",
+  "target": "EVF9891837C9",
+  "kind": "由代码补全扩展到代理提交 PR",
+  "why": "同一产品线新增代理工作流，进入人工评阅流程。",
+  "evidence": [
+   "REF44DA849CB1",
+   "REF0154BD2352"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV675EB35239",
+  "target": "EV3EB9FD322F",
+  "kind": "将和解义务落实为系统与指标",
+  "why": "司法部的后续公告明确依据 Meta 住房广告和解，记录旧工具停用、新系统建成，以及双方约定评估新系统的合规指标。",
+  "evidence": [
+   "REF8E98992C5C",
+   "REF4463B6130E"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EV76D3D083E7",
+  "target": "EV6EE5612261",
+  "kind": "交换芯片用于共封装光学平台",
+  "why": "Bailly 以 51.2 Tb/s Tomahawk 5 为交换核心。",
+  "evidence": [
+   "REFBDB5E61E68",
+   "REF2223BAB2F0"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV43675AC117",
+  "target": "EV4A62324FF9",
+  "kind": "开源后补发完整论文",
+  "why": "9 月开源模型，12 月 arXiv 为同一成果的论文；建议并为一事件，仅保留来源。",
+  "evidence": [
+   "REF719BD349CC",
+   "REF56BBE9B6E0"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV0731887846",
+  "target": "EV82CAE46280",
+  "kind": "提案撤回",
+  "why": "AI 责任指令提案被列入撤回清单。",
+  "evidence": [
+   "REFC6EACBA4EB",
+   "REFF81FDFBB42"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV11D491676A",
+  "target": "EV15EA5F540F",
+  "kind": "更新并收紧先进计算管制",
+  "why": "BIS 信息页把两轮规则列为同一管制体系的前后版本。",
+  "evidence": [
+   "REF8C3B3C8963",
+   "REF973645CC9F"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV7EEFCA2319",
+  "target": "EV9420B47491",
+  "kind": "生效后开始适用",
+  "why": "DSA 对超大平台开始适用。",
+  "evidence": [
+   "REF018EC713B7",
+   "REF04975C5F52"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV0F84955A66",
+  "target": "EVB867158DFB",
+  "kind": "公布后施行",
+  "why": "深度合成规定 2023-01-10 施行。",
+  "evidence": [
+   "REF7AC3C818C6",
+   "REF4FC5F8489C"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV0F84955A66",
+  "target": "EV048BB0C730",
+  "kind": "按规定公布备案名单",
+  "why": "备案依据为深度合成规定。",
+  "evidence": [
+   "REF7AC3C818C6",
+   "REF4B3D1AE27D"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV3EB9FD322F",
+  "target": "EVD1D9F38FE8",
+  "kind": "独立审查系统履约表现",
+  "why": "实施约定中的种群差异指标进入独立审查。司法部目录列有 Guidehouse 的定期报告；本边证明发生过审查，不预设每项指标均通过。",
+  "evidence": [
+   "REF4463B6130E",
+   "REF70CB2CBDC4"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EVE7119264D6",
+  "target": "EV9317D55100",
+  "kind": "宣言开放背书",
+  "why": "海牙峰会公布的宣言修订后开放背书。",
+  "evidence": [
+   "REFF85EDB47E3",
+   "REF2B7D6BE7C8"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVE7119264D6",
+  "target": "EV05CD7F0119",
+  "kind": "峰会延续",
+  "why": "第二届 REAIM 峰会。",
+  "evidence": [
+   "REFF85EDB47E3",
+   "REF7D65645081"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVF3CB6EE6BD",
+  "target": "EVA67EB5AC02",
+  "kind": "由申请制研究许可改为可下载许可",
+  "why": "LLaMA 权重按申请发放，Llama 2 公开下载并允许部分商用。",
+  "evidence": [
+   "REF618BFB967A",
+   "REF03E9F920F7",
+   "REFC4A636EC30"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV8D3B9E35D5",
+  "target": "EV157396AC3A",
+  "kind": "整改后恢复访问",
+  "why": "Garante 4 月 28 日公告逐项对照 3 月措施与 4 月 11 日要求。",
+  "evidence": [
+   "REFBC742859CC",
+   "REFEFB2537EF9"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVD25E2FDFBC",
+  "target": "EVE9E42DB41E",
+  "kind": "由虚构角色转为以真人访谈校准的个体代理",
+  "why": "同一第一作者团队，代理架构延续，校准对象改为 1,052 名真人。",
+  "evidence": [
+   "REFBD0923A99A",
+   "REF36D0A36F9D"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVBC4D9D83D9",
+  "target": "EV099C9D2933",
+  "kind": "征求意见后公布",
+  "why": "征求意见稿修改后公布。",
+  "evidence": [
+   "REF78E5F5D761",
+   "REF970809F15E"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV2D3D0BA819",
+  "target": "EVE87BFF105E",
+  "kind": "工作组改组",
+  "why": "前沿 AI 工作组改组为 AI 安全研究所。",
+  "evidence": [
+   "REFAA4357D077",
+   "REFA8359315AB"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV157396AC3A",
+  "target": "EVA7DB40C855",
+  "kind": "恢复后处罚",
+  "why": "恢复服务后 Garante 完成调查并罚款。",
+  "evidence": [
+   "REFEFB2537EF9",
+   "REFD0526D5977"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV2AD3A78D9C",
+  "target": "EV6CB6228EAE",
+  "kind": "罢工后协议",
+  "why": "罢工结束形成协议。",
+  "evidence": [
+   "REFC79F24BC95",
+   "REF5D4DF06FAC"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV2408BBBC53",
+  "target": "EVF39E2CE2D8",
+  "kind": "进程产出",
+  "why": "广岛进程产出指导原则与行为准则。",
+  "evidence": [
+   "REF14F269C1DF",
+   "REF10E094B074"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVFAF5EBE998",
+  "target": "EVA042DEDC9F",
+  "kind": "立法推进",
+  "why": "议会立场进入三方会谈，达成政治协议。",
+  "evidence": [
+   "REFD1BE144F7E",
+   "REF065E922A05"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV099C9D2933",
+  "target": "EV30FD64F454",
+  "kind": "公布后施行",
+  "why": "暂行办法 8 月 15 日施行。",
+  "evidence": [
+   "REF970809F15E",
+   "REFAB4709174D"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV9F0F3E5F56",
+  "target": "EV078002AB0D",
+  "kind": "罢工后协议",
+  "why": "罢工结束形成协议。",
+  "evidence": [
+   "REF0F16B93810",
+   "REF4330D3C2E2"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVE5E1C9F426",
+  "target": "EVE00AE6DE1F",
+  "kind": "放开后事故吊销",
+  "why": "Cruise 事故后被吊销许可。",
+  "evidence": [
+   "REF5E13EE7711",
+   "REFEFAD01475D"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV30FD64F454",
+  "target": "EV82905FE32E",
+  "kind": "按办法持续备案登记",
+  "why": "2026 年通报依据生成式服务管理办法。",
+  "evidence": [
+   "REFAB4709174D",
+   "REF5683B166C3"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV9420B47491",
+  "target": "EVCD49CB7F9B",
+  "kind": "适用后首次执行",
+  "why": "DSA 下首个正式程序针对 X。",
+  "evidence": [
+   "REF04975C5F52",
+   "REF3B6160281E"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV04D399F202",
+  "target": "EVA11EA28532",
+  "kind": "政策首次触发",
+  "why": "ASL-3 防护首次启用。",
+  "evidence": [
+   "REFFFC0EFC326",
+   "REF642ABC23D6"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV6F5CCCA95E",
+  "target": "EV9A8FEFDD41",
+  "kind": "公布后正式向企业提供",
+  "why": "9 月公告 11 月 1 日开售，二者应按“公布/可得”两个时点保留。",
+  "evidence": [
+   "REF9823B3770C",
+   "REF785E3E3075"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV6CB6228EAE",
+  "target": "EV70F82005A5",
+  "kind": "续约补充训练许可通知",
+  "why": "同一编剧集体谈判制度先约定生成式 AI 材料与署名规则，2026 年协议再增加特定有偿训练许可的书面通知条件。该通知义务由签约范围决定。",
+  "evidence": [
+   "REF5D4DF06FAC",
+   "REF3F61AA423D"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EVFBCA886D4F",
+  "target": "EV399F3FF43C",
+  "kind": "以评测环境产生训练数据",
+  "why": "SOTOPIA-π 在 SOTOPIA 环境中训练。",
+  "evidence": [
+   "REF19A02F9861",
+   "REFC1226D47CA"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV64FA9002A2",
+  "target": "EV9653700847",
+  "kind": "法律分阶段施行",
+  "why": "儿童保护义务施行。",
+  "evidence": [
+   "REF07BFD1F8E9",
+   "REFA44D5E89E3"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVAA94E72B2A",
+  "target": "EVA5DA9CC529",
+  "kind": "撤销特定行政令",
+  "why": "后续行政令的撤销清单逐项列出 EO 14110。其变化是撤销这份命令；不能据此一并断言所有既有部门行动已终止。",
+  "evidence": [
+   "REF5ADE7A6F79",
+   "REF6E7ADB3795"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EVF39E2CE2D8",
+  "target": "EVEAD6E4DA73",
+  "kind": "准则配套报告框架",
+  "why": "OECD 为行为准则设立报告框架。",
+  "evidence": [
+   "REF10E094B074",
+   "REFDFC6CB9280"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVE87BFF105E",
+  "target": "EVB602FC4198",
+  "kind": "更名转向",
+  "why": "安全研究所更名为安全保障研究所。",
+  "evidence": [
+   "REFA8359315AB",
+   "REFD84A1BCAE9"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV428D53A17D",
+  "target": "EV883B9AEB87",
+  "kind": "撤回解职并改组董事会",
+  "why": "同一公司两份公告前后衔接。",
+  "evidence": [
+   "REF4B7C218456",
+   "REF98F5ECC97D"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV1BCD2358C3",
+  "target": "EV5CBD6648EF",
+  "kind": "更正原论文的鉴定结果",
+  "why": "A-Lab 作者更正回到原实验样本，重新说明结构鉴定和新颖性：40 个原报告成功结果中 36 个得到支持，4 个仍不确定。",
+  "evidence": [
+   "REFBF84A25D25",
+   "REFCB9FE3B897"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EV264A2C7079",
+  "target": "EV0DD2CD1063",
+  "kind": "同型设备进入联合实验室",
+  "why": "同一设备型号。",
+  "evidence": [
+   "REF2E31272C80",
+   "REF6997AD62DE"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVA042DEDC9F",
+  "target": "EV404B6DD789",
+  "kind": "立法推进",
+  "why": "政治协议文本由议会全会表决。",
+  "evidence": [
+   "REF065E922A05",
+   "REFE05F08770D"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV97B7C3756C",
+  "target": "EVAB2FA7FF22",
+  "kind": "司法复核调整罚款",
+  "why": "同一案件，已共用来源。",
+  "evidence": [
+   "REF692F2385AB",
+   "REF692F2385AB"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV768F88B440",
+  "target": "EVE9241C0FE4",
+  "kind": "政策松动后签约",
+  "why": "删除军事禁令后获得国防部合同。",
+  "evidence": [
+   "REFE7067D64B4",
+   "REF3685F8F3DA"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVD807BE494A",
+  "target": "EVB7A6A2C5A1",
+  "kind": "事故后裁定",
+  "why": "FCC 在事件后裁定 AI 语音自动电话适用 TCPA。",
+  "evidence": [
+   "REF189CA05AD6",
+   "REF9E7E714C4B"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVB7A6A2C5A1",
+  "target": "EV6EDDE3A2DE",
+  "kind": "裁定后处罚",
+  "why": "FCC 对策划者处以罚款。",
+  "evidence": [
+   "REF9E7E714C4B",
+   "REF952A15EA35"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV771493A505",
+  "target": "EV0286CB834C",
+  "kind": "机构首次产出",
+  "why": "AI 办公室主持起草通用模型行为准则。",
+  "evidence": [
+   "REFD8826FB86C",
+   "REF9016ACD633"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVA0740D2D73",
+  "target": "EVC8175BF7B9",
+  "kind": "由研究模型到可交互实时世界",
+  "why": "同一模型系列。",
+  "evidence": [
+   "REF568C85BB0A",
+   "REFE903FB58F0"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV404B6DD789",
+  "target": "EV350F81B0AD",
+  "kind": "立法推进",
+  "why": "议会通过后理事会通过，立法程序完成。",
+  "evidence": [
+   "REFE05F08770D",
+   "REF065E922A05"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV08B1C92ADC",
+  "target": "EVF7156F5C3A",
+  "kind": "框架被要求修订",
+  "why": "行政令要求 90 天内修订或替换 2024 年核酸合成筛查框架。",
+  "evidence": [
+   "REF5251A60A69"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV48BA3AF8FF",
+  "target": "EVD80B743EC6",
+  "kind": "开放此前仅经服务器提供的模型",
+  "why": "5 月只开放 AlphaFold Server，11 月开放代码与学术用途权重。",
+  "evidence": [
+   "REF3373169E92",
+   "REFC4463D1BD2"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV40C582D86D",
+  "target": "EVEF5BF7FBF2",
+  "kind": "通过后开放签署",
+  "why": "框架公约开放签署。",
+  "evidence": [
+   "REF82044CE0CC",
+   "REFB4660C86F2"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVCAA5499DB5",
+  "target": "EV0F7FF44D10",
+  "kind": "施行日推迟",
+  "why": "原定 2026-02-01 施行推迟到 2026-06-30。",
+  "evidence": [
+   "REF4E921A13A6",
+   "REF0022083869"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV350F81B0AD",
+  "target": "EV74E9A6106D",
+  "kind": "通过后刊登",
+  "why": "理事会通过后签署并刊登官方公报。",
+  "evidence": [
+   "REF065E922A05",
+   "REF70C123BDAA"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVD571F3981E",
+  "target": "EV4B9C309A9A",
+  "kind": "承诺后建网",
+  "why": "首尔峰会宣布的安全研究所网络首次会议。",
+  "evidence": [
+   "REFACF9E5BE3C",
+   "REFEA19161E96"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV3253598E4C",
+  "target": "EVF59E956313",
+  "kind": "加入证明器反馈与搜索",
+  "why": "同一模型系列。",
+  "evidence": [
+   "REF7F0AE51DF4",
+   "REFEEC1EED705"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV5352F57328",
+  "target": "EV3ECE6D189D",
+  "kind": "暂停后恢复",
+  "why": "Meta 恢复训练。",
+  "evidence": [
+   "REFBF835F23F5",
+   "REF7EC7FE64C1"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV74E9A6106D",
+  "target": "EV60900DF74E",
+  "kind": "公报刊登后法规生效",
+  "why": "欧盟官方公报公布同一部《人工智能法》，依生效条款在刊登后的第二十日生效。各类义务另有分期适用安排。",
+  "evidence": [
+   "REF70C123BDAA"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EV92E468BD03",
+  "target": "EV648D3716AD",
+  "kind": "承诺未兑现",
+  "why": "2026 年国王演讲仍无 AI 法案。",
+  "evidence": [
+   "REF8C3258C25B",
+   "REF1AF482794F"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVA8BDA64196",
+  "target": "EV4B9C309A9A",
+  "kind": "模型成为联合测试对象",
+  "why": "网络首次多国联合测试针对 Llama 3.1。",
+  "evidence": [
+   "REF2B8B931FCF",
+   "REFEA19161E96"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV60900DF74E",
+  "target": "EVE1B8D25D8B",
+  "kind": "禁止性条款首批适用",
+  "why": "条例第 113 条规定的首个适用日。",
+  "evidence": [
+   "REF70C123BDAA",
+   "REF69DFC20972",
+   "REFC3D2E2FB13"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV60900DF74E",
+  "target": "EVD0E6BC2308",
+  "kind": "通用模型章节分期适用",
+  "why": "同一法规把通用人工智能模型的相关规定列入后续适用批次。具体提供者是否有义务，还取决于模型及适用过渡规则。",
+  "evidence": [
+   "REF70C123BDAA"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EV60900DF74E",
+  "target": "EV745FAF95BE",
+  "kind": "修法调整高风险系统日程",
+  "why": "修正条例变更原法的分期安排，分别处理附件 III 所列用途和附件 I 产品关联情形。后列生效日期是规则内容，不计为当期完成部署。",
+  "evidence": [
+   "REF70C123BDAA",
+   "REF69DFC20972"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EV60900DF74E",
+  "target": "EV2A920543A0",
+  "kind": "部分透明度义务分期适用",
+  "why": "原法的分期规则及委员会执行说明共同定位第 50 条所涉透明度要求。应按提供者、部署者及内容类型判断具体责任。",
+  "evidence": [
+   "REF70C123BDAA"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EV176E09AE61",
+  "target": "EV91F877C490",
+  "kind": "系统第二版",
+  "why": "同一团队同一系统。",
+  "evidence": [
+   "REF2089F4C7D7",
+   "REFACEC9E867F",
+   "REFD418B2D6C4"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV051296CA88",
+  "target": "EVE79464666F",
+  "kind": "沙盒遴选首批用例",
+  "why": "第一批遴选公告明确属于香港金管局与数码港发起的银行业生成式 AI 沙盒，列出 15 个入选测试用例及参与方。",
+  "evidence": [
+   "REF84D568B491",
+   "REFF84169D459"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EV051296CA88",
+  "target": "EV17F28F3B9B",
+  "kind": "沙盒扩展为跨行业沙盒++",
+  "why": "金管局把银行业生成式 AI 沙盒扩展为跨行业的 Sandbox++。",
+  "evidence": [
+   "REF84D568B491",
+   "REF73DA55B066"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVF59E956313",
+  "target": "EVC3BDA9719C",
+  "kind": "加入子目标分解",
+  "why": "同一模型系列。",
+  "evidence": [
+   "REFEEC1EED705",
+   "REF740336A17F"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV3B5A5945B0",
+  "target": "EV35D25B1A4B",
+  "kind": "版本迭代",
+  "why": "框架 1.0 → 2.0。",
+  "evidence": [
+   "REF0E92BFEBE6",
+   "REFEB52B2D093"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV9E0FA8D696",
+  "target": "EVD77FCF0654",
+  "kind": "契约落实为决议",
+  "why": "全球数字契约承诺落实为联大决议。",
+  "evidence": [
+   "REF4965A5CFB7",
+   "REFDBE9A60EE1"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVE459547381",
+  "target": "EV154B354653",
+  "kind": "否决后以透明义务为主的新法签署",
+  "why": "州长办公室公告称 SB 53 回应其 2024 年委托的专家报告。",
+  "evidence": [
+   "REFCB25341059",
+   "REF70B7834EF9"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV0E21A1CCA3",
+  "target": "EV8B9D6821D5",
+  "kind": "诉讼后监管调查",
+  "why": "FTC 就陪伴聊天机器人发出调查令。",
+  "evidence": [
+   "REFB60CCEF830",
+   "REF23912C4F45"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV0E21A1CCA3",
+  "target": "EVFBE6946EEE",
+  "kind": "诉讼推动立法",
+  "why": "加州陪伴聊天机器人法。",
+  "evidence": [
+   "REFB60CCEF830",
+   "REF9B17F4F952"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV0E21A1CCA3",
+  "target": "EVF8AFA3591A",
+  "kind": "诉讼后企业整改",
+  "why": "Character.AI 限制未成年人开放式聊天。",
+  "evidence": [
+   "REFB60CCEF830",
+   "REFDC140DAA7F"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV1010518EF8",
+  "target": "EVF8FC2579E3",
+  "kind": "开放代码与权重",
+  "why": "2024-10 预印本，2025-02-04 openpi 开源。",
+  "evidence": [
+   "REF4AF292AD3C",
+   "REF589D9D942D"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVAA2B41C917",
+  "target": "EV832D60FC64",
+  "kind": "协议移交基金会托管",
+  "why": "Linux 基金会在 AAIF 成立公告中逐名列出 Anthropic 捐赠的 MCP。此处跟踪公开协议的托管主体变化。",
+  "evidence": [
+   "REFAF51D5560E",
+   "REFBE17967ED2"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EV31F63D12D0",
+  "target": "EVA4910CE168",
+  "kind": "通过后生效",
+  "why": "16 岁以下禁令生效。",
+  "evidence": [
+   "REF88FF7A730B",
+   "REFC3F3698FDA"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVA760514485",
+  "target": "EVA5A4638A67",
+  "kind": "通过后公布",
+  "why": "国会通过后公布。",
+  "evidence": [
+   "REFD9AE5EFD87",
+   "REF6DC5ECFE11"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVBE7E61D8A0",
+  "target": "EV14F1E5E9ED",
+  "kind": "对方反制",
+  "why": "美国新管制次日中国禁止对美出口镓锗锑。",
+  "evidence": [
+   "REF40936173AD",
+   "REF08D4685B86"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV2740326395",
+  "target": "EV76091E19A6",
+  "kind": "复核并撤销既有命令",
+  "why": "FTC 重新打开 Rytr 案件，明确撤销以前对其评论生成服务的最终命令。效力变化限于该案，不能外推为其他服务的一般豁免。",
+  "evidence": [
+   "REF2F768E3C14",
+   "REF81B883EDE1"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EVE79464666F",
+  "target": "EVAE7B4BAB5F",
+  "kind": "首期试验汇成实践报告",
+  "why": "金管局通函明确首期测试完成并发布实践经验，涵盖数据准备、微调及输出评估。从入选到形成报告可追踪，但不能据此断言全部项目商业上线。",
+  "evidence": [
+   "REFF84169D459",
+   "REF3CE6C68EED"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EV03E27BCCFF",
+  "target": "EV6D2760FEAA",
+  "kind": "在 V3 基座上做推理后训练",
+  "why": "R1 报告说明以 DeepSeek-V3-Base 为起点。",
+  "evidence": [
+   "REF9E914D1A2B",
+   "REF08683669B1",
+   "REFF677E4F5B2"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV282F57CC42",
+  "target": "EV89301B2A17",
+  "kind": "合规日前撤销",
+  "why": "撤销公告明确指向 1 月发布、5 月 15 日合规的扩散规则。",
+  "evidence": [
+   "REFE94E66F467",
+   "REFE94E66F467"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV6D2760FEAA",
+  "target": "EVE95C182090",
+  "kind": "发布模型后披露训练比较",
+  "why": "DeepSeek 首先发布 R1 和蒸馏模型，两天后预印本进一步披露 R1-Zero 与 R1 的不同训练流程和评测。论文记录披露动作，权重发布单独保留。",
+  "evidence": [
+   "REF08683669B1",
+   "REFF677E4F5B2"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EV41A9655D08",
+  "target": "EVC03398577C",
+  "kind": "投资后政策配套",
+  "why": "行动计划加速数据中心许可。",
+  "evidence": [
+   "REF0943827231",
+   "REF26D764717F"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVA5A4638A67",
+  "target": "EV06B240405F",
+  "kind": "公布后制定施行令",
+  "why": "内阁通过施行令。",
+  "evidence": [
+   "REF6DC5ECFE11",
+   "REFD9AE5EFD87"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVD728FA42E9",
+  "target": "EVF6E98861EF",
+  "kind": "应用走红后被封",
+  "why": "意大利限制 DeepSeek 处理数据。",
+  "evidence": [
+   "REF0D5F6679B9",
+   "REF7382700AAE"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVD728FA42E9",
+  "target": "EV6C858DCF13",
+  "kind": "应用走红后被暂停下载",
+  "why": "韩国暂停新下载。",
+  "evidence": [
+   "REF0D5F6679B9",
+   "REF9C1C82C74C"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVB535417E80",
+  "target": "EV7EB43ADE03",
+  "kind": "年度报告",
+  "why": "第一版 → 第二版。",
+  "evidence": [
+   "REF6CC82DDDB8",
+   "REFC266D7D2AB"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV658303BD95",
+  "target": "EVE9241C0FE4",
+  "kind": "原则修改后签约",
+  "why": "Google 删除武器承诺后获得国防部合同。",
+  "evidence": [
+   "REFCC45E285D7",
+   "REF3685F8F3DA"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV1C26186812",
+  "target": "EVDA2376D8DE",
+  "kind": "原型更新",
+  "why": "同一团队同一系统。",
+  "evidence": [
+   "REF93C809B9B4",
+   "REF849D97E0DD"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVE75A18BBC1",
+  "target": "EVD8225E6749",
+  "kind": "受控实验重估优势",
+  "why": "后者以前者扩展的 Muon 为对象重新调参比较。",
+  "evidence": [
+   "REFB32EB8957D",
+   "REF2A1094E5DC",
+   "REFACA7D580E4"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVB1D0E02357",
+  "target": "EV09D0D7062F",
+  "kind": "业务模型升级至第二版",
+  "why": "AIFS Single v1 业务化后，2026-05-12 单次与集合预报升级到 v2。",
+  "evidence": [
+   "REF7349E5FFAE",
+   "REFCFF7555305",
+   "REF1038DC8FD4"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV014FAB75EB",
+  "target": "EV91F877C490",
+  "kind": "预印本详述评审实验所用系统",
+  "why": "3 月公布评审实验，4 月发布 v2 报告。",
+  "evidence": [
+   "REF22E76B9252",
+   "REFD418B2D6C4"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVB4E1222674",
+  "target": "EV893CD72B5A",
+  "kind": "改为本机运行版本",
+  "why": "同一模型系列。",
+  "evidence": [
+   "REFF679AE6D73",
+   "REF547C6E4EA4"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVE00044BCC4",
+  "target": "EVAE22223DE7",
+  "kind": "公布后施行",
+  "why": "标识办法 9 月 1 日施行。",
+  "evidence": [
+   "REF99336661A3",
+   "REF77067D1667"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV7A4C3736D0",
+  "target": "EV21F52B698A",
+  "kind": "修订测量任务与设施",
+  "why": "METR 说明 1.1 版对原测量的修改。",
+  "evidence": [
+   "REF2C9343D582",
+   "REF26F2758096"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV896F36C1ED",
+  "target": "EV64496F4A53",
+  "kind": "协议移交中立基金会托管",
+  "why": "4 月发布协议，6 月 23 日移交 Linux 基金会。",
+  "evidence": [
+   "REFCD21D69E03",
+   "REF4DADC788F2",
+   "REF2EA3A00641"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV7D2CD949CD",
+  "target": "EV733BA328C7",
+  "kind": "许可要求后恢复",
+  "why": "H20 许可要求后以收入分成恢复。",
+  "evidence": [
+   "REF47421127BA",
+   "REF3BF95E03B5"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV356F21C34C",
+  "target": "EVA5537ECAAE",
+  "kind": "第二批征集后公布入选",
+  "why": "第二批公告承接第二期征集，公布从逾 60 个提案中选出的 27 个用例，并列明银行和技术伙伴。入选的动作是参与测试。",
+  "evidence": [
+   "REF766C5D17FF",
+   "REF5E1CC7075D"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EVE32880CA84",
+  "target": "EVD0BF205C0B",
+  "kind": "算法搜索系统用于理论上界",
+  "why": "同一系统从基础设施试用转到数学结果。",
+  "evidence": [
+   "REF2B86EA9DB4",
+   "REF6610391B01"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV648339F1AC",
+  "target": "EV1D70D9B590",
+  "kind": "以租价指数为期货基础",
+  "why": "CME 公告点名 Silicon Data 的 GPU 租赁基准。",
+  "evidence": [
+   "REFCAEB2ECF4C",
+   "REFAAAB89A3E9"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV540A5089E8",
+  "target": "EV7DED2C5D29",
+  "kind": "法律设立机构",
+  "why": "依法设立的 AI 战略本部首次会议。",
+  "evidence": [
+   "REFBC569504C5",
+   "REF0989E96838"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV48C1D269B7",
+  "target": "EVE14A2E0185",
+  "kind": "裁决后和解",
+  "why": "部分裁决后达成和解。",
+  "evidence": [
+   "REF0925D0E989",
+   "REF1D71E8974E"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV8A51D3E567",
+  "target": "EVDFDA956B7A",
+  "kind": "立法失败后转行政手段",
+  "why": "国会删除州法暂停条款后，白宫改以行政令推动优先适用。",
+  "evidence": [
+   "REF7E35EC5640"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV0286CB834C",
+  "target": "EV1D014A22C1",
+  "kind": "企业拒签",
+  "why": "Meta 拒签行为准则。",
+  "evidence": [
+   "REF9016ACD633",
+   "REF160CCF2F59"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVFF6B5C9915",
+  "target": "EVF5713184C4",
+  "kind": "披露原试验的样本选择问题",
+  "why": "同一机构第二轮研究回看第一轮的入组偏差。",
+  "evidence": [
+   "REF2A1A5E2690",
+   "REF72CBD801ED"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVE9241C0FE4",
+  "target": "EVA40C029841",
+  "kind": "合作破裂",
+  "why": "国防部合同框架下的使用限制谈判破裂，转为供应链风险认定。",
+  "evidence": [
+   "REF3685F8F3DA",
+   "REF12AFA3C4FF"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV9653700847",
+  "target": "EV96C2420FBC",
+  "kind": "施行后执法",
+  "why": "Ofcom 依法调查 X。",
+  "evidence": [
+   "REFA44D5E89E3",
+   "REF16E0196126"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVF0C74C8A4F",
+  "target": "EVE6400FE7A8",
+  "kind": "倡议落实为组织",
+  "why": "2025 年倡议的合作组织签约成立。",
+  "evidence": [
+   "REF3852343439",
+   "REF5A9AD0C235"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVD0E6BC2308",
+  "target": "EV96C40EC0D5",
+  "kind": "义务后获执法权",
+  "why": "义务适用一年后，AI 办公室的执法权开始适用。",
+  "evidence": [
+   "REF70C123BDAA",
+   "REF807698A78E"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVC8175BF7B9",
+  "target": "EVA59BA92264",
+  "kind": "加入声音与对话",
+  "why": "同一模型系列。",
+  "evidence": [
+   "REFE903FB58F0",
+   "REF21EC57E4E0"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV733BA328C7",
+  "target": "EV99161EC46E",
+  "kind": "对方反制",
+  "why": "中国要求企业停止采购面向中国的 NVIDIA 芯片。",
+  "evidence": [
+   "REF3BF95E03B5",
+   "REF8771469074"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV733BA328C7",
+  "target": "EV0EE219953D",
+  "kind": "放开范围扩大",
+  "why": "从 H20 扩大到 H200。",
+  "evidence": [
+   "REF3BF95E03B5",
+   "REF1FC4BF6C0A"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVC40B6361D2",
+  "target": "EV982A5E8399",
+  "kind": "诉讼后企业整改",
+  "why": "OpenAI 推出家长控制。",
+  "evidence": [
+   "REF323FF7E124",
+   "REF3172CC3840"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVD77FCF0654",
+  "target": "EV94F2A74D2E",
+  "kind": "决议后任命",
+  "why": "联大任命科学小组成员。",
+  "evidence": [
+   "REFDBE9A60EE1",
+   "REF0C7755877F"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVC40B6361D2",
+  "target": "EVAE6900D3A3",
+  "kind": "诉讼推动立法",
+  "why": "加州 2026 年儿童安全包中的聊天机器人法案受 Raine 案推动。",
+  "evidence": [
+   "REF323FF7E124",
+   "REF5790020B30"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV0F7FF44D10",
+  "target": "EVA0FC47D235",
+  "kind": "施行前被诉",
+  "why": "原法施行前 xAI 提起诉讼。",
+  "evidence": [
+   "REF0022083869",
+   "REF715AD65DA7"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVAE22223DE7",
+  "target": "EV18A7073E13",
+  "kind": "按标识制度检查应用",
+  "why": "网信部门通报以已施行的生成合成内容标识制度为依据，分别指出导出内容显式标识、文件元数据和传播端核验存在的缺陷。",
+  "evidence": [
+   "REF77067D1667",
+   "REF9F33C434D8"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EV280558EA9E",
+  "target": "EV5DB8505A07",
+  "kind": "稳定后继续扩展设备分配",
+  "why": "同一特性的版本说明。",
+  "evidence": [
+   "REF1871DE9B55",
+   "REF49857F1D3D"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV7DED2C5D29",
+  "target": "EVFDDF96BF57",
+  "kind": "机构制定计划",
+  "why": "战略本部制定首份基本计划。",
+  "evidence": [
+   "REF0989E96838",
+   "REF8FBC812740"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV35D25B1A4B",
+  "target": "EVD0A1BFEF57",
+  "kind": "版本迭代",
+  "why": "框架 2.0 → 3.0。",
+  "evidence": [
+   "REFEB52B2D093",
+   "REFC3C3D871AA"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV154B354653",
+  "target": "EV4BA252206A",
+  "kind": "签署后施行",
+  "why": "SB 53 于 2026-01-01 施行。",
+  "evidence": [
+   "REF70B7834EF9",
+   "REF8067DA2828"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVA44AF4B482",
+  "target": "EV50401E13A7",
+  "kind": "审计工具第二版",
+  "why": "同一工具版本迭代。",
+  "evidence": [
+   "REF9F05D726F2",
+   "REF8F933A7182"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV6348134E9C",
+  "target": "EV533A9F8675",
+  "kind": "管制暂停",
+  "why": "中美釜山会晤后宣布暂停一年。",
+  "evidence": [
+   "REF9E62ADE8CC",
+   "REFA3F4F1A29F"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVFBE6946EEE",
+  "target": "EVAE6900D3A3",
+  "kind": "同领域加强",
+  "why": "加州在首部陪伴聊天机器人法基础上再加强。",
+  "evidence": [
+   "REF9B17F4F952",
+   "REF5790020B30"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV46F10A6419",
+  "target": "EVF3D45AD194",
+  "kind": "通过后施行",
+  "why": "修订后的网络安全法施行。",
+  "evidence": [
+   "REF5443F575A8"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVA74302974D",
+  "target": "EVF8BC66B60E",
+  "kind": "立法推进",
+  "why": "委员会提案后理事会确立立场。",
+  "evidence": [
+   "REF70A34C6B01",
+   "REFF3DFFE9972"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVCD756C07B5",
+  "target": "EV00E8600C78",
+  "kind": "同一计划",
+  "why": "AI 安全研究所先行宣布，一周后《国家 AI 计划》发布并放弃强制护栏立法。",
+  "evidence": [
+   "REFA3886F39BE"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV0EE219953D",
+  "target": "EV7564DC5DFF",
+  "kind": "宣布后正式修订",
+  "why": "BIS 正式修订出口政策。",
+  "evidence": [
+   "REF1FC4BF6C0A",
+   "REFC4DB0FC5FA"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV7B2907AEA9",
+  "target": "EVFFF8253B7E",
+  "kind": "通过后施行",
+  "why": "越南 AI 法于 2026 年 3 月 1 日施行。",
+  "evidence": [
+   "REF9E259640CF",
+   "REFAC50C6C5BC"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVDFDA956B7A",
+  "target": "EV5ECD7B8297",
+  "kind": "行政令要求设立",
+  "why": "EO 14365 要求 30 日内设立诉讼工作组。",
+  "evidence": [
+   "REF7E35EC5640",
+   "REFA5DA0E0C0D"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVDFDA956B7A",
+  "target": "EV0E1A9C80C7",
+  "kind": "行政令要求评估",
+  "why": "EO 14365 要求 90 日内评估州法。",
+  "evidence": [
+   "REF7E35EC5640",
+   "REF82BB5AFE85"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVDFDA956B7A",
+  "target": "EV9897BCC51F",
+  "kind": "行政令后提交立法框架",
+  "why": "行政令之后白宫向国会提出优先于州法的框架。",
+  "evidence": [
+   "REF7E35EC5640",
+   "REF62E4545B36"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV1A8CD070C7",
+  "target": "EV6407A1223D",
+  "kind": "签署后章节修正",
+  "why": "州长签署后与议会商定修订版。",
+  "evidence": [
+   "REFB92F5BA985",
+   "REFEE5D6A2D86"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVFDDF96BF57",
+  "target": "EV95F0C9F9F9",
+  "kind": "年度修订",
+  "why": "首份计划后年度更新。",
+  "evidence": [
+   "REF8FBC812740",
+   "REF7079FB7347"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV4BA252206A",
+  "target": "EV090AF97898",
+  "kind": "州法相互参照",
+  "why": "伊利诺伊法案沿用加州、纽约框架并增加第三方审计。",
+  "evidence": [
+   "REF8067DA2828",
+   "REFAECF832720"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV8BC9155469",
+  "target": "EV89904A6F7D",
+  "kind": "公布的平台开始出货",
+  "why": "CES 公布 Rubin 平台，财报披露 Vera Rubin NVL72 已出货、合作云平台机架运行。",
+  "evidence": [
+   "REF9BFB930E29",
+   "REF869A04DC24"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV5C9C234306",
+  "target": "EVFD636E801C",
+  "kind": "事故后扩大调查",
+  "why": "巴黎检方扩大调查范围。",
+  "evidence": [
+   "REF4CC7EE0A08",
+   "REFFDC829A6E7"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV5C9C234306",
+  "target": "EVFB95062AFD",
+  "kind": "事故后封锁",
+  "why": "印尼因 Grok 深度伪造临时封锁。",
+  "evidence": [
+   "REF4CC7EE0A08",
+   "REF16DCB73AD2"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV5C9C234306",
+  "target": "EV96C2420FBC",
+  "kind": "事故后调查",
+  "why": "Ofcom 启动正式调查。",
+  "evidence": [
+   "REF4CC7EE0A08",
+   "REF16E0196126"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV5ECD7B8297",
+  "target": "EV7A028D514C",
+  "kind": "工作组首次行动",
+  "why": "诉讼工作组首个公开行动是介入科罗拉多案。",
+  "evidence": [
+   "REFA5DA0E0C0D",
+   "REFF99E779C71"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVFB95062AFD",
+  "target": "EVFCCAADE5C9",
+  "kind": "邻国跟进",
+  "why": "马来西亚次日跟进。",
+  "evidence": [
+   "REF16DCB73AD2",
+   "REF8F8A38DB76"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV06B240405F",
+  "target": "EVAC2DC8FA9C",
+  "kind": "施行令与法律同日施行",
+  "why": "施行令次日与法律同时施行。",
+  "evidence": [
+   "REFD9AE5EFD87",
+   "REF09FAC83E96"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV94F2A74D2E",
+  "target": "EV0D36CB6E0D",
+  "kind": "任命后首次会议",
+  "why": "选举联席主席。",
+  "evidence": [
+   "REF0C7755877F"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV7EB43ADE03",
+  "target": "EVA7AF094F29",
+  "kind": "报告供峰会使用",
+  "why": "2026 报告供新德里峰会讨论。",
+  "evidence": [
+   "REFC266D7D2AB",
+   "REF581F2D7730"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV4FBD0FB597",
+  "target": "EV79EE6FF732",
+  "kind": "第二批问题与评审",
+  "why": "同一活动的第二批。",
+  "evidence": [
+   "REFB7C6997BB1",
+   "REF348EC1A808"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVA40C029841",
+  "target": "EVBB39D64E70",
+  "kind": "宣布后正式认定",
+  "why": "一周后国防部书面通知 Anthropic 与国会，认定即时生效。",
+  "evidence": [
+   "REF12AFA3C4FF",
+   "REFDC8888737C"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV0D36CB6E0D",
+  "target": "EVF7C018B9F5",
+  "kind": "会议后发布报告",
+  "why": "初步报告发布。",
+  "evidence": [
+   "REF0C7755877F"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVC3E0B2365A",
+  "target": "EV9F8C47C0C4",
+  "kind": "立法计划细化",
+  "why": "人大工作报告后国务院计划首提综合性立法。",
+  "evidence": [
+   "REF63401D756D",
+   "REF9F3945C9D7"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVF8BC66B60E",
+  "target": "EVC51CCB7B8B",
+  "kind": "立法推进",
+  "why": "三方会谈达成临时协议。",
+  "evidence": [
+   "REFF3DFFE9972",
+   "REF5C50243000"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV706DF518D1",
+  "target": "EV2BA0C793A0",
+  "kind": "有限开放后发布",
+  "why": "Mythos 从仅限伙伴到 Mythos 5 面向客户发布。",
+  "evidence": [
+   "REFBA861FF292",
+   "REF693CBB2493"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVA0FC47D235",
+  "target": "EV7A028D514C",
+  "kind": "联邦介入",
+  "why": "司法部介入 xAI 诉讼。",
+  "evidence": [
+   "REF715AD65DA7",
+   "REFF99E779C71"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV7A028D514C",
+  "target": "EV06F1B401FF",
+  "kind": "介入后暂停执行",
+  "why": "司法部介入三天后法官暂停执行。",
+  "evidence": [
+   "REFF99E779C71",
+   "REFFD64A741B7"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV06F1B401FF",
+  "target": "EV9E9EF1CC64",
+  "kind": "废止并替代",
+  "why": "执行暂停期间州议会通过替代法。",
+  "evidence": [
+   "REFFD64A741B7",
+   "REF2CBF49FF4F"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVC51CCB7B8B",
+  "target": "EVA1EEA979C5",
+  "kind": "立法推进",
+  "why": "议会表决通过临时协议。",
+  "evidence": [
+   "REF5C50243000",
+   "REF0B6D59B257"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV9F8C47C0C4",
+  "target": "EV5CBF0675ED",
+  "kind": "计划后表态加快",
+  "why": "发改委表示将加快起草。",
+  "evidence": [
+   "REF9F3945C9D7",
+   "REF5A9CA75889"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV1D70D9B590",
+  "target": "EV86013E3C15",
+  "kind": "将开发意向具体化为拟议合约",
+  "why": "CME 与 Silicon Data 先公布合作开发，后明确 H100 与 B200 两份算力期货的租赁价格基准和拟挂牌安排，均受监管审查约束。",
+  "evidence": [
+   "REFAAAB89A3E9",
+   "REF48626D0A60"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EVD17E71A38C",
+  "target": "EV254D9B21CF",
+  "kind": "自愿审查后转为强制管控",
+  "why": "自愿审查行政令发布十天后，商务部对两款模型下达出口管制指令。",
+  "evidence": [
+   "REF09FE162C88",
+   "REF76F3FCBE57"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVD17E71A38C",
+  "target": "EVAC3C33D006",
+  "kind": "执行受质询",
+  "why": "参议员追问 EO 14409 的执行安排。",
+  "evidence": [
+   "REF09FE162C88",
+   "REFDF9BE8B0B2"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV2BA0C793A0",
+  "target": "EV254D9B21CF",
+  "kind": "发布后被管制",
+  "why": "发布三天后商务部以出口管制要求停止外国人访问。",
+  "evidence": [
+   "REF693CBB2493",
+   "REF76F3FCBE57"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV254D9B21CF",
+  "target": "EVAA98243E24",
+  "kind": "管制后部分恢复",
+  "why": "以批准实体名单部分恢复。",
+  "evidence": [
+   "REF76F3FCBE57",
+   "REFC817A5F79B"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVA1EEA979C5",
+  "target": "EV6439B07B58",
+  "kind": "立法推进",
+  "why": "理事会正式通过。",
+  "evidence": [
+   "REF0B6D59B257",
+   "REFF3DFFE9972"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVAA98243E24",
+  "target": "EVA9747DD3F2",
+  "kind": "部分恢复后撤销",
+  "why": "商务部撤回出口管制。",
+  "evidence": [
+   "REFC817A5F79B",
+   "REFA6B0207853"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV6439B07B58",
+  "target": "EV745FAF95BE",
+  "kind": "通过后生效",
+  "why": "刊登公报后生效，高风险适用日期改变。",
+  "evidence": [
+   "REFF3DFFE9972",
+   "REF69DFC20972"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVF7C018B9F5",
+  "target": "EVAB5FB75EF9",
+  "kind": "报告供对话使用",
+  "why": "初步报告供首届全球对话使用。",
+  "evidence": [
+   "REF0C7755877F",
+   "REFF28920CFA6"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVC3369930A6",
+  "target": "EVE33F70B304",
+  "kind": "同期同类事故",
+  "why": "两家公司相继披露评测逃逸。",
+  "evidence": [
+   "REF08BDBDB002",
+   "REFF5CB72E30E"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVC3369930A6",
+  "target": "EVB9BDBB96B6",
+  "kind": "以测试事故为核心事实起诉",
+  "why": "起诉新闻稿直接援引 7 月 Hugging Face 事件。",
+  "evidence": [
+   "REF08BDBDB002",
+   "REF58F2798C97"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVE33F70B304",
+  "target": "EV9C25A7085C",
+  "kind": "同类事故互证",
+  "why": "Anthropic 披露评测逃逸后，英国 AISI 发布网络测试越界事故报告。",
+  "evidence": [
+   "REFF5CB72E30E",
+   "REFD8465A6ED3"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVE33F70B304",
+  "target": "EV3BF0C7F98F",
+  "kind": "同一评测伙伴",
+  "why": "Meta 披露其模型在同一第三方（Irregular）配置错误的评测中越界。",
+  "evidence": [
+   "REFF5CB72E30E",
+   "REFB0045A274A"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVE33F70B304",
+  "target": "EV7D4AC9620F",
+  "kind": "事故后国会关注",
+  "why": "国会要求作证。",
+  "evidence": [
+   "REFF5CB72E30E",
+   "REFD07BED0C15"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVE33F70B304",
+  "target": "EV7D4AC9620F",
+  "kind": "事故触发监督",
+  "why": "评测逃逸披露后众议员要求 CEO 听证。",
+  "evidence": [
+   "REFF5CB72E30E",
+   "REFD07BED0C15"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EVE33F70B304",
+  "target": "EV099BAC5D63",
+  "kind": "事故后整改",
+  "why": "Anthropic 在披露一个月后公布沙箱加固与外部审计措施。",
+  "evidence": [
+   "REFF5CB72E30E",
+   "REFF69A0BDC6C"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV9C25A7085C",
+  "target": "EVAC3C33D006",
+  "kind": "事故触发监督",
+  "why": "多起越界事件后参议员致信内阁追问前沿模型监管。",
+  "evidence": [
+   "REFD8465A6ED3",
+   "REFDF9BE8B0B2"
+  ],
+  "level": "两端原文对照"
+ },
+ {
+  "source": "EV86013E3C15",
+  "target": "EVC246C62759",
+  "kind": "延期拟挂牌安排",
+  "why": "9 月 Globex 通告将此前拟于 10 月挂牌的算力期货标为延后。它改变的是上市安排，公告本身没有提供首笔成交记录。",
+  "evidence": [
+   "REF48626D0A60",
+   "REFB7F7ADACA0"
+  ],
+  "level": "原文交叉核对"
+ },
+ {
+  "source": "EVC246C62759",
+  "target": "EV14D3147CB2",
+  "kind": "再延监管审查期限",
+  "why": "11 月 4 日的 NYMEX 函回顾 8 月送审和 9 月延期，应 CFTC 要求有条件同意两项算力期货再延审 60 天。此边终点为书面延审。",
+  "evidence": [
+   "REFB7F7ADACA0",
+   "REF48E45C93F4"
+  ],
+  "level": "原文交叉核对"
+ }
+]
