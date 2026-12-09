@@ -4,7 +4,7 @@
 
 **未来只发生一次。在这里，它可以发生一千次。**
 
-*A backtestable multi-agent simulation of the AI era:<br>technology, economy and governance, from the real 2018 to 2055.*
+*Where does the AI race end? Let's run it a million times.*
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC%20BY--NC%204.0-3b82f6)](LICENSE)
 [![事件](https://img.shields.io/badge/%E5%B9%B4%E8%A1%A8%E4%BA%8B%E4%BB%B6-1182-8b5cf6)](data/timeline/)
