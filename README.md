@@ -2,7 +2,7 @@
 
 # 赛博2048 · Cyberpunk 2048
 
-**未来只发生一次。在这里，它可以发生一千次。**
+**未来只发生一次。在这里，它可以发生千万次。**
 
 *Where does the AI race end? Let's run it a million times.*
 
