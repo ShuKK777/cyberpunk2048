@@ -11,6 +11,7 @@ README 里的两张图在这里，各有浅色和深色两版。
 | `curve_data.csv` | 三条曲线逐年的数值 |
 | `model_parameters.json` | 曲线用的参数和公式 |
 | `source/build_figures.py` | 生成脚本。图形和曲线都由它画出 |
+| `promo_poster.jpg` | 宣传片封面，取自宣传片 64–73 秒的四个画面。不由上面的脚本生成 |
 
 ## 这两张图是什么，不是什么
 
